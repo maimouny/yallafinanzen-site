@@ -47,3 +47,9 @@ Tests: `node --test tests/`
 ## Sicherheit
 `_headers` setzt HSTS, nosniff, Referrer-/Permissions-Policy und eine Content-Security-Policy (nur eigene Quellen, Calendly als einzige erlaubte Einbettung). Neue externe Quellen dort freigeben und in `datenschutz.html` beschreiben. Nach dem Deploy prüfen:
 `curl -sI https://yallafinanzen.de/ | grep -i -E "strict-transport|content-security|nosniff"`
+
+## Sichtbarkeit in Google und KI-Assistenten
+- **Startseite ohne JavaScript lesbar:** Viele KI-Crawler (ChatGPT, Claude, Perplexity, Meta) führen kein JavaScript aus. Deshalb steht in `index.html` in `<div id="app">` eine vorgerenderte Kopie der deutschen Startseite; das Skript ersetzt sie beim Laden. **Nach jeder Textänderung an der Startseite neu erzeugen:** `python3 -m http.server 8765` im Repo starten, dann `node tools/prerender-startseite.js index.html http://localhost:8765/index.html` (braucht Playwright).
+- **Ratgeber-Seiten** (`*-heidelberg/`, `en/`, `ar/`), `sitemap.xml` und `llms.txt` werden aus den Guide-Texten erzeugt (Generator `website/build/seo-pages.py` im Projektordner). Wortlaut der Guides nicht hier ändern, sondern in den Guide-Quellen und neu erzeugen.
+- **Strukturierte Daten** (schema.org JSON-LD) im `<head>` der Startseite: Firma, Adresse, Telefon, Personen, Themen, FAQ. Bei Änderung von Adresse/Telefon auch dort, in `llms.txt` und im Generator anpassen.
+- `robots.txt` erlaubt alle Suchmaschinen und KI-Crawler.
