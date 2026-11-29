@@ -7,6 +7,8 @@ Statische Website (kein Build). Netlify veröffentlicht den Inhalt dieses Ordner
 
 Was die Seite technisch nutzt (Grundlage der Datenschutzerklärung): Hosting Netlify; Formulare über Netlify Forms (Termin, Rückruf, Guide, Investieren); Weiterleitung jeder Anfrage nach monday.com (Kundensystem der BYB Agency GmbH als Auftragsverarbeiter); Calendly erst nach Klick auf „Kalender laden“; WhatsApp-/Telefon-Links; Schriften lokal (auch Tajawal); keine Cookies, kein Tracking. Wer hier etwas Neues einbindet (Video, Analyse, Pixel, externe Schrift), muss die Datenschutzerklärung anpassen und ggf. eine Einwilligung einholen.
 
+`versicherung.html` (/versicherung), `investment.html` (/investment) und `start.html` (/start) sind 1:1-Kopien der Guides, die vorher als Claude-Links geteilt wurden (Versicherungs-Guide, Investment-Guide, Bio-Link-Seite). Kontakt nur über WhatsApp/Telefon, kein Formular, `noindex`. Einzige Änderung zum Original: Schrift Tajawal lokal statt Google Fonts (CSP/Datenschutz). Textänderungen hier direkt in der HTML-Datei machen.
+
 `check.html`, `invest.html`, `investieren.html` und `preise.html` sind fast identische Landingpage-Varianten für Werbung und bleiben bewusst auf `noindex` (doppelte Inhalte). Alle anderen Seiten sind für Suchmaschinen freigegeben.
 
 ## monday.com-Anbindung
