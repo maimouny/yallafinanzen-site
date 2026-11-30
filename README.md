@@ -59,6 +59,6 @@ Tests: `node --test tests/`
 - `robots.txt` erlaubt alle Suchmaschinen und KI-Crawler.
 
 ## Startseite: Bausteine nach Vorbild Beratungs-Websites
-Reihenfolge: Hero (2. Button zu /beratung) → Zahlen → Karim-Video (versteckt, bis `HOME_VIDEO` gesetzt ist) → Halal-Guide → „Worum wir uns kümmern“ (5 Karten, verlinkt auf die Ratgeber-Seiten) → „Wie wir arbeiten“ + Folge uns + Kennzahlen → Bewertungen zum Wischen → „Das zeichnet unsere Beratung aus“ → 5-Schritte-Ablauf → Themen-Videos/Guides → 30-Min-Check → Über mich → Termin → FAQ.
+Reihenfolge: Hero (2. Button zu /beratung) → Zahlen → Karim-Video (versteckt, bis `HOME_VIDEO` gesetzt ist) → Investment-Guide (Vermögen, PDF 02) → „Worum wir uns kümmern“ (5 Karten, verlinkt auf die Ratgeber-Seiten) → „Wie wir arbeiten“ + Folge uns + Kennzahlen → Bewertungen zum Wischen → „Das zeichnet unsere Beratung aus“ → 5-Schritte-Ablauf → Themen-Videos/Guides → 30-Min-Check → Über mich → Termin → FAQ.
 Einstellungen oben im Skript von `index.html`: `HOME_VIDEO` (Datei in `videos/`), `HOME_FACTS` (Jahre, Kunden, ProvenExpert-Link/-Note; leere Werte = Kachel ausgeblendet), `SOCIAL_LINKS` (Instagram, TikTok, Facebook; leere Links ausgeblendet).
 `js/invite.js`: Einladungs-Popup nach 60 Sekunden Inaktivität, einmal pro Sitzung, nicht wenn das Formular sichtbar ist oder schon getippt wurde.
