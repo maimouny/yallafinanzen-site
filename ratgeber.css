@@ -60,19 +60,21 @@ a{color:var(--green)}
 .rform button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
 .hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;margin:0}
 h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
-/* Hero nach Vorbild (dunkles Band, Badge, zwei Buttons, Haken) */
-.hero{background:#f7f3ea;color:var(--green);border-bottom:1px solid #ece4d3;text-align:center;padding:22px 0 40px}
-.crumbs{font-size:14px;opacity:.8;margin:0 0 20px}.crumbs a{color:var(--green);text-decoration:none}
-.pill{display:inline-block;margin:0 0 18px;padding:9px 22px;border-radius:999px;background:#f2614d;color:#fff;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+/* Hero: Glas-Look (Variante C, Karim 2026-11-30), Button hell und leuchtend */
+.hero{position:relative;overflow:hidden;background:#0d1f19;color:#fff;text-align:center;padding:24px 0 36px}
+.hero::before{content:"";position:absolute;inset:-20%;background:radial-gradient(40% 35% at 20% 20%,rgba(242,97,77,.55),transparent 70%),radial-gradient(45% 40% at 85% 45%,#193329,transparent 70%),radial-gradient(40% 35% at 30% 85%,rgba(247,243,234,.35),transparent 70%);filter:blur(30px)}
+.hero>.wrap{position:relative;max-width:760px;margin:0 16px;padding:22px 18px 28px;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+@media(min-width:800px){.hero>.wrap{margin:0 auto;padding:30px 40px 34px}}
+.crumbs{font-size:14px;opacity:.85;margin:0 0 18px}.crumbs a{color:#fff;text-decoration:none}
+.pill{display:inline-block;margin:0 0 18px;padding:9px 22px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
 .lang-ar .pill{letter-spacing:0;font-size:16px}
-.hero h1{color:var(--green);margin:0 0 16px}
+.hero h1{color:#fff;margin:0 0 16px}
 .hlead{font-size:clamp(18px,2.3vw,21px);line-height:1.7;max-width:640px;margin:0 auto 26px}
-.hlead mark{background:none;color:#c63f2c;font-weight:700}
-.hbtns{display:flex;flex-direction:column;align-items:center;gap:14px;margin:0 0 26px}
-.hbtns .cta{min-width:min(100%,300px);text-align:center;box-shadow:0 0 0 8px rgba(242,97,77,.15)}
-.btn-out{display:inline-block;min-width:min(100%,300px);padding:13px 28px;border-radius:999px;background:#fff;color:#c63f2c;border:2px solid #f2614d;font-weight:700;text-decoration:none;text-align:center}
+.hlead mark{background:none;color:#ffb4a6;font-weight:700}
+.hbtns{display:flex;flex-direction:column;align-items:center;gap:16px;margin:0 0 26px}
+.hbtns .cta{width:100%;max-width:340px;padding:16px 10px;font-size:16px;text-align:center;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 0 0 7px rgba(242,97,77,.22),0 10px 32px rgba(255,110,90,.55)}
+.btn-out{display:inline-block;width:100%;max-width:340px;padding:13px 18px;border-radius:999px;background:#fff;color:#c63f2c;border:2px solid #f2614d;font-weight:700;text-decoration:none;text-align:center}
 .hero .trust{text-align:start;max-width:520px;margin:0 auto;font-size:16px;gap:12px}
-.hero .trust li::before{color:#f2614d}
-.hoffice{font-size:14px;opacity:.75;margin:18px 0 0}
+.hero .trust li{position:relative;padding-inline-start:28px}.hero .trust li::before{position:absolute;inset-inline-start:0;color:#ffb4a6}
+.hoffice{font-size:14px;opacity:.8;margin:18px 0 0}
 #check{scroll-margin-top:16px}
-.hero .trust li{position:relative;padding-inline-start:28px}.hero .trust li::before{position:absolute;inset-inline-start:0}
