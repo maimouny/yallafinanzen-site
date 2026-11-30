@@ -9,6 +9,8 @@ Was die Seite technisch nutzt (Grundlage der Datenschutzerklärung): Hosting Net
 
 `versicherung.html` (/versicherung), `investment.html` (/investment) und `start.html` (/start) sind 1:1-Kopien der Guides, die vorher als Claude-Links geteilt wurden (Versicherungs-Guide, Investment-Guide, Bio-Link-Seite). Kontakt nur über WhatsApp/Telefon, kein Formular, `noindex`. Einzige Änderung zum Original: Schrift Tajawal lokal statt Google Fonts (CSP/Datenschutz). Textänderungen hier direkt in der HTML-Datei machen.
 
+`beratung.html` (/beratung, /beratung/ar, /beratung/en): Ablauf der Beratung in 5 Schritten, erster Instagram-Profillink. Animationen mit GSAP + ScrollTrigger, lokal in `js/` (GSAP Standard-Lizenz, kostenlos auch kommerziell). Texte stehen im `T`-Objekt im Skript (DE/AR/EN).
+
 `check.html`, `invest.html`, `investieren.html` und `preise.html` sind fast identische Landingpage-Varianten für Werbung und bleiben bewusst auf `noindex` (doppelte Inhalte). Alle anderen Seiten sind für Suchmaschinen freigegeben.
 
 ## monday.com-Anbindung
