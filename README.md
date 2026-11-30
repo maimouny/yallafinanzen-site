@@ -57,3 +57,8 @@ Tests: `node --test tests/`
 - **Ratgeber-Seiten** (`*-heidelberg/`, `en/`, `ar/`), `sitemap.xml` und `llms.txt` werden aus den Guide-Texten erzeugt (Generator `website/build/seo-pages.py` im Projektordner). Wortlaut der Guides nicht hier ändern, sondern in den Guide-Quellen und neu erzeugen.
 - **Strukturierte Daten** (schema.org JSON-LD) im `<head>` der Startseite: Firma, Adresse, Telefon, Personen, Themen, FAQ. Bei Änderung von Adresse/Telefon auch dort, in `llms.txt` und im Generator anpassen.
 - `robots.txt` erlaubt alle Suchmaschinen und KI-Crawler.
+
+## Startseite: Bausteine nach Vorbild Beratungs-Websites
+Reihenfolge: Hero (2. Button zu /beratung) → Zahlen → Karim-Video (versteckt, bis `HOME_VIDEO` gesetzt ist) → Halal-Guide → „Worum wir uns kümmern“ (5 Karten, verlinkt auf die Ratgeber-Seiten) → „Wie wir arbeiten“ + Folge uns + Kennzahlen → Bewertungen zum Wischen → „Das zeichnet unsere Beratung aus“ → 5-Schritte-Ablauf → Themen-Videos/Guides → 30-Min-Check → Über mich → Termin → FAQ.
+Einstellungen oben im Skript von `index.html`: `HOME_VIDEO` (Datei in `videos/`), `HOME_FACTS` (Jahre, Kunden, ProvenExpert-Link/-Note; leere Werte = Kachel ausgeblendet), `SOCIAL_LINKS` (Instagram, TikTok, Facebook; leere Links ausgeblendet).
+`js/invite.js`: Einladungs-Popup nach 60 Sekunden Inaktivität, einmal pro Sitzung, nicht wenn das Formular sichtbar ist oder schon getippt wurde.
