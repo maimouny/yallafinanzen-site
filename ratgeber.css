@@ -58,5 +58,5 @@ a{color:var(--green)}
 .rform .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;line-height:1.5}
 .rform .consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--green)}
 .rform button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
-.hp{position:absolute;left:-9999px}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;margin:0}
 h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
