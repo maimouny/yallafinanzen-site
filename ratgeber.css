@@ -37,3 +37,26 @@ h3{font-size:18px;margin:0 0 4px}h3.sub{margin-top:18px;color:var(--green);text-
 details{border-bottom:1px dotted #999;padding:12px 0}summary{cursor:pointer;font-weight:700}
 a{color:var(--green)}
 .foot{background:var(--navy);color:#fff;font-size:14px;padding:24px 0}.foot a{color:#fff}
+/* Ausbau Themenseiten (Aufbau nach Vorbild Beratungs-Websites) */
+.trust{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:6px;font-size:15px}
+.trust li::before{content:"✓";color:#f2614d;font-weight:800;margin-inline-end:8px}
+.toc{background:#f7f3ea;border:1px solid #ece4d3;border-radius:14px;padding:16px 22px;margin:28px 0 0}
+.toc-h{margin:0 0 6px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#c63f2c}
+.lang-ar .toc-h{letter-spacing:0}
+.toc ol{margin:0;padding-inline-start:20px}.toc li{margin:2px 0}.toc a{color:var(--ink)}
+.mistakes{padding-inline-start:22px}.mistakes li{margin:0 0 10px}
+#faq details p{margin:8px 0 0}
+.revs{display:grid;gap:14px}
+@media (min-width:760px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{margin:0;background:#f7f3ea;border:1px solid #ece4d3;border-radius:16px;padding:18px 18px 16px}
+.rev .stars{margin:0 0 6px;color:#f2a516;letter-spacing:2px}
+.rev blockquote{margin:0;font-size:15px;line-height:1.6}
+.rev figcaption{margin-top:10px;font-weight:700}
+.rform{display:grid;gap:12px;margin:16px 0}
+.rform label{display:grid;gap:4px;font-weight:700;font-size:15px}
+.rform input,.rform select{font:inherit;font-weight:400;padding:12px 14px;border:1px solid #c9c9cf;border-radius:10px;background:#fff;width:100%}
+.rform .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;line-height:1.5}
+.rform .consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--green)}
+.rform button{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+.hp{position:absolute;left:-9999px}
+h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
