@@ -209,14 +209,14 @@ html:not(.js) .pill{display:none}
 .final .thanks{max-width:560px;margin:22px auto 0;background:#fff;color:var(--green);border-radius:20px;padding:22px;font-size:17px;font-weight:700;text-align:center}
 .alts{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:rgba(255,255,255,.8);text-align:center;position:relative}
 .alts a{color:#fff;font-weight:700}
-.pop{position:fixed;z-index:60;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:0 auto;max-width:400px;background:#fff;color:var(--green);border-radius:24px;padding:22px 20px 16px;box-shadow:0 30px 70px -20px rgba(25,51,41,.55),0 0 0 1px var(--green-faint);text-align:center}
+.pop-back{position:fixed;inset:0;z-index:59;background:rgba(25,51,41,.45)}
+.pop{position:fixed;z-index:60;left:16px;right:16px;top:0;bottom:0;height:fit-content;margin:auto;max-width:400px;background:#fff;color:var(--green);border-radius:24px;padding:22px 20px 16px;box-shadow:0 30px 70px -20px rgba(25,51,41,.55),0 0 0 1px var(--green-faint);text-align:center}
 .pop img{width:64px;height:64px;border-radius:50%;margin:-54px auto 10px;border:4px solid #fff;box-shadow:0 6px 16px -6px rgba(25,51,41,.4)}
 .pop b{display:block;font-size:19px;line-height:1.3}
 .pop p{margin:8px 0 16px;font-size:15px;color:var(--green-soft)}
 .pop .btn{width:100%}
 .pop-later{margin-top:8px;background:none;border:0;font:inherit;font-size:14px;color:var(--green-soft);cursor:pointer;padding:8px;text-decoration:underline}
 .pop-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;font-size:24px;color:var(--green-soft);cursor:pointer}
-@media (min-width:900px){.pop{left:auto;right:28px;bottom:28px}}
 h2{font-size:clamp(24px,5.8vw,38px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
 html[lang="ar"] h2{letter-spacing:0;line-height:1.35}
 
@@ -402,7 +402,8 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)doc
 </a>
 
 
-<div class="pop" id="pop" role="dialog" aria-modal="false" aria-labelledby="popTitle" hidden>
+<div class="pop-back" id="popBack" hidden></div>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle" hidden>
   <button class="pop-x" type="button" id="popX" aria-label="Schließen">×</button>
   <img src="/img/karim-avatar.webp" width="128" height="128" alt="">
   <b id="popTitle" data-k="popTitle">Hast du gefunden, was du suchst?</b>
@@ -627,26 +628,28 @@ applyLang(pickLang(),false);
     hidePop(true);
   });
 
-  /* idle invitation popup */
-  var pop=document.getElementById('pop'),IDLE_MS=60000,timer,done=false;
+  /* invitation popup: centered, after 2.5 minutes */
+  var pop=document.getElementById('pop'),back=document.getElementById('popBack'),DELAY_MS=150000,timer,done=false;
   try{if(sessionStorage.getItem('yf-pop')||sessionStorage.getItem('yf-sent'))done=true}catch(x){}
   function formInView(){var r=document.getElementById('anmeldung').getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}
   function showPop(){
     if(done||formInView())return reset();
     done=true;try{sessionStorage.setItem('yf-pop','1')}catch(x){}
-    pop.hidden=false;
+    pop.hidden=false;back.hidden=false;
+    if(window.gsap)gsap.fromTo(back,{autoAlpha:0},{autoAlpha:1,duration:.4});
     if(window.gsap&&!document.documentElement.classList.contains('rm'))gsap.fromTo(pop,{y:60,autoAlpha:0,scale:.94},{y:0,autoAlpha:1,scale:1,duration:.9,ease:'expo.out'});
     var pill=document.getElementById('pill');if(pill)pill.style.visibility='hidden';
   }
   function hidePop(){
     if(pop.hidden)return;
-    var end=function(){pop.hidden=true;var pill=document.getElementById('pill');if(pill)pill.style.visibility=''};
+    var end=function(){pop.hidden=true;back.hidden=true;var pill=document.getElementById('pill');if(pill)pill.style.visibility=''};
+    if(window.gsap)gsap.to(back,{autoAlpha:0,duration:.35});
     if(window.gsap)gsap.to(pop,{y:40,autoAlpha:0,duration:.35,ease:'power2.in',onComplete:end});else end();
   }
   window.hidePop=hidePop;
-  function reset(){if(done)return;clearTimeout(timer);timer=setTimeout(showPop,IDLE_MS)}
-  ['scroll','touchstart','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,reset,{passive:true})});
-  reset();
+  function reset(ms){if(done)return;clearTimeout(timer);timer=setTimeout(showPop,ms||20000)}
+  reset(DELAY_MS);
+  back.addEventListener('click',function(){hidePop()});
   document.getElementById('popX').addEventListener('click',function(){hidePop()});
   document.getElementById('popLater').addEventListener('click',function(){hidePop()});
   addEventListener('keydown',function(e){if(e.key==='Escape')hidePop()});

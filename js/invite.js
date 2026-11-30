@@ -13,7 +13,7 @@
   var onHome = !!document.getElementById('app');
 
   var css = '.yf-back{position:fixed;inset:0;z-index:999;background:rgba(25,51,41,.45);opacity:0;transition:opacity .4s ease}.yf-back.on{opacity:1}' +
-    '.yf-pop{position:fixed;z-index:1000;left:50%;top:50%;width:calc(100% - 32px);max-width:420px;margin:0;box-sizing:border-box;background:#fff;color:#193329;border-radius:20px;padding:22px 20px 14px;box-shadow:0 30px 70px -20px rgba(25,51,41,.55),0 0 0 1px rgba(25,51,41,.14);text-align:center;font-family:Poppins,"IBM Plex Sans Arabic",system-ui,sans-serif;padding-top:46px;opacity:0;transform:translate(-50%,-44%) scale(.94);transition:opacity .45s ease,transform .6s cubic-bezier(.16,1,.3,1)}' +
+    '.yf-pop{position:fixed;z-index:1000;left:50%;top:50%;width:calc(100% - 32px);max-width:420px;margin:0;box-sizing:border-box;background:#fff;color:#193329;border-radius:20px;padding:22px 20px 14px;box-shadow:0 30px 70px -20px rgba(25,51,41,.55),0 0 0 1px rgba(25,51,41,.14);text-align:center;font-family:Poppins,Tajawal,system-ui,sans-serif;padding-top:46px;opacity:0;transform:translate(-50%,-44%) scale(.94);transition:opacity .45s ease,transform .6s cubic-bezier(.16,1,.3,1)}' +
     '.yf-pop.on{opacity:1;transform:translate(-50%,-50%)}' +
     '.yf-pop img{width:80px;height:80px;border-radius:50%;margin:-86px auto 12px;display:block;border:4px solid #fff;box-shadow:0 6px 16px -6px rgba(25,51,41,.4);background:#efefee}' +
     '.yf-pop b{display:block;font-size:19px;line-height:1.3}' +
