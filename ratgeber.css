@@ -21,7 +21,7 @@ h3{font-size:18px;margin:0 0 4px}h3.sub{margin-top:18px;color:var(--green);text-
 .lang-ar h3.sub{text-transform:none;letter-spacing:0}
 .lead{font-size:19px;margin:0 0 20px}
 .kicker{margin:36px 0 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
-.cta{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--lime);color:var(--green);font-weight:700;text-decoration:none}
+.cta{display:inline-block;padding:14px 28px;border-radius:999px;background:#f2614d;color:#ffffff;font-weight:700;text-decoration:none}
 .btn2{display:inline-block;padding:14px 22px;color:var(--green);font-weight:700}
 .box{background:var(--grey);padding:22px 24px;margin:32px 0;border-inline-start:4px solid var(--green)}
 .box h2{margin-top:0}
