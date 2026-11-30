@@ -63,7 +63,7 @@ h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 /* Hero nach Vorbild (dunkles Band, Badge, zwei Buttons, Haken) */
 .hero{background:#f7f3ea;color:var(--green);border-bottom:1px solid #ece4d3;text-align:center;padding:22px 0 40px}
 .crumbs{font-size:14px;opacity:.8;margin:0 0 20px}.crumbs a{color:var(--green);text-decoration:none}
-.pill{display:inline-block;margin:0 0 18px;padding:9px 22px;border-radius:999px;background:#f2a516;color:#193329;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.pill{display:inline-block;margin:0 0 18px;padding:9px 22px;border-radius:999px;background:#f2614d;color:#fff;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
 .lang-ar .pill{letter-spacing:0;font-size:16px}
 .hero h1{color:var(--green);margin:0 0 16px}
 .hlead{font-size:clamp(18px,2.3vw,21px);line-height:1.7;max-width:640px;margin:0 auto 26px}
@@ -72,7 +72,7 @@ h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 .hbtns .cta{min-width:min(100%,300px);text-align:center;box-shadow:0 0 0 8px rgba(242,97,77,.15)}
 .btn-out{display:inline-block;min-width:min(100%,300px);padding:13px 28px;border-radius:999px;background:#fff;color:#c63f2c;border:2px solid #f2614d;font-weight:700;text-decoration:none;text-align:center}
 .hero .trust{text-align:start;max-width:520px;margin:0 auto;font-size:16px;gap:12px}
-.hero .trust li::before{color:#2e8b57}
+.hero .trust li::before{color:#f2614d}
 .hoffice{font-size:14px;opacity:.75;margin:18px 0 0}
 #check{scroll-margin-top:16px}
 .hero .trust li{position:relative;padding-inline-start:28px}.hero .trust li::before{position:absolute;inset-inline-start:0}
