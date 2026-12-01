@@ -133,7 +133,7 @@ html:not(.js) .box h3{color:var(--green)}
 .cost p{max-width:30em;margin:10px auto 0;color:var(--green-soft)}
 
 /* ---------- Trust ---------- */
-.trust{padding:30px 0 40px}
+.trust{padding:30px 0 40px}.trust-cta{justify-content:center;margin-top:26px;scroll-margin-top:90px}
 .tgrid{display:grid;gap:12px;margin-top:22px}
 .titem{display:flex;gap:14px;align-items:flex-start;background:var(--white);border-radius:18px;padding:16px 18px}
 .titem .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--cream);display:flex;align-items:center;justify-content:center;color:var(--green)}
@@ -347,6 +347,7 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)doc
       <div class="titem"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div><b data-k="t3b">Ich frage nie nach PIN, TAN oder Passwort</b><span data-k="t3s">Niemand von uns wird dich je danach fragen. Am Telefon nicht und auf WhatsApp nicht.</span></div></div>
       <div class="titem"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b data-k="t4b">Kein Druck, kein Kleingedrucktes</b><span data-k="t4s">Du entscheidest in Ruhe. Ein Nein ist völlig in Ordnung.</span></div></div>
     </div>
+    <div class="cta-row trust-cta" id="anmeldung"><a class="btn" href="#anmeldung"><span data-k="cta">Kostenlosen Termin vereinbaren</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -363,31 +364,7 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)doc
   </div>
 </section>
 
-<section class="final" id="anmeldung">
-  <div class="wrap">
-    <div class="panel">
-      <div class="fhead">
-        <img class="avatar-lg" src="/img/karim-avatar.webp" width="128" height="128" alt="">
-        <span class="eyebrow light" data-k="formEyebrow">Schritt 01</span>
-        <h2 data-k="formTitle">Kostenlose Beratung anfragen</h2>
-        <p data-k="formSub">Füll das kurze Formular aus. Ich melde mich innerhalb von 24 Stunden persönlich bei dir (täglich 10–18 Uhr).</p>
-      </div>
-      <form id="leadForm" class="lform" novalidate>
-        <label class="fl"><span data-k="fName">Vorname</span><input id="fFirst" name="first" required autocomplete="given-name" maxlength="60"></label>
-        <label class="fl"><span data-k="fPhone">Handynummer</span><span class="tel"><select id="fCc" name="cc" aria-label="Ländervorwahl"></select><input id="fPhone" type="tel" name="phone" required inputmode="tel" autocomplete="tel-national" placeholder="151 2345678"></span></label>
-        <small class="ferr" id="phErr" hidden data-k="phErr">Bitte gib eine gültige Handynummer ein.</small>
-        <fieldset class="fl"><legend data-k="fTopics">Worum geht es? (optional)</legend><div class="chips"><label class="chip"><input type="checkbox" name="topic" value="0"><span data-k="tp0">Krankenversicherung</span></label><label class="chip"><input type="checkbox" name="topic" value="1"><span data-k="tp1">Altersvorsorge &amp; Rente</span></label><label class="chip"><input type="checkbox" name="topic" value="2"><span data-k="tp2">Berufsunfähigkeit</span></label><label class="chip"><input type="checkbox" name="topic" value="3"><span data-k="tp3">Vermögensaufbau</span></label><label class="chip"><input type="checkbox" name="topic" value="4"><span data-k="tp4">Etwas anderes</span></label></div></fieldset>
-                <label class="consent"><input type="checkbox" id="fConsent" required><span><span data-k="consent">Ich bitte YallaFinanzen (Linda Polatschek und Karim Adel), mich telefonisch oder per WhatsApp zu kontaktieren, um einen Termin für meine kostenlose Beratung zu vereinbaren. Meine Angaben werden dafür in einem Kundensystem (monday.com) gespeichert. Ich kann diese Einwilligung jederzeit widerrufen. Mehr dazu in der</span> <a href="/datenschutz.html" target="_blank" rel="noopener" data-k="consentLink">Datenschutzerklärung</a>.</span></label>
-        <button class="btn submit" type="submit"><span data-k="submit">Kostenlose Beratung anfragen</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </form>
-      <p class="thanks" id="thanks" hidden role="status"></p>
-      <div class="alts">
-        <span><span data-k="alt1">Lieber direkt eine Uhrzeit wählen?</span> <a href="https://calendly.com/karimelmaimouny/30-60mins" target="_blank" rel="noopener" data-k="alt1Link">Zum Kalender</a></span>
-        <a class="js-wa" href="https://wa.me/491631549878" target="_blank" rel="noopener" data-k="alt2">Oder schreib mir auf WhatsApp</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 </main>
 
 <footer>
@@ -570,8 +547,6 @@ applyLang(pickLang(),false);
   gsap.from('.trust h2',{y:24,autoAlpha:0,duration:1,ease:smooth,scrollTrigger:{trigger:'.trust',start:'top 85%',once:true}});
 
   /* ---------- Final ---------- */
-  gsap.from('.final .panel',{y:60,autoAlpha:0,scale:.96,duration:1.2,ease:smooth,scrollTrigger:{trigger:'.final',start:'top 85%',once:true}});
-  gsap.from('.fhead > *, .lform, .alts',{y:24,autoAlpha:0,duration:1,stagger:.09,ease:smooth,scrollTrigger:{trigger:'.final',start:'top 75%',once:true}});
 
   /* ---------- Floating pill ---------- */
   var pill=document.getElementById('pill');var shown=false;
@@ -609,11 +584,11 @@ applyLang(pickLang(),false);
   /* country codes */
   var CC=[['49','DE'],['43','AT'],['41','CH'],['20','EG'],['212','MA'],['213','DZ'],['216','TN'],['963','SY'],['962','JO'],['961','LB'],['964','IQ'],['970','PS'],['966','SA'],['971','AE'],['90','TR'],['44','GB'],['33','FR'],['31','NL'],['1','US']];
   var sel=document.getElementById('fCc');
-  CC.forEach(function(c){var o=document.createElement('option');o.value='+'+c[0];o.textContent=c[1]+' +'+c[0];sel.appendChild(o)});
+  if(sel)CC.forEach(function(c){var o=document.createElement('option');o.value='+'+c[0];o.textContent=c[1]+' +'+c[0];sel.appendChild(o)});
 
   /* form */
   var form=document.getElementById('leadForm');
-  form.addEventListener('submit',function(e){
+  if(form)form.addEventListener('submit',function(e){
     e.preventDefault();
     var t=T[LANG],err=document.getElementById('phErr');
     var raw=form.phone.value.replace(/[^\d+]/g,'');
