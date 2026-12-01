@@ -37,7 +37,7 @@
 
   if (!document.querySelector('[data-ylbar]')) {
     var bar = document.createElement('div'); bar.className = 'ylm-bar';
-    bar.innerHTML = '<a href="/"><svg width="28" height="19" viewBox="0 0 30 20" fill="#193329" aria-hidden="true"><path d="M15 0l15 20H0z"/><path d="M15 9l6 8H9z" fill="#f2614d"/></svg>Yalla Finanzen</a>';
+    bar.innerHTML = '<a href="/"><svg width="28" height="19" viewBox="0 0 30 20" aria-hidden="true"><path d="M3 13L8 6L13 13Z" fill="#2b5545"/><path d="M17 13L22 7L27 13Z" fill="#2b5545"/><path d="M8 13L15 2.5L22 13Z" fill="#193329"/><path d="M15 2.5L22 13H15Z" fill="#0f241c"/><rect x="1" y="13" width="28" height="2" fill="#111"/><rect x="1" y="15" width="28" height="2" fill="#dd0000"/><rect x="1" y="17" width="28" height="2" fill="#ffce00"/></svg>Yalla Finanzen</a>';
     document.body.insertBefore(bar, document.body.firstChild);
   }
   var root = document.createElement('div');

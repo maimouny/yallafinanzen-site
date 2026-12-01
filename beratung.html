@@ -253,8 +253,9 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)doc
 
 <div class="intro" aria-hidden="true">
   <svg viewBox="0 0 60 40">
-    <path class="tri" d="M30 2 L58 38 H2 Z" fill="none" stroke="#193329" stroke-width="3" stroke-linejoin="round"/>
-    <path class="tri-in" d="M30 19 L41 34 H19 Z" fill="#f2614d"/>
+    <path class="tri-in" d="M6 26L16 12L26 26Z" fill="#2b5545"/><path class="tri-in" d="M34 26L44 14L54 26Z" fill="#2b5545"/>
+    <path class="tri" d="M16 26L30 5L44 26Z" fill="none" stroke="#193329" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect class="fl" x="2" y="26" width="56" height="4" fill="#111"/><rect class="fl" x="2" y="30" width="56" height="4" fill="#dd0000"/><rect class="fl" x="2" y="34" width="56" height="4" fill="#ffce00"/>
   </svg>
   <div class="word">YALLA FINANZEN</div>
 </div>
@@ -262,7 +263,7 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)doc
 <header class="top" data-ylbar>
   <div class="wrap">
     <a class="logo" href="/" aria-label="YallaFinanzen Startseite">
-      <svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path d="M15 0l15 20H0z" fill="#193329"/><path d="M15 9l6 8H9z" fill="#f2614d"/></svg>
+      <svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path d="M3 13L8 6L13 13Z" fill="#2b5545"/><path d="M17 13L22 7L27 13Z" fill="#2b5545"/><path d="M8 13L15 2.5L22 13Z" fill="#193329"/><path d="M15 2.5L22 13H15Z" fill="#0f241c"/><rect x="1" y="13" width="28" height="2" fill="#111"/><rect x="1" y="15" width="28" height="2" fill="#dd0000"/><rect x="1" y="17" width="28" height="2" fill="#ffce00"/></svg>
       <span>Yalla Finanzen</span>
     </a>
     <div class="langs" role="group" aria-label="Sprache">
@@ -502,7 +503,8 @@ applyLang(pickLang(),false);
     var it=gsap.timeline();
     it.to(tri,{strokeDashoffset:0,duration:.55,ease:'power2.inOut'})
       .to(tri,{fill:'#193329',duration:.25,ease:'power1.out'},'-=.08')
-      .from('.intro .tri-in',{y:-50,scale:.4,transformOrigin:'50% 100%',autoAlpha:0,duration:.55,ease:'back.out(2.2)'},'-=.2')
+      .from('.intro .tri-in',{y:-30,scale:.4,transformOrigin:'50% 100%',autoAlpha:0,duration:.5,stagger:.08,ease:'back.out(2.2)'},'-=.2')
+      .from('.intro .fl',{scaleX:0,transformOrigin:'0 50%',duration:.4,stagger:.06,ease:'power2.out'},'-=.3')
       .from('.intro .word span',{yPercent:110,duration:.5,stagger:.02,ease:'expo.out'},'-=.45')
       .to('.intro svg, .intro .word',{y:-24,autoAlpha:0,duration:.35,ease:'power2.in'},'+=.12')
       .to('.intro',{yPercent:-100,duration:.8,ease:'expo.inOut'},'-=.1')
