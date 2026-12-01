@@ -2,6 +2,7 @@
 <html lang="de" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script>(function(){var s=location.search+location.pathname.replace(/\/+$/,'');if(!/[?&]lang=(de|en)|\/(de|en)$/i.test(s)){var h=document.documentElement;h.classList.add('yl-pre');setTimeout(function(){h.classList.remove('yl-pre')},2500)}})();</script><style>.yl-pre body{visibility:hidden}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>So läuft die Beratung ab | YallaFinanzen Heidelberg</title>
 <meta name="description" content="Von der ersten WhatsApp-Nachricht bis zum erledigten Papierkram: So läuft die kostenlose Finanzberatung bei Karim Adel in Heidelberg ab. Auf Arabisch, Deutsch oder Englisch.">
@@ -436,8 +437,8 @@ function pickLang(){
   var p=location.pathname.replace(/\/+$/,'').split('/').pop();
   var q=new URLSearchParams(location.search).get('lang');
   if(T[q])return q;
-  if(p==='ar'||p==='en')return p;
-  return 'de';
+  if(p==='ar'||p==='en'||p==='de')return p;
+  return 'ar'; // Standard: Arabisch
 }
 function applyLang(l,push){
   LANG=l;var t=T[l],h=document.documentElement;
@@ -448,7 +449,7 @@ function applyLang(l,push){
   document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/491631549878?text='+encodeURIComponent(t.waMsg)});
   document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false')});
   splitH1();
-  if(push){try{history.replaceState(null,'',l==='de'?'/beratung':'/beratung/'+l)}catch(e){}}
+  if(push){try{history.replaceState(null,'',l==='ar'?'/beratung':'/beratung/'+l)}catch(e){}}
   if(window.ScrollTrigger)ScrollTrigger.refresh();
 }
 function splitH1(){
@@ -456,6 +457,7 @@ function splitH1(){
   h.innerHTML='';words.forEach(function(w,i){var s=document.createElement('span');s.className='w';s.textContent=w;h.appendChild(s);if(i<words.length-1)h.appendChild(document.createTextNode(' '))});
 }
 applyLang(pickLang(),false);
+document.documentElement.classList.remove('yl-pre');
 </script>
 <script src="/js/gsap.min.js"></script>
 <script src="/js/ScrollTrigger.min.js"></script>
