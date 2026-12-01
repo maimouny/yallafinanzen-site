@@ -17,8 +17,8 @@
       cta: ['احجز ميعادك ببلاش', '/termin?lang=ar'], call: 'كلمنا أو ابعت واتساب' }
   };
   var css = '' +
-    '.ylm-btn{position:fixed;top:10px;right:12px;z-index:9998;width:46px;height:46px;border:0;border-radius:12px;background:#f2614d;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}' +
-    '.ylm-btn i{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}' +
+    '.ylm-btn{position:fixed;top:10px;right:12px;z-index:9998;width:46px;height:46px;border:0;border-radius:12px;background:#ffffff;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}' +
+    '.ylm-btn i{position:absolute;left:13px;right:13px;height:2.5px;border-radius:2px;background:#193329;transition:transform .2s,opacity .2s}' +
     '.ylm-btn i:nth-child(1){top:15px}.ylm-btn i:nth-child(2){top:22px}.ylm-btn i:nth-child(3){top:29px}' +
     '.ylm-open .ylm-btn i:nth-child(1){transform:translateY(7px) rotate(45deg)}.ylm-open .ylm-btn i:nth-child(2){opacity:0}.ylm-open .ylm-btn i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}' +
     '.ylm-shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9996;display:none}' +

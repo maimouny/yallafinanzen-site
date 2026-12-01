@@ -81,9 +81,9 @@ h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 /* Menü mit drei Strichen (seitliche Leiste, ohne JavaScript) */
 .bar-in .langs{margin-inline-start:auto}
 .menu{position:relative;border:0;padding:0}
-.menu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#f2614d;position:relative;z-index:31}
+.menu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#ffffff;position:relative;z-index:31}
 .menu summary::-webkit-details-marker{display:none}
-.burger{display:flex;flex-direction:column;gap:5px}.burger i{display:block;width:20px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+.burger{display:flex;flex-direction:column;gap:5px}.burger i{display:block;width:20px;height:2.5px;border-radius:2px;background:#193329;transition:transform .2s,opacity .2s}
 .menu[open] .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu[open] .burger i:nth-child(2){opacity:0}.menu[open] .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .menu[open] summary{position:fixed;top:8px;inset-inline-end:16px}
 .menu[open]::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:29}
