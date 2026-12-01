@@ -46,8 +46,8 @@
 .intro h1{font-size:24px;margin-bottom:4px}
 .vid{position:relative;width:100%;aspect-ratio:9/12;max-height:62vh;border-radius:18px;overflow:hidden;background:radial-gradient(120% 80% at 80% 10%,#2b5545 0%,#193329 60%,#0f241c 100%);margin:14px 0 18px}
 .vid video{display:block;width:100%;height:100%;object-fit:cover;background:#193329}
-.vid img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:88%;width:auto}
-.vid .play{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.vid .play{border:0;cursor:pointer;z-index:2}.vid.playing .play{display:none}
+.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .vid .play:after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #f2614d;margin-left:5px}
 .vid .soon{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(13,31,25,.92),rgba(13,31,25,0));color:#fff;font-weight:700;font-size:15px;text-align:center}
 .go{display:block;width:100%;border:0;border-radius:999px;padding:17px 20px;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 8px 24px rgba(242,97,77,.35);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
@@ -137,7 +137,7 @@
       back: 'Zurück', next: 'Weiter', submit: 'Kostenlosen Termin anfragen',
       e1: 'Bitte wähle mindestens ein Thema.', e2: 'Bitte wähle deinen beruflichen Status.', e3: 'Bitte Vor- und Nachnamen angeben.', eMail: 'Bitte gib eine gültige E-Mail-Adresse ein.', ePhone: 'Bitte gib eine gültige Telefonnummer ein.', eConsent: 'Bitte bestätige die Einwilligung.',
       thanks: 'Danke, {n}! Wir melden uns innerhalb von 24 Stunden.', doneSub: 'Du willst nicht warten? Dann such dir direkt einen Termin aus oder schreib uns auf WhatsApp.', cal: 'Direkt kostenlosen Termin wählen', wa: 'Auf WhatsApp schreiben', home: '/',
-      introSub: 'Karim erklärt dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
+      introSub: 'Ich erkläre dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
     },
     en: {
       title: 'Book a free appointment | Yalla Finanzen',
@@ -151,7 +151,7 @@
       back: 'Back', next: 'Next', submit: 'Request a free appointment',
       e1: 'Please pick at least one topic.', e2: 'Please pick your job status.', e3: 'Please enter your first and last name.', eMail: 'Please enter a valid email address.', ePhone: 'Please enter a valid phone number.', eConsent: 'Please confirm your consent.',
       thanks: 'Thank you, {n}! We will get back to you within 24 hours.', doneSub: "Don't want to wait? Pick a time right away or message us on WhatsApp.", cal: 'Pick a free appointment now', wa: 'Message us on WhatsApp', home: '/?lang=en',
-      introSub: 'Karim explains in a short video what really matters.', introBtn: 'Book a free appointment', introHint: '100% free · takes just 1 minute', soon: 'Video coming soon'
+      introSub: 'In this short video I explain what really matters.', introBtn: 'Book a free appointment', introHint: '100% free · takes just 1 minute', soon: 'Video coming soon'
     },
     ar: {
       title: 'احجز ميعادك ببلاش | YallaFinanzen',
@@ -165,7 +165,7 @@
       back: 'رجوع', next: 'التالي', submit: 'اطلب ميعادك ببلاش',
       e1: 'اختار موضوع واحد على الأقل.', e2: 'اختار إنت شغال إيه.', e3: 'اكتب اسمك الأول واسم العيلة.', eMail: 'اكتب إيميل صح.', ePhone: 'اكتب رقم تليفون صح.', eConsent: 'لازم توافق الأول.',
       thanks: 'شكرًا يا {n}! هنكلمك خلال 24 ساعة.', doneSub: 'مش عاوز تستنى؟ اختار ميعادك على طول أو ابعتلنا واتساب.', cal: 'اختار ميعادك ببلاش دلوقتي', wa: 'ابعتلنا واتساب', home: '/?lang=ar',
-      introSub: 'كريم بيشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
+      introSub: 'بشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
     }
   };
   // Themen-Videos: Pfad pro Sprache eintragen, z. B. bu: { ar: '/videos/bu-ar.mp4', de: '', en: '' }. Fehlt eine Sprache, kommt ar, dann en, dann de.
@@ -197,8 +197,14 @@
     document.getElementById('introH').textContent = t.topics.filter(function (x) { return x[0] === pre; })[0][1];
     var vs = TOPIC_VIDEOS[pre] || {}, src = vs[lang] || vs.ar || vs.en || vs.de || '';
     var box = document.getElementById('vid');
-    if (src) { box.innerHTML = '<video controls playsinline preload="metadata" poster="/img/karim.webp"></video>'; box.firstChild.src = src; }
-    else { box.innerHTML = '<img src="/img/karim.webp" alt=""><span class="play" aria-hidden="true"></span><span class="soon"></span>'; box.lastChild.textContent = t.soon; }
+    if (src) {
+      // Kein Titelbild: erstes Bild aus dem Video, Play in der Mitte startet mit Ton
+      box.innerHTML = '<video playsinline preload="auto"></video><button type="button" class="play" aria-label="Play"></button>';
+      var v0 = box.firstChild; v0.src = src + '#t=0.1';
+      box.lastChild.addEventListener('click', function () { v0.controls = true; box.classList.add('playing'); v0.play(); });
+      v0.addEventListener('play', function () { box.classList.add('playing'); v0.controls = true; });
+    }
+    else { box.innerHTML = '<span class="play" aria-hidden="true"></span><span class="soon"></span>'; box.lastChild.textContent = t.soon; }
     document.getElementById('introGo').addEventListener('click', function () { var v = box.querySelector('video'); if (v) v.pause(); go(1); });
   }
 
