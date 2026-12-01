@@ -16,18 +16,20 @@
 @font-face{font-family:'Poppins';font-weight:800;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-weight:400;font-display:swap;src:url(fonts/poppins-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02FF,U+1E00-1EFF}
 @font-face{font-family:'Poppins';font-weight:700;font-display:swap;src:url(fonts/poppins-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02FF,U+1E00-1EFF}
-@font-face{font-family:'Plex Arabic';font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Plex Arabic';font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Plex Arabic';font-weight:700;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Tajawal';font-weight:400;font-display:swap;src:url(fonts/tajawal-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Tajawal';font-weight:600;font-display:swap;src:url(fonts/tajawal-arabic-500-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Tajawal';font-weight:700;font-display:swap;src:url(fonts/tajawal-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 :root{
   --black:#0d0c0a; --gold-1:#ecd28c; --gold-2:#c49a48; --gold-txt:#7a5a1e; --gold-dot:#d4b25c;
-  --off:#f8f7f3; --cream:#f3ede1; --ink:#13142a; --grey:#5c5f6b; --line:#e7e3da;
+  --off:#ffffff; --cream:#ffffff; --ink:#193329; --grey:#4b5b54; --line:#e8e8e8;
   --play:#4c6ef5; --violet:#6610f2; --chev:#2f6f5a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--off);-webkit-font-smoothing:antialiased}
-body.ar{font-family:'Plex Arabic','Poppins',system-ui,sans-serif}
+body.ar{font-family:'Tajawal','Poppins',system-ui,sans-serif}
+body.ar p,body.ar li,body.ar blockquote{line-height:1.9}
+body.ar h1,body.ar h2,body.ar h3{line-height:1.5}
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
 .wide{max-width:1080px}
@@ -121,7 +123,7 @@ p{margin:0}
 .dcard strong{font-size:clamp(28px,5vw,40px);font-weight:600}
 .pill{display:inline-block;border:1.5px solid #b08a3e;color:var(--gold-txt);border-radius:999px;padding:10px 32px;font-size:18px;font-weight:700;letter-spacing:.12em}
 .ar .pill{letter-spacing:0}
-.dcard.full{border:1px solid #ece8df;background:#faf9f6;position:relative;cursor:default;pointer-events:none;margin-top:16px}
+.dcard.full{border:1px solid #e8e8e8;background:#ffffff;position:relative;cursor:default;pointer-events:none;margin-top:16px}
 .dcard.full strong{color:#b3b0aa}
 .dcard.full .pill{border-color:#9b9890;color:#9b9890}
 .badge{position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:#c97c7c;color:#fff;border-radius:999px;padding:9px 24px;font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
@@ -158,7 +160,7 @@ p{margin:0}
 .rnote{font-size:14px;line-height:1.5;color:var(--grey);margin-top:24px;text-align:center}
 .cal-gate{margin:16px 24px;padding:16px;border:1px solid #e6e7ec;border-radius:10px;font-size:14px;line-height:1.5;color:var(--grey)}
 .cal-gate p{margin:0 0 12px}
-.cal-load{width:100%;min-height:48px;border:none;border-radius:999px;background:#c6f432;color:#193329;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.cal-load{width:100%;min-height:48px;border:none;border-radius:999px;background:#f2614d;color:#ffffff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
 .cal-link{display:block;text-align:center;padding:14px;font-size:15px;color:var(--grey)}
 .thanks{display:none;background:#f3f0ff;color:#2c1a66;border-radius:10px;padding:14px 16px;font-size:16px;margin:0 24px 0}
 
@@ -231,6 +233,7 @@ body a[href]:active,body button:active{transform:scale(.98)}
 </style>
 </head>
 <body>
+<script src="/js/transition.js"></script>
 <div class="topbar"><i></i><span data-t="top"></span></div>
 
 <header class="hero">
@@ -365,7 +368,7 @@ body a[href]:active,body button:active{transform:scale(.98)}
 </footer>
 
 <form name="rueckruf" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="telefon"><input name="themen"><input name="wann"><input name="thema"><input name="sprache"><input name="einwilligung"><input name="datenschutz_stand"><input name="zeit"><input name="seite"></form>
-<form name="termin" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="telefon"><input name="email"><input name="thema"><input name="guide"><input name="sprache"><input name="einwilligung"><input name="datenschutz_stand"><input name="zeit"><input name="seite"></form>
+<form name="termin" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="telefon"><input name="email"><input name="thema"><input name="beruf"><input name="guide"><input name="sprache"><input name="einwilligung"><input name="datenschutz_stand"><input name="zeit"><input name="seite"></form>
 
 <script src="lead-send.js"></script>
 <script>
@@ -384,7 +387,7 @@ var T = {
 de: {
   topicName: { krankenkasse: 'Krankenversicherung', vermoegen: 'Vermögensaufbau', rente: 'Rente', bu: 'Einkommenssicherung', immobilien: 'Immobilien' },
   top: 'Kostenloser Finanz-Check · Arabisch · Deutsch · Englisch · Jetzt Termine frei',
-  h1: 'Ärzte & Ingenieure in Deutschland:',
+  h1: 'In Deutschland:',
   h2: {
     allgemein: "Bring deine Finanzen in Deutschland in Ordnung, Schritt für Schritt.",
     krankenkasse: 'Zahl nicht länger zu viel für deine Krankenversicherung.',
@@ -486,113 +489,113 @@ de: {
   locale: 'de-DE'
 },
 ar: {
-  topicName: { krankenkasse: 'التأمين الصحي', vermoegen: 'بناء الثروة', rente: 'التقاعد', bu: 'حماية الدخل', immobilien: 'العقارات' },
-  top: 'فحص مالي مجاني · بالعربية · الألمانية · الإنجليزية · مواعيد متاحة الآن',
-  h1: 'الأطباء والمهندسون في ألمانيا:',
+  topicName: { krankenkasse: 'التأمين الصحي', vermoegen: 'بناء الثروة', rente: 'تأمين المعاش', bu: 'تأمين الدخل', immobilien: 'العقارات' },
+  top: 'فحص مالي ببلاش · عربي · ألماني · إنجليزي · فيه مواعيد فاضية دلوقتي',
+  h1: 'في ألمانيا:',
   h2: {
-    allgemein: "رتّب أمورك المالية في ألمانيا خطوة بخطوة.",
-    krankenkasse: 'توقف عن دفع أكثر من اللازم لتأمينك الصحي.',
-    vermoegen: 'دع أموالك تعمل من أجلك بدل أن تبقى في الحساب.',
-    rente: 'اعرف فجوة تقاعدك قبل فوات الأوان.',
-    bu: 'احمِ دخلك قبل أن تحتاج إلى ذلك.',
-    immobilien: 'خطوة بخطوة نحو شقتك الخاصة.'
+    allgemein: "رتّب فلوسك في ألمانيا خطوة بخطوة.",
+    krankenkasse: 'بطّل تدفع زيادة في تأمينك الصحي.',
+    vermoegen: 'خلّي فلوسك تشتغل عشانك بدل ما تفضل قاعدة في الحساب.',
+    rente: 'اعرف فجوة معاشك قبل ما يفوت الأوان.',
+    bu: 'أمّن دخلك قبل ما تحتاجه.',
+    immobilien: 'خطوة بخطوة لشقتك.'
   },
-  videoPh: 'فيديو كريم قريبًا',
-  cta: 'احجز موعدك المجاني',
+  videoPh: 'فيديو كريم قريب',
+  cta: 'احجز ميعادك ببلاش',
   rating: '4,9 تقييم على Google',
-  meta: '+1.000 جلسة استشارية · 3 لغات',
-  intro: 'حققت الكثير في ألمانيا: الدراسة، الاعتراف بشهادتك، راتب جيد. لكن لم يشرح لك أحد النظام المالي الألماني. في 30 دقيقة نراجع معك التأمين الصحي وبناء الثروة والتقاعد والحماية، بالعربية أو الألمانية أو الإنجليزية.',
-  pH: 'دخلك جيد. لكن أموالك بلا خطة. وهذه هي المشكلة.',
-  pLead: 'علامات شائعة:',
+  meta: '+1.000 جلسة استشارة · 3 لغات',
+  intro: 'عملت حاجات كتير في ألمانيا: الدراسة، معادلة شهادتك، مرتب كويس. بس محدش شرحلك النظام المالي الألماني. في 30 دقيقة بنراجع معاك التأمين الصحي وبناء الثروة والمعاش وتأمين الدخل، بالعربي أو الألماني أو الإنجليزي.',
+  pH: 'دخلك كويس. بس فلوسك من غير خطة. ودي المشكلة.',
+  pLead: 'علامات بتتكرر كتير:',
   symptoms: [
-    'راتبك يصل كل شهر، لكن في نهاية السنة لا يتبقى منه إلا القليل.',
-    'مدخراتك في الحساب الجاري وتفقد من قيمتها كل عام.',
-    'لا تعرف هل التأمين الصحي الحكومي أم الخاص أفضل لك.',
-    'إشعار التقاعد الخاص بك ما زال مغلقًا في الدرج.',
-    'لديك عقود باعها لك أحدهم، ولا تعرف بالضبط لماذا.',
-    'أنت لست مقصّرًا. فقط لم يشرح لك أحد النظام من قبل.'
+    'المرتب بينزل كل شهر، بس آخر السنة مبيفضلش منه غير شوية.',
+    'فلوسك قاعدة في الحساب الجاري وبتخسر من قيمتها كل سنة.',
+    'مش عارف التأمين الصحي الحكومي ولا الخاص أحسن ليك.',
+    'جواب المعاش بتاعك لسه مقفول في الدرج.',
+    'عندك عقود حد باعهالك، ومش عارف بالظبط ليه.',
+    'إنت مش مقصّر. بس محدش شرحلك النظام قبل كده.'
   ],
-  sEyebrow: 'الركائز الأربع',
-  sH: 'أموالك تقوم على أربع ركائز.',
-  sLead: 'نراجع الأربع معك ونخبرك بأيها تبدأ أولًا.',
-  vcap: 'فيديو عميل قريبًا',
+  sEyebrow: 'الأعمدة الأربعة',
+  sH: 'فلوسك قايمة على أربع أعمدة.',
+  sLead: 'بنراجع الأربعة معاك ونقولك تبدأ بأنهي واحد الأول.',
+  vcap: 'فيديو عميل قريب',
   pillars: [
-    ['تأمينك الصحي', 'تدفع كل شهر قسطًا مرتفعًا، لكنك لم تقارن أبدًا هل التأمين الحكومي أم الخاص أنسب لك ولعائلتك. وهذا القرار غالبًا لا يمكن التراجع عنه لاحقًا.'],
-    ['بناء ثروتك', 'مدخراتك في الحساب أو في عقود لا تفهمها. والتضخم يأخذ منها جزءًا كل عام.'],
-    ['تقاعدك', 'التقاعد الحكومي يغطي جزءًا فقط من راتبك. وكمغترب تنقصك سنوات اشتراك أيضًا. ولا تعرف حجم فجوتك.'],
-    ['حمايتك', 'دخلك هو أهم ما تملك. إذا مرضت ولم تعد قادرًا على العمل، تدفع الدولة القليل فقط. هل أنت محمي؟']
+    ['تأمينك الصحي', 'بتدفع كل شهر قسط عالي، بس عمرك ما قارنت الحكومي ولا الخاص أنسب ليك ولعيلتك. والقرار ده غالبًا مينفعش ترجع فيه بعدين.'],
+    ['بناء ثروتك', 'فلوسك قاعدة في الحساب أو في عقود مش فاهمها. والتضخم بياخد منها حتة كل سنة.'],
+    ['معاشك', 'المعاش الحكومي بيغطي جزء بس من مرتبك. وكأجنبي ناقصك سنين اشتراك كمان. ومش عارف الفجوة عندك قد إيه.'],
+    ['تأمين دخلك', 'دخلك هو أهم حاجة عندك. لو تعبت ومبقتش قادر تشتغل، الدولة بتدفع حاجة بسيطة بس. إنت متأمّن؟']
   ],
-  cH: 'ما الذي تغطيه الثلاثون دقيقة فعلًا',
+  cH: 'الـ 30 دقيقة بتغطي إيه بالظبط',
   covers: [
-    'ننظر إلى أموالك بعين المحترف، لتذهب أموالك إلى حيث تفيدك فعلًا.',
-    'الحكومي أم الخاص: نحسب الاثنين براتبك، اليوم وعند التقاعد.',
-    'فجوة تقاعدك باليورو، صافية ومحسوبة مع التضخم.',
-    'هل قدرتك على العمل محمية بشكل صحيح، بجواب واضح: نعم أو لا.',
-    'كم تستطيع أن تستثمر شهريًا وفي أي إطار.',
-    'أي من عقودك الحالية مفيد وأيها لا.',
-    'في النهاية تحصل على كل شيء مكتوبًا كملف PDF وتقرر بهدوء.'
+    'بنبص على فلوسك بعين المحترف، عشان فلوسك تروح للمكان اللي يفيدك بجد.',
+    'حكومي ولا خاص: بنحسب الاتنين بمرتبك، النهارده ووقت المعاش.',
+    'فجوة معاشك باليورو، صافي ومحسوبة مع التضخم.',
+    'إنت متأمّن صح لو مقدرتش تشتغل؟ بإجابة واضحة: آه ولا لأ.',
+    'تقدر تستثمر قد إيه كل شهر وبأنهي شكل.',
+    'أنهي عقود من اللي عندك مفيدة وأنهي لأ.',
+    'وفي الآخر بتاخد كل حاجة مكتوبة PDF وتقرر على راحتك.'
   ],
-  photoPh: 'صورة قريبًا',
-  statH: 'أكثر من 1.000 جلسة مع أشخاص مثلك.',
-  statText: 'أطباء ومهندسون ومعلمون بنوا حياة جديدة في ألمانيا. فريقنا في هايدلبرغ يدير أكثر من 10 ملايين يورو من الأصول ويتحدث لغتك: العربية أو الألمانية أو الإنجليزية.',
-  objQ: '«ليس لدي وقت لذلك»',
-  objH: '30 دقيقة. عبر الفيديو. حتى في عطلة نهاية الأسبوع.',
-  objText: 'لا تحتاج إلى الذهاب إلى أي مكان ولا إلى تحضير أي شيء. نستشير يوميًا من 10 إلى 18، حتى السبت والأحد، من أي مكان في ألمانيا أو شخصيًا في هايدلبرغ.',
-  dH: 'مواعيد متاحة في الأيام القادمة',
-  dLead: 'نستشير يوميًا من 10 إلى 18. مجانًا، 30 دقيقة. تُحجز المواعيد قبل يومين على الأقل. المتاح الآن:',
-  today: 'اليوم', tomorrow: 'غدًا', open: 'اختر موعدًا', full: 'مهلة 48 ساعة', left0: 'غير متاح للحجز أونلاين',
-  bH: 'اختر موعدك بالأسفل',
-  bLead: 'اختر موعدًا لمحادثة قصيرة مع فريقنا. نرى معًا أين تقف وبماذا تبدأ أولًا.',
-  w1: 'املأ النموذج', w2: 'اختر الموعد',
+  photoPh: 'صورة قريب',
+  statH: 'أكتر من 1.000 جلسة مع ناس زيك.',
+  statText: 'دكاترة ومهندسين ومدرسين بنوا حياة جديدة في ألمانيا. فريقنا في هايدلبرغ بيتابع أكتر من 10 مليون يورو أصول وبيتكلم لغتك: عربي أو ألماني أو إنجليزي.',
+  objQ: '«معنديش وقت للكلام ده»',
+  objH: '30 دقيقة. بالفيديو. حتى في الويك إند.',
+  objText: 'مش محتاج تروح أي مكان ولا تحضّر أي حاجة. بنستشير كل يوم من 10 لـ 18، حتى السبت والحد، من أي مكان في ألمانيا أو وش لوش في هايدلبرغ.',
+  dH: 'مواعيد فاضية في الأيام الجاية',
+  dLead: 'بنستشير كل يوم من 10 لـ 18. ببلاش، 30 دقيقة. المواعيد بتتحجز قبلها بيومين على الأقل. الفاضي دلوقتي:',
+  today: 'النهارده', tomorrow: 'بكرة', open: 'اختار ميعاد', full: 'مهلة 48 ساعة', left0: 'مش متاح للحجز أونلاين',
+  bH: 'اختار ميعادك تحت',
+  bLead: 'اختار ميعاد لمكالمة قصيرة مع فريقنا. بنشوف سوا إنت فين ولازم تبدأ بإيه الأول.',
+  w1: 'املا الفورم', w2: 'اختار الميعاد',
   back: '→ رجوع',
-  wTitle: 'فحص مالي مجاني',
-  wLead: 'يسعدنا التحدث معك. سجّل بياناتك باختصار ثم اختر موعدك.',
-  phPh: 'رقم الهاتف', first: 'الاسم الأول *', last: 'اسم العائلة *',
-  consent: 'أوافق على أن يتواصل معي يلا فينانزن (ليندا بولاتشيك وكريم عادل) عبر الهاتف أو واتساب أو البريد الإلكتروني لتحديد الفحص المالي المجاني وإجرائه. تُحفظ بياناتي لهذا الغرض في نظام لإدارة العملاء (monday.com). يمكنني سحب هذه الموافقة في أي وقت. المزيد في',
+  wTitle: 'فحص مالي ببلاش',
+  wLead: 'يسعدنا نتكلم معاك. اكتب بياناتك بسرعة وبعدين اختار ميعادك.',
+  phPh: 'رقم التليفون', first: 'الاسم الأول *', last: 'اسم العيلة *',
+  consent: 'موافق إن YallaFinanzen (ليندا بولاتشيك وكريم عادل) يكلموني في التليفون أو واتساب أو الإيميل عشان نحدد ميعاد الفحص المالي المجاني ونعمله. بياناتي بتتحفظ عشان كده في نظام لإدارة العملاء (monday.com). أقدر ألغي الموافقة دي في أي وقت. أكتر في',
   priv: 'سياسة الخصوصية',
-  continue: 'متابعة',
-  thanks: 'شكرًا، %n! اختر الآن موعدك. إذا لم تجد موعدًا مناسبًا، سنتواصل معك خلال 24 ساعة.',
-  calLink: 'التقويم لا يظهر؟ اختر موعدك من هنا مباشرة',
- rNote: 'التقييمات من ملفنا التجاري على Google (بعضها مختصر أو مترجم) ومن أشخاص قدّمنا لهم الاستشارة. لا نتحقق تقنيًا مما إذا كان كل تقييم على Google صادرًا من عميل لدينا.',
- calGateText: 'التقويم مقدَّم من Calendly (الولايات المتحدة). عند تحميله فقط تُنقل بيانات مثل عنوان IP واسمك وبريدك الإلكتروني إلى Calendly، وقد يضع Calendly ملفات تعريف الارتباط. المزيد في',
- calGateBtn: 'تحميل التقويم',
-  cbLink: 'ليس لديك وقت لاختيار موعد؟ سنتصل بك',
-  cbTitle: 'تفضّل أن نتصل بك؟',
-  cbLead: 'اترك رقمك واختر ما يهمك. سيتواصل معك فريقنا لتحديد الموعد معك.',
-  cbTopics: 'ما الذي يهمك؟ (يمكن اختيار أكثر من واحد)',
-  cbTopicList: ['التأمين الصحي', 'بناء الثروة', 'التقاعد', 'الحماية', 'العقار'],
-  cbWhen: 'متى يناسبك أن نتصل؟',
-  cbTimes: ['صباحًا', 'بعد الظهر', 'مساءً', 'أي وقت'],
-  cbConsent: 'أطلب من يلا فينانزن (ليندا بولاتشيك وكريم عادل) التواصل معي هاتفيًا أو عبر واتساب لتحديد موعد للفحص المالي المجاني. تُحفظ بياناتي لهذا الغرض في نظام لإدارة العملاء (monday.com). يمكنني سحب هذه الموافقة في أي وقت. المزيد في',
-  cbErr: 'يرجى اختيار موضوع واحد على الأقل.',
-  cbSubmit: 'اطلب اتصالًا',
-  cbThanks: 'شكرًا، %n! سيتواصل معك فريقنا خلال 24 ساعة (يوميًا بين 10 و18).',
-  rEyebrow: 'لا تعتمد على كلامنا فقط',
-  rH: 'ماذا يقول عملاؤنا',
-  rLead: 'تقييمات حقيقية على Google من أشخاص في وضعك.',
-  rSrc: 'تقييم Google · مترجم من الألمانية',
+  continue: 'كمّل',
+  thanks: 'شكرًا يا %n! اختار ميعادك دلوقتي. لو ملقتش ميعاد مناسب، هنكلمك خلال 24 ساعة.',
+  calLink: 'التقويم مش ظاهر؟ اختار ميعادك من هنا على طول',
+ rNote: 'التقييمات من صفحتنا على Google (بعضها متختصر أو مترجم) ومن ناس عملنالهم استشارة. إحنا مش بنتأكد تقنيًا إن كل تقييم على Google جاي من عميل عندنا.',
+ calGateText: 'التقويم من Calendly (أمريكا). لما يتحمّل بس، بيانات زي عنوان الـ IP واسمك وإيميلك بتتبعت لـ Calendly، وCalendly ممكن يحط كوكيز. أكتر في',
+ calGateBtn: 'حمّل التقويم',
+  cbLink: 'معندكش وقت تختار ميعاد؟ إحنا نكلمك',
+  cbTitle: 'تحب إحنا نكلمك؟',
+  cbLead: 'سيب رقمك واختار اللي يهمك. فريقنا هيكلمك عشان نحدد الميعاد سوا.',
+  cbTopics: 'إيه اللي يهمك؟ (ينفع تختار أكتر من واحد)',
+  cbTopicList: ['التأمين الصحي', 'بناء الثروة', 'تأمين المعاش', 'تأمين الدخل', 'العقار'],
+  cbWhen: 'إمتى يناسبك نكلمك؟',
+  cbTimes: ['الصبح', 'بعد الضهر', 'بالليل', 'أي وقت'],
+  cbConsent: 'عاوز YallaFinanzen (ليندا بولاتشيك وكريم عادل) يكلموني في التليفون أو واتساب عشان نحدد ميعاد للفحص المالي المجاني. بياناتي بتتحفظ عشان كده في نظام لإدارة العملاء (monday.com). أقدر ألغي الموافقة دي في أي وقت. أكتر في',
+  cbErr: 'اختار موضوع واحد على الأقل لو سمحت.',
+  cbSubmit: 'اطلب مكالمة',
+  cbThanks: 'شكرًا يا %n! فريقنا هيكلمك خلال 24 ساعة (كل يوم من 10 لـ 18).',
+  rEyebrow: 'متصدقش كلامنا وبس',
+  rH: 'عملاءنا بيقولوا إيه',
+  rLead: 'تقييمات حقيقية على Google من ناس في نفس وضعك.',
+  rSrc: 'تقييم Google · مترجم من الألماني',
   reviews: [
-    ['كطبيب عربي في ألمانيا لم أكن متأكدًا كيف أجمع بين التأمين الصحي الخاص والتقاعد وبناء الثروة بشكل صحيح. كان مهمًا لي أن تؤخذ التزاماتي العائلية ووضعي الدولي بعين الاعتبار. كانت الاستشارة واضحة ومنظمة ودون أي ضغط. اليوم أعرف بالضبط ما هي خطوتي التالية.', 'علي ز.', 'طبيب، توبينغن'],
-    ['قبل الاستشارة كانت لدي عقود ادخار مختلفة، لكن بدون خطة واضحة. حلّل كريم معي أهدافي وهامشي الشهري ومدى استعدادي للمخاطرة. الآن لدي استراتيجية واضحة للاحتياطي وبناء الثروة على المدى الطويل ومستقبلي المالي في ألمانيا.', 'منيب أ.', 'مهندس، شتوتغارت'],
-    ['أردت شراء عقار في ألمانيا، لكنني لم أكن أعرف كم رأس المال الخاص المناسب […]. ساعدتني الاستشارة على تقييم […] التأمين والعبء طويل المدى بشكل واقعي. كان العمل مع كريم رائعًا، وأنصح به بشدة.', 'حبيبة ت.', 'معلمة، ميونخ'],
-    ['كمغترب كان من المفيد جدًا لي أن تُشرح المواضيع المالية والتأمينية الألمانية المعقدة بطريقة مفهومة. كما أن التواصل بالعربية والإنجليزية والألمانية سهّل أشياء كثيرة. لأول مرة شعرت أنني أفهم قراراتي المالية حقًا.', 'أحمد ح.', 'لاعب تنس طاولة في الدوري الألماني، مانهايم']
+    ['كدكتور عربي في ألمانيا مكنتش متأكد إزاي أجمع بين التأمين الصحي الخاص والمعاش وبناء الثروة صح. كان مهم عندي إن التزاماتي العائلية ووضعي الدولي يتحطوا في الاعتبار. الاستشارة كانت واضحة ومنظمة ومن غير أي ضغط. النهارده عارف بالظبط خطوتي الجاية إيه.', 'Ali Z.', 'دكتور، توبينغن'],
+    ['قبل الاستشارة كان عندي عقود ادخار مختلفة، بس من غير خطة واضحة. كريم حلّل معايا أهدافي والمبلغ اللي أقدر أوفره كل شهر وأنا مستعد أخاطر قد إيه. دلوقتي عندي استراتيجية واضحة للاحتياطي وبناء الثروة على المدى الطويل ومستقبلي المالي في ألمانيا.', 'Moneeb A.', 'مهندس، شتوتغارت'],
+    ['كنت عاوزة أشتري عقار في ألمانيا، بس مكنتش عارفة رأس المال الخاص المناسب قد إيه […]. الاستشارة ساعدتني أقيّم […] التأمين والعبء على المدى الطويل بشكل واقعي. الشغل مع كريم كان حلو جدًا، وأنصح بيه جدًا.', 'Habiba T.', 'مدرّسة، ميونخ'],
+    ['كأجنبي كان مفيد جدًا ليا إن مواضيع الفلوس والتأمين الألمانية المعقدة تتشرح بطريقة مفهومة. وكمان الكلام بالعربي والإنجليزي والألماني سهّل حاجات كتير. لأول مرة حسيت إني فاهم قراراتي المالية بجد.', 'Ahmed H.', 'لاعب تنس طاولة في الدوري الألماني، مانهايم']
   ],
   faqs: [
-    ['هل يكلّف الفحص المالي شيئًا؟', 'لا. الثلاثون دقيقة مجانية.'],
-    ['كيف تكسب المال؟', 'إذا قررت بعد الجلسة إبرام عقد، تدفع الشركة عمولة، تحصل منها ليندا بولاتشيك التي تقدّم لك الاستشارة، وكريم عادل مقابل التواصل الأولي. الاستشارة نفسها لا تكلفك شيئًا، وقرار التوقيع لك وحدك.'],
-    ['هل يجب أن أوقّع على شيء؟', 'لا. تحصل على خطتك كملف PDF وتقرر بهدوء إن كنت ستنفذها ومع من.'],
-    ['هل لغتي الألمانية جيدة بما يكفي؟', 'نتحدث العربية والألمانية والإنجليزية. أنت تختار اللغة.'],
-    ['هل يمكن أن تتم الجلسة عبر الإنترنت؟', 'نعم، عبر الفيديو من أي مكان في ألمانيا، أو شخصيًا في مكتبنا في هايدلبرغ.']
+    ['الفحص المالي بفلوس؟', 'لأ. الـ 30 دقيقة ببلاش.'],
+    ['إنتوا بتكسبوا منين؟', 'لو قررت بعد الجلسة تمضي عقد، الشركة بتدفع عمولة، وبياخد منها ليندا بولاتشيك اللي بتقدّملك الاستشارة، وكريم عادل عشان التواصل الأولاني. الاستشارة نفسها مش بتكلفك حاجة، وقرار الإمضا ليك إنت لوحدك.'],
+    ['لازم أمضي على حاجة؟', 'لأ. بتاخد خطتك PDF وتقرر على راحتك هتنفّذها ولا لأ ومع مين.'],
+    ['الألماني بتاعي كويس كفاية؟', 'بنتكلم عربي وألماني وإنجليزي. إنت اللي تختار اللغة.'],
+    ['ينفع الجلسة تبقى أونلاين؟', 'آه، بالفيديو من أي مكان في ألمانيا، أو وش لوش في مكتبنا في هايدلبرغ.']
   ],
-  fH: 'مستعد لترتيب أموالك؟',
-  fText: '30 دقيقة. مجانًا.\nبالعربية أو الألمانية أو الإنجليزية.',
+  fH: 'جاهز ترتّب فلوسك؟',
+  fText: '30 دقيقة. ببلاش.\nبالعربي أو الألماني أو الإنجليزي.',
   imp: 'بيانات الناشر', dat: 'الخصوصية', erst: 'معلومات أولية',
   locale: 'ar'
 },
 en: {
   topicName: { krankenkasse: 'Health insurance', vermoegen: 'Wealth building', rente: 'Retirement', bu: 'Income protection', immobilien: 'Property' },
   top: 'Free finance check · Arabic · German · English · Slots open now',
-  h1: 'Doctors & engineers in Germany:',
+  h1: 'In Germany:',
   h2: {
     allgemein: "Get your finances in Germany in order, step by step.",
     krankenkasse: 'Stop paying too much for your health insurance.',
@@ -843,5 +846,6 @@ document.getElementById('bookForm').addEventListener('submit', function (e) {
   document.querySelector('[data-step2]').classList.add('on');
 });
 </script>
+<script src="/js/menu.js" defer></script>
 </body>
 </html>

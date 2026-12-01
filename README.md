@@ -9,6 +9,8 @@ Was die Seite technisch nutzt (Grundlage der Datenschutzerklärung): Hosting Net
 
 `versicherung.html` (/versicherung), `investment.html` (/investment) und `start.html` (/start) sind 1:1-Kopien der Guides, die vorher als Claude-Links geteilt wurden (Versicherungs-Guide, Investment-Guide, Bio-Link-Seite). Kontakt nur über WhatsApp/Telefon, kein Formular, `noindex`. Einzige Änderung zum Original: Schrift Tajawal lokal statt Google Fonts (CSP/Datenschutz). Textänderungen hier direkt in der HTML-Datei machen.
 
+`beratung.html` (/beratung, /beratung/ar, /beratung/en): Ablauf der Beratung in 5 Schritten, erster Instagram-Profillink. Animationen mit GSAP + ScrollTrigger, lokal in `js/` (GSAP Standard-Lizenz, kostenlos auch kommerziell). Texte stehen im `T`-Objekt im Skript (DE/AR/EN).
+
 `check.html`, `invest.html`, `investieren.html` und `preise.html` sind fast identische Landingpage-Varianten für Werbung und bleiben bewusst auf `noindex` (doppelte Inhalte). Alle anderen Seiten sind für Suchmaschinen freigegeben.
 
 ## monday.com-Anbindung
@@ -55,3 +57,8 @@ Tests: `node --test tests/`
 - **Ratgeber-Seiten** (`*-heidelberg/`, `en/`, `ar/`), `sitemap.xml` und `llms.txt` werden aus den Guide-Texten erzeugt (Generator `website/build/seo-pages.py` im Projektordner). Wortlaut der Guides nicht hier ändern, sondern in den Guide-Quellen und neu erzeugen.
 - **Strukturierte Daten** (schema.org JSON-LD) im `<head>` der Startseite: Firma, Adresse, Telefon, Personen, Themen, FAQ. Bei Änderung von Adresse/Telefon auch dort, in `llms.txt` und im Generator anpassen.
 - `robots.txt` erlaubt alle Suchmaschinen und KI-Crawler.
+
+## Startseite: Bausteine nach Vorbild Beratungs-Websites
+Reihenfolge: Hero (2. Button zu /beratung) → Zahlen → Karim-Video (versteckt, bis `HOME_VIDEO` gesetzt ist) → Investment-Guide (Vermögen, PDF 02) → „Worum wir uns kümmern“ (5 Karten, verlinkt auf die Ratgeber-Seiten) → „Wie wir arbeiten“ + Folge uns + Kennzahlen → Bewertungen zum Wischen → „Das zeichnet unsere Beratung aus“ → 5-Schritte-Ablauf → Themen-Videos/Guides → 30-Min-Check → Über mich → Termin → FAQ.
+Einstellungen oben im Skript von `index.html`: `HOME_VIDEO` (Datei in `videos/`), `HOME_FACTS` (Jahre, Kunden, ProvenExpert-Link/-Note; leere Werte = Kachel ausgeblendet), `SOCIAL_LINKS` (Instagram, TikTok, Facebook; leere Links ausgeblendet).
+`js/invite.js`: Einladungs-Popup nach 60 Sekunden Inaktivität, einmal pro Sitzung, nicht wenn das Formular sichtbar ist oder schon getippt wurde.

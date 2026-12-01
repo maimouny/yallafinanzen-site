@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostenlosen Termin vereinbaren | Yalla Finanzen</title>
+<meta name="description" content="In vier kurzen Schritten zu deinem kostenlosen Beratungstermin, auf Arabisch, Deutsch oder Englisch.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://yallafinanzen.de/termin">
+<meta name="theme-color" content="#1b1c2c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/ratgeber.css">
+<style>
+.fn{max-width:560px;margin:0 auto;padding:36px 20px 64px}
+.fn-bar{height:6px;border-radius:6px;background:#e8e8e8;overflow:hidden;margin:0 0 30px}
+.fn-bar i{display:block;height:100%;width:25%;background:#f2614d;border-radius:6px;transition:width .3s}
+.fn h1{font-size:22px;line-height:1.3;margin:0 0 6px;color:#193329}
+.fn .sub{margin:0 0 18px;color:#4b5b54;font-size:15px}
+.fn-step{display:none}.fn-step.on{display:block}
+.opts{display:flex;flex-direction:column;gap:10px;margin:14px 0 6px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;padding:14px 16px;border:1.5px solid #e1e3e6;border-radius:14px;background:#fff;color:#193329;font:inherit;font-size:16px;text-align:start;cursor:pointer}
+.opt b{flex:none;width:28px;height:28px;border-radius:7px;background:#eef0f2;color:#4b5b54;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.opt[aria-pressed="true"]{border-color:#f2614d;box-shadow:0 0 0 3px rgba(242,97,77,.18)}
+.opt[aria-pressed="true"] b{background:#f2614d;color:#fff}
+.hint{font-size:13px;color:#6b7a73;margin:4px 0 0}
+.fn label{display:block;font-weight:700;font-size:15px;margin:16px 0 6px;color:#193329}
+.fn input[type=text],.fn input[type=email],.fn input[type=tel],.fn select{width:100%;min-height:52px;padding:0 16px;border:1.5px solid #e1e3e6;border-radius:14px;font:inherit;font-size:16px;color:#193329;background:#fff}
+.fn input:focus,.fn select:focus{outline:none;border-color:#f2614d;box-shadow:0 0 0 3px rgba(242,97,77,.18)}
+.fn .stack{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.tel{display:flex;gap:8px}.tel select{width:auto;flex:none;padding:0 8px;direction:ltr}.tel input{flex:1;min-width:0;direction:ltr}
+.consent{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important;font-size:13.5px!important;line-height:1.55;color:#4b5b54!important;margin-top:18px!important}
+.consent input{flex:none;width:22px;height:22px;margin-top:2px;accent-color:#f2614d}
+.consent a{color:#c63f2c}
+.err{color:#c62828;font-size:14.5px;margin:16px 0 0;min-height:1em}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px}
+.back{background:none;border:0;font:inherit;font-weight:700;color:#6b7a73;cursor:pointer;padding:12px 4px}
+.next{border:0;border-radius:14px;padding:15px 30px;background:linear-gradient(180deg,#ff7a63,#f2614d);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer;margin-inline-start:auto}
+.next:disabled{opacity:.6;cursor:wait}
+.done{text-align:center}
+.done .ok{width:64px;height:64px;border-radius:50%;background:#f2614d;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:32px;margin:6px 0 16px}
+.done .cta,.done .btn-wa{display:block;width:100%;max-width:360px;margin:12px auto 0;text-align:center;padding:15px 20px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-wa{border:2px solid #193329;color:#193329}
+.lang-ar .opt,.lang-ar .fn{font-family:'Tajawal','Poppins',system-ui,sans-serif}
+.lang-ar .fn h1{line-height:1.5}
+.bar-in{padding-inline-end:72px}
+.intro h1{font-size:24px;margin-bottom:4px}
+.vid{position:relative;width:100%;aspect-ratio:9/12;max-height:62vh;border-radius:18px;overflow:hidden;background:radial-gradient(120% 80% at 80% 10%,#2b5545 0%,#193329 60%,#0f241c 100%);margin:14px 0 18px}
+.vid video{display:block;width:100%;height:100%;object-fit:cover;background:#193329}
+.vid .play{border:0;cursor:pointer;z-index:2}.vid.playing .play{display:none}
+.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.vid .play:after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #f2614d;margin-left:5px}
+.vid .soon{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(13,31,25,.92),rgba(13,31,25,0));color:#fff;font-weight:700;font-size:15px;text-align:center}
+.go{display:block;width:100%;border:0;border-radius:999px;padding:17px 20px;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 8px 24px rgba(242,97,77,.35);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.offer-tag{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:999px;background:#fff1ee;color:#c63f2c;font-weight:700;font-size:13px}
+.promise{display:flex;gap:10px;align-items:flex-start;margin:16px 0 4px;padding:12px 14px;border:1px solid #e8e8e8;border-radius:14px;font-size:14px;line-height:1.5;color:#4b5b54}.promise svg{flex:none;margin-top:1px}.promise b{color:#193329}
+.intro .hint{text-align:center;margin-top:10px}
+.slots{display:block;font-size:13px;font-weight:600;color:#c63f2c;margin:-8px 0 14px}.intro .slots{text-align:center;margin:10px 0 0}
+</style>
+</head>
+<body class="lang-de">
+<script src="/js/transition.js"></script>
+<header class="bar" data-ylbar><div class="wrap bar-in">
+<a class="brand" href="/" data-home>YALLA <b>FINANZEN</b></a>
+<nav class="langs" aria-label="Sprache"><a href="?lang=de" hreflang="de" data-l="de">DE</a><a href="?lang=ar" hreflang="ar" data-l="ar">عربي</a><a href="?lang=en" hreflang="en" data-l="en">EN</a></nav>
+</div></header>
+
+<form name="termin" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="telefon"><input name="email"><input name="thema"><input name="beruf"><input name="guide"><input name="sprache"><input name="einwilligung"><input name="datenschutz_stand"><input name="zeit"><input name="seite"></form>
+
+<main class="fn">
+<div class="fn-bar" aria-hidden="true"><i id="bar"></i></div>
+
+<section class="fn-step intro" data-step="0">
+<span class="offer-tag" data-t="offer"></span>
+<h1 id="introH"></h1>
+<p class="sub" data-t="introSub"></p>
+<div class="vid" id="vid"></div>
+<button type="button" class="go" id="introGo" data-t="introBtn"></button>
+<p class="slots" data-slots></p>
+<div class="promise"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2614d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><b data-t="promiseH"></b> <span data-t="promise"></span></span></div>
+<p class="hint" data-t="introHint"></p>
+</section>
+
+<section class="fn-step on" data-step="1">
+<span class="offer-tag" data-t="offer"></span>
+<h1 data-t="q1"></h1>
+<p class="sub" data-t="q1sub"></p>
+<p class="slots" data-slots></p>
+<div class="opts" id="topics"></div>
+<p class="hint" data-t="multi"></p>
+</section>
+
+<section class="fn-step" data-step="2">
+<h1 data-t="q2"></h1>
+<div class="opts" id="jobs"></div>
+</section>
+
+<section class="fn-step" data-step="3">
+<h1 data-t="q3"></h1>
+<div class="stack">
+<input type="text" id="first" autocomplete="given-name" data-ph="first" aria-label="Vorname">
+<input type="text" id="last" autocomplete="family-name" data-ph="last" aria-label="Nachname">
+</div>
+</section>
+
+<section class="fn-step" data-step="4">
+<h1 data-t="q4"></h1>
+<p class="sub" data-t="q4sub"></p>
+<div class="promise"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2614d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><b data-t="promiseH"></b> <span data-t="promise"></span></span></div>
+<label for="email" data-t="email"></label>
+<input type="email" id="email" autocomplete="email" placeholder="name@beispiel.de">
+<label for="phone" data-t="phone"></label>
+<div class="tel"><select id="cc" aria-label="Ländervorwahl"></select><input type="tel" id="phone" autocomplete="tel-national" inputmode="tel" placeholder="163 1234567"></div>
+<label class="consent"><input type="checkbox" id="consent"><span><span data-t="consent"></span> <a href="/datenschutz.html" target="_blank" data-t="priv"></a></span></label>
+</section>
+
+<section class="fn-step done" data-step="5">
+<div class="ok" aria-hidden="true">✓</div>
+<h1 id="thanks"></h1>
+<p class="sub" data-t="doneSub"></p>
+<a class="cta" id="cal" href="https://calendly.com/karimelmaimouny/30-60mins" target="_blank" rel="noopener" data-t="cal"></a>
+<a class="btn-wa" href="https://wa.me/491631549878" target="_blank" rel="noopener" data-t="wa"></a>
+</section>
+
+<p class="err" id="err" role="alert"></p>
+<div class="nav" id="nav"><button type="button" class="back" id="back" data-t="back"></button><button type="button" class="next" id="next"></button></div>
+</main>
+
+<footer class="foot"><div class="wrap">
+<p><strong>Yalla Finanzen</strong> · Uferstraße 12, 69120 Heidelberg · <a href="tel:+491631549878" dir="ltr">0163 1549878</a></p>
+<p><a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>
+</div></footer>
+
+<script src="/lead-send.js"></script>
+<script>
+(function () {
+  var T = {
+    de: {
+      title: 'Kostenlosen Termin vereinbaren | Yalla Finanzen',
+      q1: 'Zu welchem Thema möchtest du dich beraten lassen?', q1sub: '100 % kostenlos und unverbindlich.', multi: 'Mehrfachauswahl möglich · mit „Weiter“ bestätigen',
+      topics: [['kv', 'Private Krankenversicherung'], ['rente', 'Altersvorsorge'], ['vermoegen', 'Vermögensaufbau & ETF'], ['kinder', 'Kindervorsorge'], ['zulagen', 'Zulagen vom Staat'], ['bu', 'Berufsunfähigkeit & Einkommensschutz'], ['immobilien', 'Immobilie bar kaufen & vermieten']],
+      q2: 'Wie ist dein beruflicher Status?', jobs: ['Angestellte/r', 'Beamte/r', 'Selbstständige/r', 'Student/in', 'Auszubildende/r'],
+      q3: 'Wie heißt du?', first: 'Vorname', last: 'Nachname',
+      q4: 'Wie erreichen wir dich?', q4sub: 'Wir nutzen deine Angaben nur, um dich für die Beratung zu kontaktieren. Garantiert kein Spam.',
+      email: 'Deine E-Mail-Adresse', phone: 'Deine Telefonnummer',
+      consent: 'Ich willige ein, dass Yalla Finanzen (Linda Polatschek und Karim Adel) mich telefonisch, per WhatsApp oder per E-Mail kontaktiert, um meinen kostenlosen Termin zu vereinbaren. Ich kann das jederzeit widerrufen. Mehr in der', priv: 'Datenschutzerklärung.',
+      back: 'Zurück', next: 'Weiter', submit: 'Kostenlosen Termin anfragen',
+      e1: 'Bitte wähle mindestens ein Thema.', e2: 'Bitte wähle deinen beruflichen Status.', e3: 'Bitte Vor- und Nachnamen angeben.', eMail: 'Bitte gib eine gültige E-Mail-Adresse ein.', ePhone: 'Bitte gib eine gültige Telefonnummer ein.', eConsent: 'Bitte bestätige die Einwilligung.',
+      thanks: 'Danke, {n}! Wir melden uns innerhalb von 24 Stunden.', doneSub: 'Du willst nicht warten? Dann such dir direkt einen Termin aus oder schreib uns auf WhatsApp.', cal: 'Direkt kostenlosen Termin wählen', wa: 'Auf WhatsApp schreiben', home: '/',
+      introSub: 'Ich erkläre dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', offer: 'Dein Finanz-Plan in 30 Minuten – kostenlos', promiseH: 'Unser Versprechen:', promise: "Im ersten Gespräch unterschreibst du nichts. Hat es dir nichts gebracht? Ein Wort, und wir melden uns nie wieder.", introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
+    },
+    en: {
+      title: 'Book a free appointment | Yalla Finanzen',
+      q1: 'Which topic would you like advice on?', q1sub: '100% free, no obligation.', multi: 'You can pick more than one · confirm with "Next"',
+      topics: [['kv', 'Private health insurance'], ['rente', 'Retirement planning'], ['vermoegen', 'Investing & ETFs'], ['kinder', 'Saving for your child'], ['zulagen', 'State subsidies'], ['bu', 'Income protection'], ['immobilien', 'Buying property in cash to rent out']],
+      q2: 'What is your job status?', jobs: ['Employee', 'Civil servant', 'Self-employed', 'Student', 'Apprentice'],
+      q3: 'What is your name?', first: 'First name', last: 'Last name',
+      q4: 'How can we reach you?', q4sub: 'We only use your details to contact you about your consultation. No spam, guaranteed.',
+      email: 'Your email address', phone: 'Your phone number',
+      consent: 'I agree that Yalla Finanzen (Linda Polatschek and Karim Adel) may contact me by phone, WhatsApp or email to arrange my free appointment. I can withdraw this at any time. More in the', priv: 'privacy policy.',
+      back: 'Back', next: 'Next', submit: 'Request a free appointment',
+      e1: 'Please pick at least one topic.', e2: 'Please pick your job status.', e3: 'Please enter your first and last name.', eMail: 'Please enter a valid email address.', ePhone: 'Please enter a valid phone number.', eConsent: 'Please confirm your consent.',
+      thanks: 'Thank you, {n}! We will get back to you within 24 hours.', doneSub: "Don't want to wait? Pick a time right away or message us on WhatsApp.", cal: 'Pick a free appointment now', wa: 'Message us on WhatsApp', home: '/?lang=en',
+      introSub: 'In this short video I explain what really matters.', introBtn: 'Book a free appointment', offer: 'Your financial plan in 30 minutes – free', promiseH: 'Our promise:', promise: "You sign nothing in the first call. Didn't help you? One word and we'll never contact you again.", introHint: '100% free · takes just 1 minute', soon: 'Video coming soon'
+    },
+    ar: {
+      title: 'احجز ميعادك ببلاش | YallaFinanzen',
+      q1: 'عاوز استشارة في أنهي موضوع؟', q1sub: 'ببلاش 100 % ومن غير أي التزام.', multi: 'تقدر تختار أكتر من حاجة · وبعدين دوس "التالي"',
+      topics: [['kv', 'التأمين الصحي الخاص'], ['rente', 'تأمين المعاش'], ['vermoegen', 'الاستثمار والـ ETF'], ['kinder', 'استثمار لمستقبل أطفالك'], ['zulagen', 'فلوس من الدولة'], ['bu', 'تأمين الدخل'], ['immobilien', 'تشتري شقة كاش وتأجّرها']],
+      q2: 'إنت شغال إيه؟', jobs: ['موظف', 'موظف حكومي (Beamter)', 'شغال حر', 'طالب', 'بتتعلم مهنة (Ausbildung)'],
+      q3: 'اسمك إيه؟', first: 'الاسم الأول', last: 'اسم العيلة',
+      q4: 'نوصلك إزاي؟', q4sub: 'بنستخدم بياناتك بس عشان نكلمك عن الاستشارة. من غير أي سبام.',
+      email: 'الإيميل بتاعك', phone: 'رقم تليفونك',
+      consent: 'موافق إن YallaFinanzen (ليندا بولاتشيك وكريم عادل) يكلموني في التليفون أو واتساب أو الإيميل عشان نحدد ميعادي المجاني. أقدر ألغي الموافقة دي في أي وقت. أكتر في', priv: 'سياسة الخصوصية.',
+      back: 'رجوع', next: 'التالي', submit: 'اطلب ميعادك ببلاش',
+      e1: 'اختار موضوع واحد على الأقل.', e2: 'اختار إنت شغال إيه.', e3: 'اكتب اسمك الأول واسم العيلة.', eMail: 'اكتب إيميل صح.', ePhone: 'اكتب رقم تليفون صح.', eConsent: 'لازم توافق الأول.',
+      thanks: 'شكرًا يا {n}! هنكلمك خلال 24 ساعة.', doneSub: 'مش عاوز تستنى؟ اختار ميعادك على طول أو ابعتلنا واتساب.', cal: 'اختار ميعادك ببلاش دلوقتي', wa: 'ابعتلنا واتساب', home: '/?lang=ar',
+      introSub: 'بشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', offer: 'خطتك المالية في 30 دقيقة – ببلاش', promiseH: 'وعدنا ليك:', promise: "في أول مكالمة مش هتمضي على أي حاجة. ولو محستش إنها فادتك، قول كلمة واحدة ومش هنكلمك تاني خالص.", introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
+    }
+  };
+  // Themen-Videos: Pfad pro Sprache eintragen, z. B. bu: { ar: '/videos/bu-ar.mp4', de: '', en: '' }. Fehlt eine Sprache, kommt ar, dann en, dann de.
+  // Freie Termine diese Woche (gleiche Zahl wie WEEK_SLOTS in index.html)
+  var WEEK_SLOTS = 6;
+  var TOPIC_VIDEOS = { bu: {}, kv: {}, rente: {}, vermoegen: {}, kinder: {}, zulagen: {}, immobilien: {} };
+  var CC = [['🇩🇪','+49'],['🇦🇹','+43'],['🇨🇭','+41'],['🇪🇬','+20'],['🇲🇦','+212'],['🇩🇿','+213'],['🇹🇳','+216'],['🇸🇾','+963'],['🇯🇴','+962'],['🇱🇧','+961'],['🇮🇶','+964'],['🇵🇸','+970'],['🇸🇦','+966'],['🇦🇪','+971'],['🇹🇷','+90'],['🇬🇧','+44'],['🇫🇷','+33'],['🇳🇱','+31'],['🇺🇸','+1']];
+  var q = new URLSearchParams(location.search);
+  var lang = (q.get('lang') || (/^ar/i.test(navigator.language || '') ? 'ar' : 'de')).toLowerCase();
+  if (!T[lang]) lang = 'de';
+  var t = T[lang], step = 1, topics = {}, job = null;
+  var pre = { krankenkasse: 'kv', kv: 'kv', etf: 'vermoegen' }[q.get('thema')] || q.get('thema');
+  if (pre && t.topics.some(function (x) { return x[0] === pre; })) topics[pre] = true;
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.body.className = 'lang-' + lang;
+  document.title = t.title;
+  document.querySelector('[data-home]').href = t.home;
+  document.querySelectorAll('[data-l]').forEach(function (a) {
+    var p = new URLSearchParams(location.search); p.set('lang', a.dataset.l); a.href = '?' + p.toString();
+    if (a.dataset.l === lang) a.setAttribute('aria-current', 'true');
+  });
+  document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll('[data-slots]').forEach(function (el) { el.textContent = ({ de: 'Diese Woche noch %n Termine frei', ar: 'فاضل %n مواعيد بس الأسبوع ده', en: 'Only %n slots left this week' })[lang].replace('%n', WEEK_SLOTS); });
+  document.querySelectorAll('[data-ph]').forEach(function (el) { el.placeholder = t[el.dataset.ph]; el.setAttribute('aria-label', t[el.dataset.ph]); });
+  var sel = document.getElementById('cc');
+  CC.forEach(function (c) { var o = document.createElement('option'); o.value = c[1]; o.textContent = c[0] + ' ' + c[1]; sel.appendChild(o); });
+
+  var intro = !!(pre && topics[pre]);
+  if (intro) {
+    document.getElementById('introH').textContent = t.topics.filter(function (x) { return x[0] === pre; })[0][1];
+    var vs = TOPIC_VIDEOS[pre] || {}, src = vs[lang] || vs.ar || vs.en || vs.de || '';
+    var box = document.getElementById('vid');
+    if (src) {
+      // Kein Titelbild: erstes Bild aus dem Video, Play in der Mitte startet mit Ton
+      box.innerHTML = '<video playsinline preload="auto"></video><button type="button" class="play" aria-label="Play"></button>';
+      var v0 = box.firstChild; v0.src = src + '#t=0.1';
+      box.lastChild.addEventListener('click', function () { v0.controls = true; box.classList.add('playing'); v0.play(); });
+      v0.addEventListener('play', function () { box.classList.add('playing'); v0.controls = true; });
+    }
+    else { box.innerHTML = '<span class="play" aria-hidden="true"></span><span class="soon"></span>'; box.lastChild.textContent = t.soon; }
+    document.getElementById('introGo').addEventListener('click', function () { var v = box.querySelector('video'); if (v) v.pause(); go(1); });
+  }
+
+  function letter(i) { return String.fromCharCode(65 + i); }
+  function optBtn(label, i, pressed, onClick) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+    b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+    b.innerHTML = '<b>' + letter(i) + '</b><span></span>'; b.lastChild.textContent = label;
+    b.addEventListener('click', onClick); return b;
+  }
+  var tWrap = document.getElementById('topics');
+  t.topics.forEach(function (x, i) {
+    tWrap.appendChild(optBtn(x[1], i, topics[x[0]], function () {
+      topics[x[0]] = !topics[x[0]]; this.setAttribute('aria-pressed', topics[x[0]] ? 'true' : 'false'); err('');
+    }));
+  });
+  var jWrap = document.getElementById('jobs');
+  t.jobs.forEach(function (x, i) {
+    jWrap.appendChild(optBtn(x, i, false, function () {
+      job = i; jWrap.querySelectorAll('.opt').forEach(function (o, k) { o.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      err(''); setTimeout(function () { go(3); }, 180);
+    }));
+  });
+
+  var errEl = document.getElementById('err'), next = document.getElementById('next'), back = document.getElementById('back');
+  function err(m) { errEl.textContent = m || ''; }
+  function go(n) {
+    step = n; err('');
+    document.querySelectorAll('.fn-step').forEach(function (s) { s.classList.toggle('on', +s.dataset.step === n); });
+    document.getElementById('bar').style.width = Math.min(n, 4) * 25 + '%';
+    document.querySelector('.fn-bar').style.display = n === 0 ? 'none' : '';
+    back.style.visibility = (n === 1 && !intro) ? 'hidden' : 'visible';
+    next.textContent = n === 4 ? t.submit : t.next;
+    document.getElementById('nav').style.display = (n === 5 || n === 0) ? 'none' : 'flex';
+    window.scrollTo(0, 0);
+    var f = document.querySelector('.fn-step.on input'); if (f && n > 2) setTimeout(function () { f.focus(); }, 50);
+  }
+  function chosenTopics() { return t.topics.filter(function (x) { return topics[x[0]]; }); }
+  back.addEventListener('click', function () { if (step > 1 || (step === 1 && intro)) go(step - 1); });
+  next.addEventListener('click', function () {
+    if (step === 1) { if (!chosenTopics().length) return err(t.e1); return go(2); }
+    if (step === 2) { if (job === null) return err(t.e2); return go(3); }
+    var first = document.getElementById('first').value.trim(), last = document.getElementById('last').value.trim();
+    if (step === 3) { if (first.length < 2 || last.length < 2) return err(t.e3); return go(4); }
+    var email = document.getElementById('email').value.trim();
+    var phone = document.getElementById('phone').value.replace(/[^\d]/g, '').replace(/^0+/, '');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err(t.eMail);
+    if (phone.length < 6) return err(t.ePhone);
+    if (!document.getElementById('consent').checked) return err(t.eConsent);
+    next.disabled = true;
+    var data = {
+      'form-name': 'termin', name: first + ' ' + last, telefon: sel.value + phone, email: email,
+      thema: chosenTopics().map(function (x) { return T.de.topics.filter(function (d) { return d[0] === x[0]; })[0][1]; }).join(', '),
+      beruf: T.de.jobs[job], sprache: lang, einwilligung: t.consent + ' ' + t.priv,
+      datenschutz_stand: '2026-11', zeit: new Date().toISOString(), seite: location.href
+    };
+    var cal = document.getElementById('cal');
+    cal.href = 'https://calendly.com/karimelmaimouny/30-60mins?name=' + encodeURIComponent(first + ' ' + last) + '&email=' + encodeURIComponent(email);
+    document.getElementById('thanks').textContent = t.thanks.replace('{n}', first);
+    window.ylPostLead(data).then(function () { go(5); }).catch(function () { next.disabled = false; });
+  });
+  ['first', 'last', 'email', 'phone'].forEach(function (id) {
+    document.getElementById(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); next.click(); } });
+  });
+  go(intro ? 0 : 1);
+})();
+</script>
+<script src="/js/menu.js" defer></script>
+</body>
+</html>
