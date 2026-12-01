@@ -165,4 +165,58 @@
     <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://yallafinanzen.de/kindervorsorge-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/en/child-savings-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/ar/child-savings-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/child-savings-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/kindervorsorge-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/staatliche-zulagen-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/en/state-subsidies-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/ar/state-subsidies-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/state-subsidies-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/staatliche-zulagen-heidelberg/"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>

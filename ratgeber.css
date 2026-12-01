@@ -87,7 +87,7 @@ h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 .menu[open] .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu[open] .burger i:nth-child(2){opacity:0}.menu[open] .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .menu[open] summary{position:fixed;top:8px;inset-inline-end:16px}
 .menu[open]::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:29}
-.menu-panel{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(86vw,360px);background:#0d1f19;color:#fff;z-index:30;overflow-y:auto;padding:72px 24px 28px;box-shadow:-8px 0 30px rgba(0,0,0,.35)}
+.menu-panel{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(86vw,360px);background:var(--navy);color:#fff;z-index:30;overflow-y:auto;padding:72px 24px 28px;box-shadow:-8px 0 30px rgba(0,0,0,.35)}
 .menu-panel ul{list-style:none;margin:0 0 6px;padding:0}
 .menu-panel li a{display:block;padding:11px 0;color:#fff;text-decoration:none;font-weight:700;font-size:17px;border-bottom:1px solid rgba(255,255,255,.1)}
 .menu-panel li a[aria-current]{color:#ffb4a6}
@@ -99,3 +99,7 @@ h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 /* Büro-Seite */
 .office-grid{display:grid;gap:14px;margin-top:8px}.office-grid .box{margin:0}
 @media(min-width:720px){.office-grid{grid-template-columns:repeat(3,1fr)}}
+.ex{width:100%;border-collapse:collapse;margin:6px 0 10px}
+.ex th,.ex td{padding:10px 4px;border-bottom:1px solid rgba(0,0,0,.08);text-align:start;font-weight:400}
+.ex td{text-align:end;font-weight:800;color:#c63f2c;white-space:nowrap}
+.ex tr:last-child th,.ex tr:last-child td{border-bottom:0}
