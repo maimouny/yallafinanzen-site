@@ -51,6 +51,7 @@
 .vid .play:after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #f2614d;margin-left:5px}
 .vid .soon{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(13,31,25,.92),rgba(13,31,25,0));color:#fff;font-weight:700;font-size:15px;text-align:center}
 .go{display:block;width:100%;border:0;border-radius:999px;padding:17px 20px;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 8px 24px rgba(242,97,77,.35);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.offer-tag{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:999px;background:#fff1ee;color:#c63f2c;font-weight:700;font-size:13px}
 .promise{display:flex;gap:10px;align-items:flex-start;margin:16px 0 4px;padding:12px 14px;border:1px solid #e8e8e8;border-radius:14px;font-size:14px;line-height:1.5;color:#4b5b54}.promise svg{flex:none;margin-top:1px}.promise b{color:#193329}
 .intro .hint{text-align:center;margin-top:10px}
 .slots{display:block;font-size:13px;font-weight:600;color:#c63f2c;margin:-8px 0 14px}.intro .slots{text-align:center;margin:10px 0 0}
@@ -69,6 +70,7 @@
 <div class="fn-bar" aria-hidden="true"><i id="bar"></i></div>
 
 <section class="fn-step intro" data-step="0">
+<span class="offer-tag" data-t="offer"></span>
 <h1 id="introH"></h1>
 <p class="sub" data-t="introSub"></p>
 <div class="vid" id="vid"></div>
@@ -79,6 +81,7 @@
 </section>
 
 <section class="fn-step on" data-step="1">
+<span class="offer-tag" data-t="offer"></span>
 <h1 data-t="q1"></h1>
 <p class="sub" data-t="q1sub"></p>
 <p class="slots" data-slots></p>
@@ -143,7 +146,7 @@
       back: 'Zurück', next: 'Weiter', submit: 'Kostenlosen Termin anfragen',
       e1: 'Bitte wähle mindestens ein Thema.', e2: 'Bitte wähle deinen beruflichen Status.', e3: 'Bitte Vor- und Nachnamen angeben.', eMail: 'Bitte gib eine gültige E-Mail-Adresse ein.', ePhone: 'Bitte gib eine gültige Telefonnummer ein.', eConsent: 'Bitte bestätige die Einwilligung.',
       thanks: 'Danke, {n}! Wir melden uns innerhalb von 24 Stunden.', doneSub: 'Du willst nicht warten? Dann such dir direkt einen Termin aus oder schreib uns auf WhatsApp.', cal: 'Direkt kostenlosen Termin wählen', wa: 'Auf WhatsApp schreiben', home: '/',
-      introSub: 'Ich erkläre dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', promiseH: 'Unser Versprechen:', promise: "Im ersten Gespräch unterschreibst du nichts. Hat es dir nichts gebracht? Ein Wort, und wir melden uns nie wieder.", introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
+      introSub: 'Ich erkläre dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', offer: 'Dein Finanz-Plan in 30 Minuten – kostenlos', promiseH: 'Unser Versprechen:', promise: "Im ersten Gespräch unterschreibst du nichts. Hat es dir nichts gebracht? Ein Wort, und wir melden uns nie wieder.", introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
     },
     en: {
       title: 'Book a free appointment | Yalla Finanzen',
@@ -157,7 +160,7 @@
       back: 'Back', next: 'Next', submit: 'Request a free appointment',
       e1: 'Please pick at least one topic.', e2: 'Please pick your job status.', e3: 'Please enter your first and last name.', eMail: 'Please enter a valid email address.', ePhone: 'Please enter a valid phone number.', eConsent: 'Please confirm your consent.',
       thanks: 'Thank you, {n}! We will get back to you within 24 hours.', doneSub: "Don't want to wait? Pick a time right away or message us on WhatsApp.", cal: 'Pick a free appointment now', wa: 'Message us on WhatsApp', home: '/?lang=en',
-      introSub: 'In this short video I explain what really matters.', introBtn: 'Book a free appointment', promiseH: 'Our promise:', promise: "You sign nothing in the first call. Didn't help you? One word and we'll never contact you again.", introHint: '100% free · takes just 1 minute', soon: 'Video coming soon'
+      introSub: 'In this short video I explain what really matters.', introBtn: 'Book a free appointment', offer: 'Your financial plan in 30 minutes – free', promiseH: 'Our promise:', promise: "You sign nothing in the first call. Didn't help you? One word and we'll never contact you again.", introHint: '100% free · takes just 1 minute', soon: 'Video coming soon'
     },
     ar: {
       title: 'احجز ميعادك ببلاش | YallaFinanzen',
@@ -171,7 +174,7 @@
       back: 'رجوع', next: 'التالي', submit: 'اطلب ميعادك ببلاش',
       e1: 'اختار موضوع واحد على الأقل.', e2: 'اختار إنت شغال إيه.', e3: 'اكتب اسمك الأول واسم العيلة.', eMail: 'اكتب إيميل صح.', ePhone: 'اكتب رقم تليفون صح.', eConsent: 'لازم توافق الأول.',
       thanks: 'شكرًا يا {n}! هنكلمك خلال 24 ساعة.', doneSub: 'مش عاوز تستنى؟ اختار ميعادك على طول أو ابعتلنا واتساب.', cal: 'اختار ميعادك ببلاش دلوقتي', wa: 'ابعتلنا واتساب', home: '/?lang=ar',
-      introSub: 'بشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', promiseH: 'وعدنا ليك:', promise: "في أول مكالمة مش هتمضي على أي حاجة. ولو محستش إنها فادتك، قول كلمة واحدة ومش هنكلمك تاني خالص.", introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
+      introSub: 'بشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', offer: 'خطتك المالية في 30 دقيقة – ببلاش', promiseH: 'وعدنا ليك:', promise: "في أول مكالمة مش هتمضي على أي حاجة. ولو محستش إنها فادتك، قول كلمة واحدة ومش هنكلمك تاني خالص.", introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
     }
   };
   // Themen-Videos: Pfad pro Sprache eintragen, z. B. bu: { ar: '/videos/bu-ar.mp4', de: '', en: '' }. Fehlt eine Sprache, kommt ar, dann en, dann de.
