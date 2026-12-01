@@ -598,7 +598,8 @@ applyLang(pickLang(),false);
   /* smooth jump to the form */
   document.querySelectorAll('a[href="#anmeldung"]').forEach(function(a){
     a.addEventListener('click',function(e){
-      e.preventDefault();hidePop(true);
+      /* jeder Termin-Button fuehrt direkt in den Termin-Funnel */
+      e.preventDefault();location.href='/termin?lang='+((document.documentElement.lang||'de').slice(0,2));return;
       var el=document.getElementById('anmeldung');
       el.scrollIntoView({behavior:document.documentElement.classList.contains('rm')?'auto':'smooth',block:'start'});
       setTimeout(function(){var f=document.getElementById('fFirst');if(f&&!document.getElementById('leadForm').hidden)f.focus({preventScroll:true})},900);
