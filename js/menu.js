@@ -3,7 +3,7 @@
 (function () {
   if (document.querySelector('details.menu')) return;
   var M = {
-    de: { label: 'Menü', home: ['Startseite', '/'], topicsH: 'Themen',
+    de: { label: 'Menü', home: ['Startseite', '/?lang=de'], topicsH: 'Themen',
       topics: [['Altersvorsorge', '/altersvorsorge-heidelberg/'], ['Krankenversicherung', '/krankenversicherung-heidelberg/'], ['Vermögensaufbau', '/vermoegensaufbau-heidelberg/'], ['Kindervorsorge', '/kindervorsorge-heidelberg/'], ['Berufsunfähigkeit', '/berufsunfaehigkeit-heidelberg/'], ['Zulagen vom Staat', '/staatliche-zulagen-heidelberg/']],
       more: [['So läuft die Beratung ab', '/beratung'], ['Was Kunden sagen', '/#bewertungen'], ['Unser Büro', '/buero/']],
       cta: ['Kostenlosen Termin vereinbaren', '/termin?lang=de'], call: 'Anrufen oder WhatsApp' },

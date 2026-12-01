@@ -2,6 +2,7 @@
 <html lang="de" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script>(function(){var s=location.search+location.pathname.replace(/\/+$/,'');if(!/[?&]lang=(de|en)|\/(de|en)$/i.test(s)){var h=document.documentElement;h.classList.add('yl-pre');setTimeout(function(){h.classList.remove('yl-pre')},2500)}})();</script><style>.yl-pre body{visibility:hidden}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kostenlosen Termin vereinbaren | Yalla Finanzen</title>
 <meta name="description" content="In vier kurzen Schritten zu deinem kostenlosen Beratungstermin, auf Arabisch, Deutsch oder Englisch.">
@@ -145,7 +146,7 @@
       consent: 'Ich willige ein, dass Yalla Finanzen (Linda Polatschek und Karim Adel) mich telefonisch, per WhatsApp oder per E-Mail kontaktiert, um meinen kostenlosen Termin zu vereinbaren. Ich kann das jederzeit widerrufen. Mehr in der', priv: 'Datenschutzerklärung.',
       back: 'Zurück', next: 'Weiter', submit: 'Kostenlosen Termin anfragen',
       e1: 'Bitte wähle mindestens ein Thema.', e2: 'Bitte wähle deinen beruflichen Status.', e3: 'Bitte Vor- und Nachnamen angeben.', eMail: 'Bitte gib eine gültige E-Mail-Adresse ein.', ePhone: 'Bitte gib eine gültige Telefonnummer ein.', eConsent: 'Bitte bestätige die Einwilligung.',
-      thanks: 'Danke, {n}! Wir melden uns innerhalb von 24 Stunden.', doneSub: 'Du willst nicht warten? Dann such dir direkt einen Termin aus oder schreib uns auf WhatsApp.', cal: 'Direkt kostenlosen Termin wählen', wa: 'Auf WhatsApp schreiben', home: '/',
+      thanks: 'Danke, {n}! Wir melden uns innerhalb von 24 Stunden.', doneSub: 'Du willst nicht warten? Dann such dir direkt einen Termin aus oder schreib uns auf WhatsApp.', cal: 'Direkt kostenlosen Termin wählen', wa: 'Auf WhatsApp schreiben', home: '/?lang=de',
       introSub: 'Ich erkläre dir in einem kurzen Video, worauf es ankommt.', introBtn: 'Kostenlosen Termin vereinbaren', offer: 'Dein Finanz-Plan in 30 Minuten – kostenlos', promiseH: 'Unser Versprechen:', promise: "Im ersten Gespräch unterschreibst du nichts. Hat es dir nichts gebracht? Ein Wort, und wir melden uns nie wieder.", introHint: '100 % kostenlos · dauert nur 1 Minute', soon: 'Video folgt in Kürze'
     },
     en: {
@@ -183,8 +184,8 @@
   var TOPIC_VIDEOS = { bu: {}, kv: {}, rente: {}, vermoegen: {}, kinder: {}, zulagen: {}, immobilien: {} };
   var CC = [['🇩🇪','+49'],['🇦🇹','+43'],['🇨🇭','+41'],['🇪🇬','+20'],['🇲🇦','+212'],['🇩🇿','+213'],['🇹🇳','+216'],['🇸🇾','+963'],['🇯🇴','+962'],['🇱🇧','+961'],['🇮🇶','+964'],['🇵🇸','+970'],['🇸🇦','+966'],['🇦🇪','+971'],['🇹🇷','+90'],['🇬🇧','+44'],['🇫🇷','+33'],['🇳🇱','+31'],['🇺🇸','+1']];
   var q = new URLSearchParams(location.search);
-  var lang = (q.get('lang') || (/^ar/i.test(navigator.language || '') ? 'ar' : 'de')).toLowerCase();
-  if (!T[lang]) lang = 'de';
+  var lang = (q.get('lang') || 'ar').toLowerCase(); // Standard: Arabisch
+  if (!T[lang]) lang = 'ar';
   var t = T[lang], step = 1, topics = {}, job = null;
   var pre = { krankenkasse: 'kv', kv: 'kv', etf: 'vermoegen' }[q.get('thema')] || q.get('thema');
   if (pre && t.topics.some(function (x) { return x[0] === pre; })) topics[pre] = true;
@@ -282,6 +283,7 @@
     document.getElementById(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); next.click(); } });
   });
   go(intro ? 0 : 1);
+  document.documentElement.classList.remove('yl-pre');
 })();
 </script>
 <script src="/js/menu.js" defer></script>
