@@ -4,15 +4,15 @@
   if (document.querySelector('details.menu')) return;
   var M = {
     de: { label: 'Menü', home: ['Startseite', '/'], topicsH: 'Themen',
-      topics: [['Berufsunfähigkeit', '/berufsunfaehigkeit-heidelberg/'], ['Altersvorsorge', '/altersvorsorge-heidelberg/'], ['Krankenversicherung', '/krankenversicherung-heidelberg/'], ['Vermögensaufbau', '/vermoegensaufbau-heidelberg/'], ['Kindervorsorge', '/kindervorsorge-heidelberg/'], ['Zulagen vom Staat', '/staatliche-zulagen-heidelberg/']],
+      topics: [['Altersvorsorge', '/altersvorsorge-heidelberg/'], ['Krankenversicherung', '/krankenversicherung-heidelberg/'], ['Vermögensaufbau', '/vermoegensaufbau-heidelberg/'], ['Kindervorsorge', '/kindervorsorge-heidelberg/'], ['Berufsunfähigkeit', '/berufsunfaehigkeit-heidelberg/'], ['Zulagen vom Staat', '/staatliche-zulagen-heidelberg/']],
       more: [['So läuft die Beratung ab', '/beratung'], ['Was Kunden sagen', '/#bewertungen'], ['Unser Büro', '/buero/']],
       cta: ['Kostenlosen Termin vereinbaren', '/termin?lang=de'], call: 'Anrufen oder WhatsApp' },
     en: { label: 'Menu', home: ['Home', '/?lang=en'], topicsH: 'Topics',
-      topics: [['Income protection', '/en/income-protection-heidelberg/'], ['Retirement planning', '/en/retirement-planning-heidelberg/'], ['Health insurance', '/en/health-insurance-heidelberg/'], ['Investing', '/en/investing-heidelberg/'], ['Saving for your child', '/en/child-savings-heidelberg/'], ['State subsidies', '/en/state-subsidies-heidelberg/']],
+      topics: [['Retirement planning', '/en/retirement-planning-heidelberg/'], ['Health insurance', '/en/health-insurance-heidelberg/'], ['Investing', '/en/investing-heidelberg/'], ['Saving for your child', '/en/child-savings-heidelberg/'], ['Income protection', '/en/income-protection-heidelberg/'], ['State subsidies', '/en/state-subsidies-heidelberg/']],
       more: [['How the consultation works', '/beratung?lang=en'], ['What clients say', '/?lang=en#bewertungen'], ['Our office', '/en/office/']],
       cta: ['Book a free appointment', '/termin?lang=en'], call: 'Call or WhatsApp' },
     ar: { label: 'القايمة', home: ['الرئيسية', '/?lang=ar'], topicsH: 'المواضيع',
-      topics: [['تأمين الدخل', '/ar/income-protection-heidelberg/'], ['تأمين المعاش', '/ar/retirement-planning-heidelberg/'], ['التأمين الصحي', '/ar/health-insurance-heidelberg/'], ['الاستثمار', '/ar/investing-heidelberg/'], ['مستقبل أطفالك', '/ar/child-savings-heidelberg/'], ['فلوس من الدولة', '/ar/state-subsidies-heidelberg/']],
+      topics: [['تأمين المعاش', '/ar/retirement-planning-heidelberg/'], ['التأمين الصحي', '/ar/health-insurance-heidelberg/'], ['الاستثمار', '/ar/investing-heidelberg/'], ['مستقبل أطفالك', '/ar/child-savings-heidelberg/'], ['تأمين الدخل', '/ar/income-protection-heidelberg/'], ['فلوس من الدولة', '/ar/state-subsidies-heidelberg/']],
       more: [['الاستشارة ماشية إزاي', '/beratung?lang=ar'], ['العملاء بيقولوا إيه', '/?lang=ar#bewertungen'], ['مكتبنا', '/ar/office/']],
       cta: ['احجز ميعادك ببلاش', '/termin?lang=ar'], call: 'كلمنا أو ابعت واتساب' }
   };
