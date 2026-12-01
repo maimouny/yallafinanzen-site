@@ -52,6 +52,7 @@
 .vid .soon{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(13,31,25,.92),rgba(13,31,25,0));color:#fff;font-weight:700;font-size:15px;text-align:center}
 .go{display:block;width:100%;border:0;border-radius:999px;padding:17px 20px;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 8px 24px rgba(242,97,77,.35);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
 .intro .hint{text-align:center;margin-top:10px}
+.slots{display:block;font-size:13px;font-weight:600;color:#c63f2c;margin:-8px 0 14px}.intro .slots{text-align:center;margin:10px 0 0}
 </style>
 </head>
 <body class="lang-de">
@@ -71,12 +72,14 @@
 <p class="sub" data-t="introSub"></p>
 <div class="vid" id="vid"></div>
 <button type="button" class="go" id="introGo" data-t="introBtn"></button>
+<p class="slots" data-slots></p>
 <p class="hint" data-t="introHint"></p>
 </section>
 
 <section class="fn-step on" data-step="1">
 <h1 data-t="q1"></h1>
 <p class="sub" data-t="q1sub"></p>
+<p class="slots" data-slots></p>
 <div class="opts" id="topics"></div>
 <p class="hint" data-t="multi"></p>
 </section>
@@ -169,6 +172,8 @@
     }
   };
   // Themen-Videos: Pfad pro Sprache eintragen, z. B. bu: { ar: '/videos/bu-ar.mp4', de: '', en: '' }. Fehlt eine Sprache, kommt ar, dann en, dann de.
+  // Freie Termine diese Woche (gleiche Zahl wie WEEK_SLOTS in index.html)
+  var WEEK_SLOTS = 6;
   var TOPIC_VIDEOS = { bu: {}, kv: {}, rente: {}, vermoegen: {}, kinder: {}, zulagen: {}, immobilien: {} };
   var CC = [['🇩🇪','+49'],['🇦🇹','+43'],['🇨🇭','+41'],['🇪🇬','+20'],['🇲🇦','+212'],['🇩🇿','+213'],['🇹🇳','+216'],['🇸🇾','+963'],['🇯🇴','+962'],['🇱🇧','+961'],['🇮🇶','+964'],['🇵🇸','+970'],['🇸🇦','+966'],['🇦🇪','+971'],['🇹🇷','+90'],['🇬🇧','+44'],['🇫🇷','+33'],['🇳🇱','+31'],['🇺🇸','+1']];
   var q = new URLSearchParams(location.search);
@@ -188,6 +193,7 @@
     if (a.dataset.l === lang) a.setAttribute('aria-current', 'true');
   });
   document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll('[data-slots]').forEach(function (el) { el.textContent = ({ de: 'Diese Woche noch %n Termine frei', ar: 'فاضل %n مواعيد بس الأسبوع ده', en: 'Only %n slots left this week' })[lang].replace('%n', WEEK_SLOTS); });
   document.querySelectorAll('[data-ph]').forEach(function (el) { el.placeholder = t[el.dataset.ph]; el.setAttribute('aria-label', t[el.dataset.ph]); });
   var sel = document.getElementById('cc');
   CC.forEach(function (c) { var o = document.createElement('option'); o.value = c[1]; o.textContent = c[0] + ' ' + c[1]; sel.appendChild(o); });
