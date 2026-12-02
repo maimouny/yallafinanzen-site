@@ -206,8 +206,8 @@ input[type=tel]:focus{outline:2px solid var(--g);border-color:var(--g)}
 .ar.c .rbox .rs{font-size:19px;line-height:1.7}
 
 /* Insurance check (variant c): black page, white boxes (Karim 2026-11-15) */
-html:has(body.c){background:#193329}
-body.c{background:#193329;color:#fff}
+html:has(body.c){background:#fff}
+body.c{background:#fff;color:#193329}
 body.c header,body.c header a{color:#fff}
 body.c .lg a.on{background:var(--l);color:#000}
 body.c .brand b{color:var(--l)}
@@ -533,12 +533,17 @@ go();window.addEventListener('hashchange',go);
 @font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:Poppins;font-weight:800;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
 /* Website-Look: Forest Green, Coral, Weiß; Poppins + Tajawal (Karim 2026-12-02) */
-:root{--v:#193329;--l:#f2614d;--g:#f2614d;--wa:#f2614d;--t:#193329;--m:#4b5b54;--tint:#fdf1ee;--line:#e8e2dc}
+:root{--v:#f2614d;--l:#f2614d;--g:#f2614d;--wa:#f2614d;--t:#193329;--m:#4b5b54;--tint:#fdf1ee;--line:#e8e2dc}
 body,button,input,select,textarea{font-family:Poppins,Tajawal,-apple-system,system-ui,sans-serif!important}
 .ar,.ar *,[dir=rtl],[dir=rtl] *{font-family:Tajawal,Poppins,sans-serif!important}
 .in,.ck2{color:#fff!important}
-.big,.rn,.hl,.rp,.ho b{color:#ff8a78!important}
+.big{color:#fff!important}.rn,.hl,.rp,.ho b{color:#f2614d!important}body.c .rbox h2,body.c .rbox h3,body.c .hot h2,body.c .hot h3,body.c .rbox .rh,body.c .hot .hn{color:#193329!important}
 details.etf.fear>summary,.c .chk .fqq{color:#c63f2c!important}
 .ckb button.on.no{background:#c63f2c!important;border-color:#c63f2c!important}
+body.c header,body.c header a,.c header a,body.c h1.top,body.c .sec,.c .sec{color:#193329!important}
+body.c .box.chk,body.c .ab,body.c .panel,body.c .fq details.etf,body.c .rc,body.c .crd,.c .box.chk{border:1.5px solid #e8e2dc!important;box-shadow:0 8px 24px rgba(25,51,41,.07)!important}
+body.c .rbox,body.c .hot,.c .hot{background:#fff!important;color:#193329!important;border:1.5px solid #e8e2dc!important;box-shadow:0 8px 24px rgba(25,51,41,.07)!important}
+.c .lg a.on,.c .howp,.c .chk .lab.l1,.free .fp1,.snd,details.first .n,.ck2,.in,.free .fg2 b{color:#fff!important}
+body.c .lead,body.c .sub,body.c p.lead2,body.c .top+p{color:#4b5b54!important}
 </style>
 </body></html>
