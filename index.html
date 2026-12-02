@@ -1661,6 +1661,7 @@ pick: function () { self.setState({ landing: i, topic: i }); },
 style: 'min-height: 44px; padding: 0 20px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; border: 2px solid ' + (on ? '#f2614d' : '#193329') + '; background: ' + (on ? '#f2614d' : '#ffffff') + '; color: ' + (on ? '#ffffff' : '#193329') + ';'
 };
 });
+var TOPIC_PAGES = { de: ['/krankenversicherung-heidelberg/', '/vermoegensaufbau-heidelberg/', '/altersvorsorge-heidelberg/', '/berufsunfaehigkeit-heidelberg/'], ar: ['/ar/health-insurance-heidelberg/', '/ar/investing-heidelberg/', '/ar/retirement-planning-heidelberg/', '/ar/income-protection-heidelberg/'], en: ['/en/health-insurance-heidelberg/', '/en/investing-heidelberg/', '/en/retirement-planning-heidelberg/', '/en/income-protection-heidelberg/'] };
 var base = texts[lang];
 var land = this.state.landing;
 var navTopics = [base.navStart].concat(base.navTopics).map(function (label, j) {
@@ -1669,7 +1670,7 @@ var on = i === land;
 return {
 label: label,
 pressed: on ? 'true' : 'false',
-pick: function () { self.setState({ landing: i, topic: i % 5 }); try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} },
+pick: function () { var tp = TOPIC_PAGES[lang] && TOPIC_PAGES[lang][i]; if (tp) { window.location.href = tp; return; } self.setState({ landing: i, topic: i % 5 }); try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} },
 style: 'min-height: 40px; padding: 0 14px; border-radius: 999px; border: none; cursor: pointer; font: inherit; font-size: 15px; font-weight: 600; background: ' + (on ? '#f2614d' : 'transparent') + '; color: ' + (on ? '#ffffff' : '#193329') + ';',
 chip: 'flex: none; min-height: 40px; padding: 0 16px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; border: 1px solid ' + (on ? '#f2614d' : '#e1e3e6') + '; background: ' + (on ? '#f2614d' : '#ffffff') + '; color: ' + (on ? '#ffffff' : '#193329') + ';'
 };
