@@ -6,9 +6,9 @@
   if (done) return;
 
   var T = {
-    de: { t: 'Hast du gefunden, was du suchst?', p: 'Dann lass uns einfach kurz sprechen. Wir schauen in deinem Tempo, was zu dir passt. Du musst nichts entscheiden, und es ist komplett kostenlos.', b: 'Kostenlosen Termin anfragen', l: 'Ich schaue mich noch um', x: 'Schließen' },
-    ar: { t: 'لقيت اللي بتدور عليه؟', p: 'يبقى خلينا نتكلم شوية. هنشوف على راحتك إيه اللي يناسبك. مش لازم تقرر أي حاجة، والموضوع كله ببلاش.', b: 'اطلب ميعاد ببلاش', l: 'لسه بتفرج', x: 'إغلاق' },
-    en: { t: 'Found what you were looking for?', p: "Then let's have a quick chat. We'll look at what suits you, at your pace. You don't have to decide anything, and it's completely free.", b: 'Request a free appointment', l: "I'm still looking around", x: 'Close' }
+    de: { t: 'Hast du noch etwas offen?', p: 'Dann klären wir es im Gespräch, kostenfrei, online in 30 Minuten. Was danach passiert, ist deine Entscheidung.', b: 'Kostenlosen Termin anfragen', l: 'Ich schaue mich noch um', x: 'Schließen' },
+    ar: { t: 'لسه عندك حاجة مش واضحة؟', p: 'نوضحها سوا في مكالمة ببلاش، أونلاين في 30 دقيقة. واللي يحصل بعد كده قرارك إنت.', b: 'اطلب ميعاد ببلاش', l: 'لسه بتفرج', x: 'إغلاق' },
+    en: { t: 'Still have something open?', p: "Then let's sort it out in a call: free, online, in 30 minutes. What happens after that is your decision.", b: 'Request a free appointment', l: "I'm still looking around", x: 'Close' }
   };
   var onHome = !!document.getElementById('app');
 
