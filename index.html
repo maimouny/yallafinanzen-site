@@ -386,7 +386,9 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 #top.hero-green .hero-cta2{color:#193329!important;border-color:rgba(25,51,41,.33)!important}
 #top.hero-green .slots{color:#c63f2c!important}
 #top.hero-green .hero-cta2,#top.hero-green .offer,#top.hero-green .promise{background:rgba(255,255,255,.45)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 8px 24px rgba(0,0,0,.08),inset 0 1px 0 #fff;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-#top.hero-green .hero-cta{background:linear-gradient(135deg,rgba(242,97,77,.92),rgba(242,97,77,.65))!important;border:1px solid rgba(255,255,255,.45)!important;box-shadow:0 8px 30px rgba(242,97,77,.4),inset 0 1px 0 rgba(255,255,255,.55)!important}
+#top.hero-green .hero-cta{background:#f2614d!important;border:1px solid rgba(255,255,255,.45)!important;box-shadow:0 8px 30px rgba(242,97,77,.4),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.sticky-cta{transition:transform .25s ease}
+html.hero-cta-vis .sticky-cta{transform:translateY(110%);pointer-events:none}
 #top.hero-green .mobile-photo{background:radial-gradient(closest-side at 50% 60%,rgba(190,198,210,.35),rgba(255,255,255,0))!important}
 </style>
 </head>
@@ -1786,5 +1788,6 @@ ylStart(Component);
 </script>
 <script src="js/invite.js" defer></script>
 <script src="/js/menu.js" defer></script>
+<script id="sticky-hide">(function(){function chk(){var b=document.querySelector('#top .hero-cta');var v=false;if(b){var r=b.getBoundingClientRect();v=r.bottom>0&&r.top<innerHeight}document.documentElement.classList.toggle('hero-cta-vis',v)}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);addEventListener('load',chk);setInterval(chk,700);chk()})();</script>
 </body>
 </html>
