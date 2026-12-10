@@ -179,7 +179,7 @@ ar:{dir:'rtl',
  c6a:'آخر 2011',c6b:'آخر 2025',c6c:'في المتوسط في السنة',
  c6w:'بس بص على 2018 و2022: السوق نزل. وفي 2022 نزل حوالي 13%. اللي صبر وماباعش، السوق رجع وطلع تاني.',
  c6y:'كل سنة لوحدها',
- c6src:'المصدر: MSCI World (يورو)',
+ c6src:"المصدر: MSCI World (يورو)، والدهب بسعر آخر السنة باليورو",c6i:"تاريخيًا الـ ETF جاب أكتر من الدهب: في نفس الـ 14 سنة، 10.000 يورو في الدهب بقوا حوالي 31.000 يورو بس، وفي الـ MSCI World بقوا حوالي 53.000 يورو. بص على المثال:",
  c7q:'طب لو في الـ ETF شركات خمور أو لحم خنزير، يبقى حرام؟',
  c7a:'أيوه!',
  c7p:'عشان كده فيه ETFs متفلترة على الشريعة: هيئة شرعية بتراجع الشركات، وبتطلّع منها أي شركة شغالة في:',
@@ -246,7 +246,7 @@ de:{dir:'ltr',
  c6a:'Ende 2011',c6b:'Ende 2025',c6c:'im Schnitt pro Jahr',
  c6w:'Aber schau auf 2018 und 2022: Da ging es runter, 2022 um fast 13 %. Wer drangeblieben ist und nicht verkauft hat, war danach wieder im Plus.',
  c6y:'Jedes Jahr einzeln',
- c6src:'Quelle: MSCI World (EUR)',
+ c6src:"Quelle: MSCI World (EUR), Gold zum Jahresschlusskurs in Euro",c6i:"Historisch hat ein ETF mehr gebracht als Gold: In denselben 14 Jahren wurden aus 10.000 € in Gold rund 31.000 €, im MSCI World rund 53.000 €. Hier das Beispiel:",
  c7q:'Und wenn im ETF Firmen mit Alkohol oder Schweinefleisch sind, ist das dann haram?',
  c7a:'Ja!',
  c7p:'Darum gibt es Scharia-gefilterte ETFs: Ein Scharia-Gremium prüft die Firmen und wirft alle raus, die ihr Geld hiermit verdienen:',
@@ -313,7 +313,7 @@ en:{dir:'ltr',
  c6a:'End of 2011',c6b:'End of 2025',c6c:'average per year',
  c6w:'But look at 2018 and 2022: it went down, in 2022 by almost 13%. Those who stayed and did not sell were back in profit afterwards.',
  c6y:'Each year on its own',
- c6src:'Source: MSCI World (EUR)',
+ c6src:"Source: MSCI World (EUR), gold at year-end price in euros",c6i:"Historically, an ETF has earned more than gold: over the same 14 years, €10,000 in gold became about €31,000, in the MSCI World about €53,000. Here is the example:",
  c7q:'And if the ETF holds companies selling alcohol or pork, is it haram?',
  c7a:'Yes!',
  c7p:'That is why there are Shariah-screened ETFs: a Shariah board checks the companies and removes any that make their money from:',
@@ -440,7 +440,7 @@ function render(L){
  o+='<section class="ch fd" id="c5"><div class="num">5</div><h2>'+t.c5h+'</h2><span class="pill lo">'+esc(t.c5pill)+'</span><p>'+esc(t.c5p)+'</p><div class="ill">'+bouquet(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c5ex)+'</p><div class="ill">'+basket(L,t)+'</div><p><b>'+esc(t.c5r)+'</b></p></section>';
  // 6
  var avg=Math.pow(ms.end/10000,1/14)-1;
- o+='<section class="ch fd" id="c6"><div class="num">6</div><h2>'+t.c6h+'</h2><p>'+esc(t.c6p)+'</p><div class="stat"><div><b>'+fmt(10000,L)+'</b>'+esc(t.c6a)+'</div><div><b class="c">'+fmt(Math.round(ms.end/100)*100,L)+'</b>'+esc(t.c6b)+'</div><div><b>'+pct(avg*100,L).replace('+','≈ ')+'</b>'+esc(t.c6c)+'</div></div><div class="ill">'+ms.svg+'<h3>'+esc(t.c6y)+'</h3>'+yearBars(L)+'</div><p>'+esc(t.c6w)+'</p><p class="cap">'+esc(t.c6src)+'</p></section>';
+ o+='<section class="ch fd" id="c6"><div class="num">6</div><h2>'+t.c6h+'</h2><p class="big" style="font-size:inherit">'+esc(t.c6i)+'</p><p>'+esc(t.c6p)+'</p><div class="stat"><div><b>'+fmt(10000,L)+'</b>'+esc(t.c6a)+'</div><div><b class="c">'+fmt(Math.round(ms.end/100)*100,L)+'</b>'+esc(t.c6b)+'</div><div><b>'+pct(avg*100,L).replace('+','≈ ')+'</b>'+esc(t.c6c)+'</div></div><div class="ill">'+ms.svg+'<h3>'+esc(t.c6y)+'</h3>'+yearBars(L)+'</div><p>'+esc(t.c6w)+'</p><p class="cap">'+esc(t.c6src)+'</p></section>';
  // 7
  o+='<section class="ch fd" id="c7"><div class="num">7</div><div class="qa"><div class="q">'+esc(t.c7q)+'</div><div class="a">'+esc(t.c7a)+'</div><p>'+esc(t.c7p)+'</p></div><ul class="filt">'+t.f.map(function(x){return '<li><i>'+X_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p><b>'+esc(t.c7f)+'</b></p>';
  o+='</section>';
