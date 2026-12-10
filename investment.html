@@ -82,16 +82,6 @@ p{margin-bottom:12px}
 .filt{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}
 .filt li{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font-weight:700;font-size:14.5px;line-height:1.35}.ar .filt li{font-size:15.5px}
 .filt li i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--c);display:grid;place-items:center}
-details.hetf{border:1.5px solid var(--line);border-radius:18px;padding:0 14px;margin:12px 0}
-details.hetf>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:center;padding:14px 0}
-details.hetf>summary::-webkit-details-marker{display:none}
-.hetf .ht{flex:1}.hetf .ht b{display:block;font-weight:800;font-size:16px;line-height:1.4}.hetf .ht span{display:block;font-size:13px;color:var(--m)}
-.hetf .ha{width:26px;height:26px;border-radius:50%;background:var(--tint);display:grid;place-items:center;transition:transform .2s;flex:none}
-details.hetf[open] .ha{transform:rotate(180deg)}
-.hetf ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.hetf li{background:var(--tint);border-radius:10px;padding:8px 10px}
-.hetf li b{display:block;font-size:14px;unicode-bidi:plaintext;text-align:start}.hetf li span{display:block;font-size:13.5px;color:var(--m);line-height:1.5}
-.hetf .hn{font-size:13px;color:var(--m);margin:10px 0 0;line-height:1.5}
 .pq{list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:12px 0 16px}
 .pq a{display:inline-block;border:1.5px solid var(--v);border-radius:99px;padding:9px 15px;font-weight:800;font-size:15.5px;color:var(--v);text-decoration:none;line-height:1.4}.ar .pq a{font-size:16.5px}
 .b{display:block;text-align:center;font:inherit;font-weight:800;font-size:18px;padding:15px;border-radius:99px;border:0;text-decoration:none;line-height:1.4;cursor:pointer;background:var(--c);color:#fff}
@@ -337,9 +327,6 @@ en:{dir:'ltr',
  legal:'General information, not investment, legal or religious advice. No guarantee, losses possible. The examples are made up. I am an intermediary and receive commission from providers. You see product costs before you sign.',
  close:'Close'}
 };
-var HE={ar:{t:'أمثلة لـ ETFs حلال موجودة في ألمانيا',s:'8 أمثلة · اضغط على السهم',n:'دي أمثلة بس، مش ترتيب ومش نصيحة استثمار. اللي يناسبك بيعتمد على وضعك: سنك، دخلك، وهدفك.',b:'أنهي واحد يناسبني؟',m:'أهلًا كريم، شفت أمثلة الـ ETFs الحلال في الدليل. أنهي واحد يناسبني؟ أنا شغال: ',i:[['iShares MSCI World Islamic','شركات من الدول المتقدمة في العالم كله'],['Invesco Dow Jones Islamic Global Developed Markets','الدول المتقدمة، والأرباح بتفضل جوه الصندوق'],['iShares MSCI USA Islamic','شركات أمريكية بس'],['iShares MSCI Emerging Markets Islamic','الدول النامية (Emerging Markets)'],['HSBC MSCI World Islamic Screened','الدول المتقدمة، والأرباح بتفضل جوه الصندوق'],['Invesco MSCI ACWI Islamic','الدول المتقدمة والنامية في ETF واحد'],['Saturna Al-Kawthar Global Focused Equity','مدير بيختار الأسهم بنفسه، مش بيمشي ورا مؤشر'],['iShares $ Sukuk','صكوك إسلامية، مفيهوش أسهم']]},
-de:{t:'Halal-ETFs, die es in Deutschland gibt',s:'8 Beispiele · Tippe auf den Pfeil',n:'Nur Beispiele, keine Rangliste und keine Anlageempfehlung. Was zu dir passt, hängt von deiner Lage ab: Alter, Einkommen und Ziel.',b:'Welcher passt zu mir?',m:'Hallo Karim, ich habe die Halal-ETF-Beispiele im Guide gesehen. Welcher passt zu mir? Ich arbeite als: ',i:[['iShares MSCI World Islamic','Firmen aus Industrieländern weltweit'],['Invesco Dow Jones Islamic Global Developed Markets','Industrieländer, Gewinne bleiben im Fonds'],['iShares MSCI USA Islamic','Nur Firmen aus den USA'],['iShares MSCI Emerging Markets Islamic','Schwellenländer'],['HSBC MSCI World Islamic Screened','Industrieländer, Gewinne bleiben im Fonds'],['Invesco MSCI ACWI Islamic','Industrie- und Schwellenländer in einem ETF'],['Saturna Al-Kawthar Global Focused Equity','Aktiv: Ein Manager wählt die Aktien, kein Index'],['iShares $ Sukuk','Islamische Anleihen (Sukuk), keine Aktien']]},
-en:{t:'Halal ETFs available in Germany',s:'8 examples · Tap the arrow',n:'Examples only, not a ranking and not investment advice. What fits you depends on your situation: age, income and goal.',b:'Which one fits me?',m:'Hi Karim, I saw the halal ETF examples in the guide. Which one fits me? I work as: ',i:[['iShares MSCI World Islamic','Companies from developed countries worldwide'],['Invesco Dow Jones Islamic Global Developed Markets','Developed countries, gains stay in the fund'],['iShares MSCI USA Islamic','US companies only'],['iShares MSCI Emerging Markets Islamic','Emerging markets'],['HSBC MSCI World Islamic Screened','Developed countries, gains stay in the fund'],['Invesco MSCI ACWI Islamic','Developed and emerging markets in one ETF'],['Saturna Al-Kawthar Global Focused Equity','Active: a manager picks the shares, no index'],['iShares $ Sukuk','Islamic bonds (sukuk), no shares']]}};
 
 /* Echte Daten */
 var INF=[[2021,3.1],[2022,6.9],[2023,5.9],[2024,2.2],[2025,2.2]]; /* Destatis, Jahresdurchschnitt VPI */
@@ -422,7 +409,7 @@ var PLAY='<svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z
 
 var cur='',TIPS=[];
 function render(L){
- var t=T[L],h=HE[L],ms=msciChart(L,t),o='';
+ var t=T[L],ms=msciChart(L,t),o='';
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
  TIPS=[];
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
@@ -445,7 +432,7 @@ function render(L){
  o+='<section class="ch fd" id="c6"><div class="num">6</div><h2>'+t.c6h+'</h2><p>'+esc(t.c6p)+'</p><div class="stat"><div><b>'+fmt(10000,L)+'</b>'+esc(t.c6a)+'</div><div><b class="c">'+fmt(Math.round(ms.end/100)*100,L)+'</b>'+esc(t.c6b)+'</div><div><b>'+pct(avg*100,L).replace('+','≈ ')+'</b>'+esc(t.c6c)+'</div></div><div class="ill">'+ms.svg+'<h3>'+esc(t.c6y)+'</h3>'+yearBars(L)+'</div><p>'+esc(t.c6w)+'</p><p class="cap">'+esc(t.c6src)+'</p></section>';
  // 7
  o+='<section class="ch fd" id="c7"><div class="num">7</div><div class="qa"><div class="q">'+esc(t.c7q)+'</div><div class="a">'+esc(t.c7a)+'</div><p>'+esc(t.c7p)+'</p></div><ul class="filt">'+t.f.map(function(x){return '<li><i>'+X_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p><b>'+esc(t.c7f)+'</b></p>';
- o+='<details class="hetf"><summary><span class="ht"><b>'+esc(h.t)+'</b><span>'+esc(h.s)+'</span></span><span class="ha">'+CHEV+'</span></summary><ul>'+h.i.map(function(x){return '<li><b dir="ltr">'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>'}).join('')+'</ul><p class="hn">'+esc(h.n)+'</p><a class="b" style="margin:12px 0 14px;font-size:16px" target="_blank" rel="noopener" href="'+wal(h.m)+'">'+esc(h.b)+'</a></details></section>';
+ o+='</section>';
  // 8
  o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+esc(t.qh)+'</h2>';
  o+='<ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
