@@ -92,10 +92,6 @@ details.hetf[open] .ha{transform:rotate(180deg)}
 .hetf li{background:var(--tint);border-radius:10px;padding:8px 10px}
 .hetf li b{display:block;font-size:14px;unicode-bidi:plaintext;text-align:start}.hetf li span{display:block;font-size:13.5px;color:var(--m);line-height:1.5}
 .hetf .hn{font-size:13px;color:var(--m);margin:10px 0 0;line-height:1.5}
-.steps{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:10px;margin:12px 0}
-.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:18px;padding:14px}
-.steps li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font-weight:800}
-.steps b{display:block;font-size:17px;line-height:1.4}.steps span{display:block;font-size:15px;color:var(--m);line-height:1.55;margin-top:2px}.ar .steps span{font-size:16px;line-height:1.7}
 .pq{list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:12px 0 16px}
 .pq a{display:inline-block;border:1.5px solid var(--v);border-radius:99px;padding:9px 15px;font-weight:800;font-size:15.5px;color:var(--v);text-decoration:none;line-height:1.4}.ar .pq a{font-size:16.5px}
 .b{display:block;text-align:center;font:inherit;font-weight:800;font-size:18px;padding:15px;border-radius:99px;border:0;text-decoration:none;line-height:1.4;cursor:pointer;background:var(--c);color:#fff}
@@ -145,7 +141,7 @@ ar:{dir:'rtl',
  h1:'الاستثمار <em>الحلال</em> متشرح في 10 دقايق',
  lead:'من غير كلام معقد، وبالصور. في الآخر هتعرف يعني إيه سهم، ويعني إيه ETF، وإزاي تبدأ بطريقة حلال.',
  vid:'الفيديو جاي قريب',
- toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','إزاي تبدأ'],
+ toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','أسئلتك'],
  c1h:'يعني إيه <em>استثمار</em>؟',
  c1p:'الاستثمار يعني فلوسك هي اللي تشتغل عشانك، مش إنت بس. وليه هدفين:',
  g1:'فلوسك تكبر',g1s:'الفلوس تجيب فلوس',g2:'تحميها من التضخم',g2s:'عشان قيمتها ماتقلش',
@@ -188,8 +184,6 @@ ar:{dir:'rtl',
  c7p:'عشان كده فيه ETFs متفلترة على الشريعة: هيئة شرعية بتراجع الشركات، وبتطلّع منها أي شركة شغالة في:',
  f:['الخمور','لحم الخنزير','القمار','البنوك بالفوايد','السلاح','ديون كتير'],
  c7f:'وأنا بختار معاك ETF متفلتر بالشكل ده، عشان استثمارك يبقى متوافق مع الشريعة.',
- c8h:'إزاي <em>تبدأ</em> في 3 خطوات',
- s:[['افتح Depot','حساب الاستثمار بتاعك، عند بنك أو بروكر.'],['اختار ETF حلال','يعني مش بيستثمر في الخمور ولا القمار ولا لحم الخنزير، ومتوافق مع الشريعة (Shariah-compliant).'],['ثبّت مبلغ شهري','بيتسحب أوتوماتيك كل شهر. وخلاص.']],
  qh:'بس هنا ناس كتير بتسأل:',
  pq:['أستثمر في أنهي سهم؟','أستثمر في أنهي ETF؟','أنهي بنك مصاريفه أقل؟','مش بيتعامل بالفوايد والربا؟','وموثوق؟','إزاي أدفع أقل ضرايب ممكنة على الفلوس اللي استثمرتها؟'],
  qpre:'سلام كريم، عندي سؤال: ',
@@ -214,7 +208,7 @@ de:{dir:'ltr',
  h1:'<em>Halal</em> investieren, erklärt in 10 Minuten',
  lead:'Ohne Fachchinesisch, mit Bildern. Danach weißt du, was eine Aktie ist, was ein ETF ist und wie du halal startest.',
  vid:'Video kommt bald',
- toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','So startest du'],
+ toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','Deine Fragen'],
  c1h:'Was ist <em>Investieren</em>?',
  c1p:'Investieren heißt: Dein Geld arbeitet für dich, nicht nur du. Dabei geht es um zwei Ziele:',
  g1:'Geld vermehren',g1s:'Geld bringt Geld',g2:'Vor Inflation schützen',g2s:'damit es nicht an Wert verliert',
@@ -257,8 +251,6 @@ de:{dir:'ltr',
  c7p:'Darum gibt es Scharia-gefilterte ETFs: Ein Scharia-Gremium prüft die Firmen und wirft alle raus, die ihr Geld hiermit verdienen:',
  f:['Alkohol','Schweinefleisch','Glücksspiel','Zins-Banken','Waffen','Zu viele Schulden'],
  c7f:'Ich wähle mit dir einen so gefilterten ETF, damit dein Investment der Scharia entspricht.',
- c8h:'So <em>startest</em> du in 3 Schritten',
- s:[['Eröffne ein Depot','Dein Konto fürs Investieren, bei einer Bank oder einem Broker.'],['Wähle einen Halal-ETF','Also keiner, der in Alkohol, Glücksspiel oder Schweinefleisch investiert, sondern Scharia-konform (Shariah-compliant).'],['Lege eine feste Monatsrate fest','Sie läuft jeden Monat automatisch. Fertig.']],
  qh:'Aber jetzt fragen sich viele:',
  pq:['In welche Aktie investiere ich?','In welchen ETF investiere ich?','Welche Bank verlangt die niedrigsten Kosten?','Arbeitet sie ohne Zinsen und Riba?','Ist sie zuverlässig?','Wie zahle ich so wenig Steuern wie möglich auf mein investiertes Geld?'],
  qpre:'Hallo Karim, ich hab eine Frage: ',
@@ -283,7 +275,7 @@ en:{dir:'ltr',
  h1:'<em>Halal</em> investing, explained in 10 minutes',
  lead:'No jargon, with pictures. Afterwards you know what a share is, what an ETF is and how to start the halal way.',
  vid:'Video coming soon',
- toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','How to start'],
+ toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','Your questions'],
  c1h:'What is <em>investing</em>?',
  c1p:'Investing means your money works for you, not just you. It has two goals:',
  g1:'Grow your money',g1s:'money makes money',g2:'Protect it from inflation',g2s:'so it keeps its value',
@@ -326,8 +318,6 @@ en:{dir:'ltr',
  c7p:'That is why there are Shariah-screened ETFs: a Shariah board checks the companies and removes any that make their money from:',
  f:['Alcohol','Pork','Gambling','Interest banks','Weapons','Too much debt'],
  c7f:'I pick a screened ETF like this with you, so your investment is Shariah-compliant.',
- c8h:'How to <em>start</em> in 3 steps',
- s:[['Open a Depot','Your investing account, at a bank or a broker.'],['Choose a halal ETF','One that does not invest in alcohol, gambling or pork, and is Shariah-compliant.'],['Fix a monthly amount','It runs automatically every month. Done.']],
  qh:'But now many people ask:',
  pq:['Which share do I invest in?','Which ETF do I invest in?','Which bank charges the lowest costs?','Does it work without interest and riba?','Is it reliable?','How do I pay as little tax as possible on the money I invest?'],
  qpre:'Hi Karim, I have a question: ',
@@ -457,8 +447,8 @@ function render(L){
  o+='<section class="ch fd" id="c7"><div class="num">7</div><div class="qa"><div class="q">'+esc(t.c7q)+'</div><div class="a">'+esc(t.c7a)+'</div><p>'+esc(t.c7p)+'</p></div><ul class="filt">'+t.f.map(function(x){return '<li><i>'+X_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p><b>'+esc(t.c7f)+'</b></p>';
  o+='<details class="hetf"><summary><span class="ht"><b>'+esc(h.t)+'</b><span>'+esc(h.s)+'</span></span><span class="ha">'+CHEV+'</span></summary><ul>'+h.i.map(function(x){return '<li><b dir="ltr">'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>'}).join('')+'</ul><p class="hn">'+esc(h.n)+'</p><a class="b" style="margin:12px 0 14px;font-size:16px" target="_blank" rel="noopener" href="'+wal(h.m)+'">'+esc(h.b)+'</a></details></section>';
  // 8
- o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+t.c8h+'</h2><ol class="steps">'+t.s.map(function(s){return '<li><div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div></li>'}).join('')+'</ol>';
- o+='<h3>'+esc(t.qh)+'</h3><ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
+ o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+esc(t.qh)+'</h2>';
+ o+='<ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
  o+='<a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
  o+='<div class="proof"><p>'+esc(t.proof)+'</p><div><img src="/img/proof/wa-1.webp" alt="" loading="lazy"><img src="/img/proof/wa-2.webp" alt="" loading="lazy"><img src="/img/proof/wa-3.webp" alt="" loading="lazy"></div></div></section>';
  // Angebot
