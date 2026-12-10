@@ -156,7 +156,6 @@ ar:{dir:'rtl',
  r:[['حساب توفير','Tagesgeld','البنك بيديك فايدة ثابتة على فلوسك. الفايدة دي عند أغلب العلماء ربا.'],['قرض أو تمويل','Finanzierung','بتاخد فلوس من البنك وترجعها بفايدة. وده كمان عند أغلب العلماء ربا.'],['ليزنج','Leasing','في القسط الشهري غالبًا فيه فايدة مستخبية. اسأل قبل ما تمضي.']],
  gd:[['أسهم','Aktien','بتشتري حتة صغيرة من شركة.'],['ETFs','ETF','سلة فيها مئات الأسهم مرة واحدة.'],['عقار كاش','Immobilie','تشتري شقة بفلوسك من غير قرض وتأجّرها.']],
  more:'اعرف أكتر',
- c3n:'دي معلومة عامة. لو عندك شك في حاجة دينية، اسأل شيخ بتثق فيه.',
  c4h:'يعني إيه <em>سهم</em>؟',
  c4p:'السهم حتة صغيرة من شركة. تخيّل الشركة وردة، وإنت معاك ورقة واحدة منها. الشركة تكبر، الورقة بتاعتك تكبر معاها.',
  c4pill:'مخاطرة عالية، بس المكسب ممكن يكون عالي',
@@ -226,7 +225,6 @@ de:{dir:'ltr',
  r:[['Tagesgeld','Tagesgeld','Die Bank zahlt dir einen festen Zins auf dein Geld. Diesen Zins sehen die meisten islamischen Gelehrten als Riba.'],['Finanzierung','Kredit','Du leihst dir Geld von der Bank und zahlst es mit Zinsen zurück. Auch das ist für die meisten Gelehrten Riba.'],['Leasing','Leasing','In der Monatsrate steckt meistens ein versteckter Zins. Frag nach, bevor du unterschreibst.']],
  gd:[['Einzelaktien','Aktien','Du kaufst ein kleines Stück einer Firma.'],['ETFs','ETF','Ein Korb mit Hunderten Aktien auf einmal.'],['Immobilie bar','Immobilie','Du kaufst eine Wohnung ohne Kredit und vermietest sie.']],
  more:'Mehr erfahren',
- c3n:'Allgemeine Information. Bei religiösen Fragen frag einen Gelehrten deines Vertrauens.',
  c4h:'Was ist eine <em>Aktie</em>?',
  c4p:'Eine Aktie ist ein kleines Stück einer Firma. Stell dir die Firma als Blume vor, und du besitzt ein Blütenblatt. Wächst die Firma, wächst dein Stück mit.',
  c4pill:'Hohes Risiko, aber hohe Gewinnchance',
@@ -296,7 +294,6 @@ en:{dir:'ltr',
  r:[['Savings account','Tagesgeld','The bank pays you a fixed interest rate. Most Islamic scholars see this interest as riba.'],['Financing','Loan','You borrow from the bank and pay it back with interest. For most scholars that is riba too.'],['Leasing','Leasing','The monthly rate usually hides an interest charge. Ask before you sign.']],
  gd:[['Single shares','Shares','You buy a small piece of a company.'],['ETFs','ETF','A basket of hundreds of shares at once.'],['Property in cash','Property','You buy a flat without a loan and rent it out.']],
  more:'Learn more',
- c3n:'General information. For religious questions, ask a scholar you trust.',
  c4h:'What is a <em>share</em>?',
  c4p:'A share is a small piece of a company. Picture the company as a flower, and you own one petal. When the company grows, your piece grows with it.',
  c4pill:'High risk, but high reward',
@@ -437,7 +434,7 @@ function render(L){
  // 2
  o+='<section class="ch fd" id="c2"><div class="num">2</div><h2>'+t.c2h+'</h2><p>'+esc(t.c2p)+'</p><div class="ill"><h3 style="margin-top:0">'+esc(t.c2ch)+'</h3>'+infChart(L,t)+'<p class="cap">'+esc(t.c2cap)+'</p></div><p>'+t.c2ex+'</p><div class="ill">'+shrink(L,t)+'</div><div class="big">'+t.c2big+'</div></section>';
  // 3
- o+='<section class="ch fd" id="c3"><div class="num">3</div><h2>'+t.c3h+'</h2><div class="grp"><div class="gh"><span class="dot" style="background:'+M+'"></span>'+esc(t.c3r)+'</div><div class="cards">'+card(t.r[0],'riba','tg')+card(t.r[1],'riba','kr')+card(t.r[2],'riba','le')+'</div></div><div class="grp"><div class="gh"><span class="dot" style="background:'+C+'"></span>'+esc(t.c3g)+'</div><div class="cards">'+card(t.gd[0],'good','ak')+card(t.gd[1],'good','et')+card(t.gd[2],'good','im')+'</div></div><p class="cap">'+esc(t.c3n)+'</p></section>';
+ o+='<section class="ch fd" id="c3"><div class="num">3</div><h2>'+t.c3h+'</h2><div class="grp"><div class="gh"><span class="dot" style="background:'+M+'"></span>'+esc(t.c3r)+'</div><div class="cards">'+card(t.r[0],'riba','tg')+card(t.r[1],'riba','kr')+card(t.r[2],'riba','le')+'</div></div><div class="grp"><div class="gh"><span class="dot" style="background:'+C+'"></span>'+esc(t.c3g)+'</div><div class="cards">'+card(t.gd[0],'good','ak')+card(t.gd[1],'good','et')+card(t.gd[2],'good','im')+'</div></div></section>';
  // 4
  o+='<section class="ch fd" id="c4"><div class="num">4</div><h2>'+t.c4h+'</h2><span class="pill hi">'+esc(t.c4pill)+'</span><p>'+esc(t.c4p)+'</p><div class="ill">'+flower(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c4ex)+'</p><div class="res"><div class="up">'+esc(t.c4up)+'<b>'+fmt(3360,L)+'</b></div><div class="dn">'+esc(t.c4dn)+'<b>'+fmt(1440,L)+'</b></div></div><p><b>'+esc(t.c4r)+'</b></p><p>'+esc(t.c4w)+'</p></section>';
  // 5
