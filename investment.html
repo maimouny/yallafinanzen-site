@@ -437,11 +437,12 @@ function render(L){
  o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+esc(t.qh)+'</h2>';
  o+='<ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
  o+='<a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
- o+='<div class="proof"><p>'+esc(t.proof)+'</p><div><img src="/img/proof/wa-1.webp" alt="" loading="lazy"><img src="/img/proof/wa-2.webp" alt="" loading="lazy"><img src="/img/proof/wa-3.webp" alt="" loading="lazy"></div></div></section>';
+ o+='<div class="fd"><h2 style="margin-top:20px">'+esc(t.revh)+'</h2><p class="cap" style="margin-top:-6px">'+esc(t.rsub)+'</p>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</div>';
+ o+='<div class="proof"><p>'+esc(t.proof)+'</p><div><img src="/img/proof/wa-1.webp" alt="" loading="lazy"><img src="/img/proof/wa-2.webp" alt="" loading="lazy"><img src="/img/proof/wa-3.webp" alt="" loading="lazy"></div></div>';
+ o+='</section>';
  // Angebot
  o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+t.zero+'</b><span>'+esc(t.zs)+'</span></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
  o+='<div class="vid wide fd" data-video="kunden" style="margin-top:26px"><div class="pl">'+PLAY+'</div><p>'+esc(t.vidc)+'</p></div>';
- o+='<section class="fd"><h2 style="margin-top:20px">'+esc(t.revh)+'</h2><p class="cap" style="margin-top:-6px">'+esc(t.rsub)+'</p>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</section>';
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
