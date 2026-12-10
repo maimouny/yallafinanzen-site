@@ -174,7 +174,6 @@ ar:{dir:'rtl',
  c5ex:'نفس الـ 200 يورو، بس متوزّعين على 5 شركات عربيات:',
  c5avg:'المتوسط',
  c5r:'إنت بتكسب 10% على الـ 2.400 يورو: يعني 240 يورو مكسب. أقل من الـ 960، بس لو شركة وقعت، الباقيين بيشيلوها.',
- c5big:'ETF يعني <em>توزيع</em>. أأمن من سهم واحد، بس برضه ممكن ينزل، زي سنة 2022.',
  c6h:'الـ MSCI World في <em>14 سنة</em>',
  c6p:'الـ MSCI World أشهر مؤشر في العالم: حوالي 1.300 شركة كبيرة من 23 دولة متقدمة.',
  c6a:'آخر 2011',c6b:'آخر 2025',c6c:'في المتوسط في السنة',
@@ -242,7 +241,6 @@ de:{dir:'ltr',
  c5ex:'Die gleichen 200 € im Monat, aber verteilt auf 5 Autofirmen:',
  c5avg:'Durchschnitt',
  c5r:'Du bekommst 10 % auf 2.400 €: 240 € Gewinn. Weniger als 960 €, aber wenn eine Firma abstürzt, fangen die anderen sie auf.',
- c5big:'ETF heißt <em>Streuung</em>. Sicherer als eine einzelne Aktie, aber auch ein ETF kann fallen, wie 2022.',
  c6h:'Der MSCI World in <em>14 Jahren</em>',
  c6p:'Der MSCI World ist der bekannteste Aktienindex der Welt: rund 1.300 große Firmen aus 23 Industrieländern.',
  c6a:'Ende 2011',c6b:'Ende 2025',c6c:'im Schnitt pro Jahr',
@@ -310,7 +308,6 @@ en:{dir:'ltr',
  c5ex:'The same €200 a month, but spread across 5 car makers:',
  c5avg:'Average',
  c5r:'You get 10% on €2,400: €240 profit. Less than €960, but if one company crashes, the others catch it.',
- c5big:'ETF means <em>spreading</em>. Safer than one single share, but an ETF can fall too, like in 2022.',
  c6h:'The MSCI World over <em>14 years</em>',
  c6p:'The MSCI World is the best-known stock index in the world: about 1,300 large companies from 23 developed countries.',
  c6a:'End of 2011',c6b:'End of 2025',c6c:'average per year',
@@ -440,7 +437,7 @@ function render(L){
  // 4
  o+='<section class="ch fd" id="c4"><div class="num">4</div><h2>'+t.c4h+'</h2><span class="pill hi">'+esc(t.c4pill)+'</span><p>'+esc(t.c4p)+'</p><div class="ill">'+flower(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c4ex)+'</p><div class="res"><div class="up">'+esc(t.c4up)+'<b>'+fmt(3360,L)+'</b></div><div class="dn">'+esc(t.c4dn)+'<b>'+fmt(1440,L)+'</b></div></div><p><b>'+esc(t.c4r)+'</b></p><p>'+esc(t.c4w)+'</p></section>';
  // 5
- o+='<section class="ch fd" id="c5"><div class="num">5</div><h2>'+t.c5h+'</h2><span class="pill lo">'+esc(t.c5pill)+'</span><p>'+esc(t.c5p)+'</p><div class="ill">'+bouquet(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c5ex)+'</p><div class="ill">'+basket(L,t)+'</div><p><b>'+esc(t.c5r)+'</b></p><div class="big">'+t.c5big+'</div></section>';
+ o+='<section class="ch fd" id="c5"><div class="num">5</div><h2>'+t.c5h+'</h2><span class="pill lo">'+esc(t.c5pill)+'</span><p>'+esc(t.c5p)+'</p><div class="ill">'+bouquet(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c5ex)+'</p><div class="ill">'+basket(L,t)+'</div><p><b>'+esc(t.c5r)+'</b></p></section>';
  // 6
  var avg=Math.pow(ms.end/10000,1/14)-1;
  o+='<section class="ch fd" id="c6"><div class="num">6</div><h2>'+t.c6h+'</h2><p>'+esc(t.c6p)+'</p><div class="stat"><div><b>'+fmt(10000,L)+'</b>'+esc(t.c6a)+'</div><div><b class="c">'+fmt(Math.round(ms.end/100)*100,L)+'</b>'+esc(t.c6b)+'</div><div><b>'+pct(avg*100,L).replace('+','≈ ')+'</b>'+esc(t.c6c)+'</div></div><div class="ill">'+ms.svg+'<h3>'+esc(t.c6y)+'</h3>'+yearBars(L)+'</div><p>'+esc(t.c6w)+'</p><p class="cap">'+esc(t.c6src)+'</p></section>';
