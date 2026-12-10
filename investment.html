@@ -57,6 +57,9 @@ p{margin-bottom:12px}
 .card svg{width:38px;height:38px;display:block;margin:0 auto 6px}
 .card small{display:block;font-weight:500;font-size:12px;color:var(--m);margin-top:3px}.ar .card small{font-size:13px}
 .card.riba{background:var(--soft);border-color:#f6b8ad;color:var(--cd)}.card.riba small{color:var(--cd)}
+.card.riba{position:relative;margin-bottom:26px}
+.card .flap{position:absolute;left:50%;bottom:-25px;transform:translateX(-50%);width:44px;height:24px;border-radius:0 0 14px 14px;background:var(--soft);border:1.5px solid #f6b8ad;border-top:0;display:grid;place-items:center}
+.card .flap svg{width:14px;height:14px}
 .card.good{background:var(--tint);border-color:#2f7a4f;color:#2f7a4f}.card.good small{color:#2f7a4f}
 .grp.r .gh{color:var(--cd)}.grp.g .gh{color:#2f7a4f}
 .down{display:flex;justify-content:center;margin:2px 0 -4px}.down svg{width:56px;height:64px}
@@ -427,7 +430,7 @@ function render(L){
  var t=T[L],h=HE[L],ms=msciChart(L,t),o='';
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
  TIPS=[];
- function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small></button>'}
+ function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
  o+='<span class="tag">'+esc(t.tag)+'</span><h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
  o+='<div class="vid" data-video="haupt"><div class="pl">'+PLAY+'</div><p>'+esc(t.vid)+'</p></div>';
