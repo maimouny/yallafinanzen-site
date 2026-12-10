@@ -56,8 +56,10 @@ p{margin-bottom:12px}
 .card{font:inherit;color:var(--v);background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px 6px;text-align:center;cursor:pointer;font-weight:800;font-size:14.5px;line-height:1.35}.ar .card{font-size:15.5px;line-height:1.5}
 .card svg{width:38px;height:38px;display:block;margin:0 auto 6px}
 .card small{display:block;font-weight:500;font-size:12px;color:var(--m);margin-top:3px}.ar .card small{font-size:13px}
-.card.riba{background:#faf8f6}
-.card.good{border-color:var(--v)}
+.card.riba{background:var(--soft);border-color:#f6b8ad;color:var(--cd)}.card.riba small{color:var(--cd)}
+.card.good{background:var(--tint);border-color:#2f7a4f;color:#2f7a4f}.card.good small{color:#2f7a4f}
+.grp.r .gh{color:var(--cd)}.grp.g .gh{color:#2f7a4f}
+.down{display:flex;justify-content:center;margin:2px 0 -4px}.down svg{width:56px;height:64px}
 .tipb{font:inherit;display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--c);font-weight:800;font-size:15px;cursor:pointer;padding:6px 0;text-decoration:underline;text-underline-offset:3px}.ar .tipb{font-size:16px}
 .pill{display:inline-block;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:800;margin:0 0 10px}.ar .pill{font-size:15px}
 .pill.hi{background:var(--soft);color:var(--cd)}.pill.lo{background:var(--tint);color:var(--v)}
@@ -373,6 +375,7 @@ function shrink(L,t){
  return '<svg viewBox="0 0 '+W+' 170" role="img">'+mirror(L,'',W)+o+'</svg>';
 }
 function catIcon(k){
+ var M='#c63f2c',V='#2f7a4f',TI='#fff',C='#8cc09b';
  var s={tg:'<rect x="6" y="12" width="28" height="18" rx="4" fill="none" stroke="'+M+'" stroke-width="2.2"/><path d="M6 18h28" stroke="'+M+'" stroke-width="2.2"/><text x="20" y="28" font-size="9" font-weight="800" fill="'+M+'" text-anchor="middle" font-family="Tajawal">%</text>',
  kr:'<path d="M6 16 L20 8 L34 16" fill="none" stroke="'+M+'" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 16v12M17 16v12M23 16v12M30 16v12M6 31h28" stroke="'+M+'" stroke-width="2.2"/>',
  le:'<path d="M7 26h26M8 26l3-8h18l3 8" fill="none" stroke="'+M+'" stroke-width="2.2" stroke-linejoin="round"/><circle cx="13" cy="28" r="3" fill="#fff" stroke="'+M+'" stroke-width="2.2"/><circle cx="27" cy="28" r="3" fill="#fff" stroke="'+M+'" stroke-width="2.2"/>',
@@ -434,7 +437,7 @@ function render(L){
  // 2
  o+='<section class="ch fd" id="c2"><div class="num">2</div><h2>'+t.c2h+'</h2><p>'+esc(t.c2p)+'</p><div class="ill"><h3 style="margin-top:0">'+esc(t.c2ch)+'</h3>'+infChart(L,t)+'<p class="cap">'+esc(t.c2cap)+'</p></div><p>'+t.c2ex+'</p><div class="ill">'+shrink(L,t)+'</div><div class="big">'+t.c2big+'</div></section>';
  // 3
- o+='<section class="ch fd" id="c3"><div class="num">3</div><h2>'+t.c3h+'</h2><div class="grp"><div class="gh"><span class="dot" style="background:'+M+'"></span>'+esc(t.c3r)+'</div><div class="cards">'+card(t.r[0],'riba','tg')+card(t.r[1],'riba','kr')+card(t.r[2],'riba','le')+'</div></div><div class="grp"><div class="gh"><span class="dot" style="background:'+C+'"></span>'+esc(t.c3g)+'</div><div class="cards">'+card(t.gd[0],'good','ak')+card(t.gd[1],'good','et')+card(t.gd[2],'good','im')+'</div></div></section>';
+ o+='<section class="ch fd" id="c3"><div class="num">3</div><h2>'+t.c3h+'</h2><div class="grp r"><div class="gh"><span class="dot" style="background:'+C+'"></span>'+esc(t.c3r)+'</div><div class="cards">'+card(t.r[0],'riba','tg')+card(t.r[1],'riba','kr')+card(t.r[2],'riba','le')+'</div></div><div class="down" aria-hidden="true"><svg viewBox="0 0 56 64"><path d="M28 4v44" stroke="#2f7a4f" stroke-width="7" stroke-linecap="round"/><path d="M10 36l18 22 18-22" fill="none" stroke="#2f7a4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="grp g"><div class="gh"><span class="dot" style="background:#2f7a4f"></span>'+esc(t.c3g)+'</div><div class="cards">'+card(t.gd[0],'good','ak')+card(t.gd[1],'good','et')+card(t.gd[2],'good','im')+'</div></div></section>';
  // 4
  o+='<section class="ch fd" id="c4"><div class="num">4</div><h2>'+t.c4h+'</h2><span class="pill hi">'+esc(t.c4pill)+'</span><p>'+esc(t.c4p)+'</p><div class="ill">'+flower(L,t)+'</div><span class="fake">'+esc(t.fake)+'</span><p>'+esc(t.c4ex)+'</p><div class="res"><div class="up">'+esc(t.c4up)+'<b>'+fmt(3360,L)+'</b></div><div class="dn">'+esc(t.c4dn)+'<b>'+fmt(1440,L)+'</b></div></div><p><b>'+esc(t.c4r)+'</b></p><p>'+esc(t.c4w)+'</p></section>';
  // 5
