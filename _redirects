@@ -14,3 +14,7 @@
 /beratung/en   /beratung.html  200
 /beratung/de   /beratung.html  200
 /termin        /termin.html  200
+/bewertungen     /?lang=ar&ziel=bewertungen#bewertungen  302
+/bewertungen/ar  /?lang=ar&ziel=bewertungen#bewertungen  302
+/bewertungen/de  /?lang=de&ziel=bewertungen#bewertungen  302
+/bewertungen/en  /?lang=en&ziel=bewertungen#bewertungen  302
