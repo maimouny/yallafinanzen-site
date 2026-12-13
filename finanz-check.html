@@ -48,6 +48,12 @@ p{margin:0}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.06em;font-size:20px;color:#fff;text-decoration:none}
 .logo svg{width:34px;height:auto}
 .hero .wrap{position:relative}
+/* Vor der Übersetzung keine leeren Bedienelemente unter der Überschrift zeigen. */
+@media (scripting:enabled){body:not(:has(> .ylm-bar)){padding-top:60px}}
+.topbar{line-height:20px;min-height:48px}
+@media(max-width:820px){.topbar{min-height:68px}}
+.hero:has(h1:empty){min-height:100svh}
+.hero h1:empty ~ *,.hero .back:empty{visibility:hidden}
 .back{position:absolute;top:2px;inset-inline-start:20px;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .back:hover{background:rgba(255,255,255,.1)}
 @media(max-width:600px){.hero .logo{margin-top:52px}}
