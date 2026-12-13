@@ -1193,9 +1193,18 @@ function ylStart(Comp) {
   });
   ylPaint();
   document.documentElement.classList.remove('yl-pre');
-  if (window.location.hash) {
-    var target = document.getElementById(window.location.hash.slice(1));
-    if (target) setTimeout(function () { target.scrollIntoView(); }, 50);
+  // Sprungziel aus dem Link: #bewertungen oder ?ziel=bewertungen (Instagram-Link /bewertungen).
+  // Mehrmals nachscrollen, weil Bilder/Schrift/Video spaeter laden und die Seite verschieben; stoppt, sobald der Besucher selbst scrollt.
+  var zielM = window.location.search.match(/[?&]ziel=([a-z0-9-]+)/i);
+  var zielId = zielM ? zielM[1] : window.location.hash.slice(1);
+  var target = zielId && document.getElementById(zielId);
+  if (target) {
+    var userMoved = false;
+    var stopAuto = function () { userMoved = true; };
+    ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, stopAuto, { passive: true, once: true }); });
+    var jump = function () { if (!userMoved) { var t = document.getElementById(zielId); if (t) t.scrollIntoView(); } };
+    [50, 400, 1200, 2600, 4000].forEach(function (ms) { setTimeout(jump, ms); });
+    window.addEventListener('load', jump);
   }
 }
 
