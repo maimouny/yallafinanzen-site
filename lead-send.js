@@ -64,7 +64,32 @@
     document.body.appendChild(box);
   }
 
+  // Nur die Seitenzuordnung und den Kampagnennamen an Netlify übermitteln.
+  function source() {
+    var campaign = new URLSearchParams(location.search).get('utm_campaign');
+    return location.pathname + (campaign ? '?utm_campaign=' + encodeURIComponent(campaign.slice(0, 100)) : '');
+  }
+
+  window.ylSubmit = async function (button, send) {
+    if (button.disabled || button.hasAttribute('aria-busy')) return false;
+    button.disabled = true;
+    button.setAttribute('aria-busy', 'true');
+    try {
+      await send();
+      return true;
+    } catch (error) {
+      showSendError();
+      return false;
+    } finally {
+      button.disabled = false;
+      button.removeAttribute('aria-busy');
+    }
+  };
+
   window.ylPostLead = function (data) {
+    data = Object.assign({}, data, { seite: source() });
+    var notice = document.getElementById('lead-send-error');
+    if (notice) notice.remove();
     return post(data)
       .catch(function () { return wait(RETRY_DELAY_MS).then(function () { return post(data); }); })
       .catch(function (error) {

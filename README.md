@@ -9,7 +9,7 @@ Was die Seite technisch nutzt (Grundlage der Datenschutzerklärung): Hosting Net
 
 `versicherung.html` (/versicherung), `investment.html` (/investment) und `start.html` (/start) sind 1:1-Kopien der Guides, die vorher als Claude-Links geteilt wurden (Versicherungs-Guide, Investment-Guide, Bio-Link-Seite). Kontakt nur über WhatsApp/Telefon, kein Formular, `noindex`. Einzige Änderung zum Original: Schrift Tajawal lokal statt Google Fonts (CSP/Datenschutz). Textänderungen hier direkt in der HTML-Datei machen.
 
-`beratung.html` (/beratung, /beratung/ar, /beratung/en): Ablauf der Beratung in 5 Schritten, erster Instagram-Profillink. Animationen mit GSAP + ScrollTrigger, lokal in `js/` (GSAP Standard-Lizenz, kostenlos auch kommerziell). Texte stehen im `T`-Objekt im Skript (DE/AR/EN).
+`beratung.html` (/beratung, /beratung/ar, /beratung/en): Ablauf der Beratung in 5 Schritten, erster Instagram-Profillink. Animationen mit GSAP + ScrollTrigger, lokal in `js/` (GSAP Standard-Lizenz, kostenlos auch kommerziell). Texte stehen in `js/beratung-lang.js` (DE/AR/EN).
 
 `check.html`, `invest.html`, `investieren.html` und `preise.html` sind fast identische Landingpage-Varianten für Werbung und bleiben bewusst auf `noindex` (doppelte Inhalte). Alle anderen Seiten sind für Suchmaschinen freigegeben.
 
@@ -60,5 +60,11 @@ Tests: `node --test tests/`
 
 ## Startseite: Bausteine nach Vorbild Beratungs-Websites
 Reihenfolge: Hero (2. Button zu /beratung) → Zahlen → Karim-Video (versteckt, bis `HOME_VIDEO` gesetzt ist) → Investment-Guide (Vermögen, PDF 02) → „Worum wir uns kümmern“ (5 Karten, verlinkt auf die Ratgeber-Seiten) → „Wie wir arbeiten“ + Folge uns + Kennzahlen → Bewertungen zum Wischen → „Das zeichnet unsere Beratung aus“ → 5-Schritte-Ablauf → Themen-Videos/Guides → 30-Min-Check → Über mich → Termin → FAQ.
-Einstellungen oben im Skript von `index.html`: `HOME_VIDEO` (Datei in `videos/`), `HOME_FACTS` (Jahre, Kunden, ProvenExpert-Link/-Note; leere Werte = Kachel ausgeblendet), `SOCIAL_LINKS` (Instagram, TikTok, Facebook; leere Links ausgeblendet).
+Einstellungen in `js/index.js`: `HOME_VIDEO` (Datei in `videos/`), `HOME_FACTS` (Jahre, Kunden, ProvenExpert-Link/-Note; leere Werte = Kachel ausgeblendet), `SOCIAL_LINKS` (Instagram, TikTok, Facebook; leere Links ausgeblendet).
 `js/invite.js`: Einladungs-Popup nach 60 Sekunden Inaktivität, einmal pro Sitzung, nicht wenn das Formular sichtbar ist oder schon getippt wurde.
+
+## Skripte und Tests
+
+Die Seiten laden lokale Skripte aus `js/` mit `defer`. Die vier Varianten check, preise, invest und investieren verwenden gemeinsam `funnel.css` und `js/funnel.js`. Die Auswahl erfolgt über `data-variant` am Body.
+
+Die Content Security Policy in `_headers` erlaubt das kurze Startskript auf Startseite, Beratung und Termin per SHA-256. Änderungen daran auf allen drei Seiten synchron halten und den Hash aktualisieren. Weitere Skripte als lokale Dateien einbinden. Mit `node --test tests/*.mjs` Formularlogik und Skriptfreigaben prüfen.

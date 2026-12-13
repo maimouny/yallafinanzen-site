@@ -1,6 +1,6 @@
 import { test, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import handler, { sanitizeLead, buildUpdateBody, syncLeadToMonday, LeadSyncError, normalizePhone, countryOf } from '../netlify/functions/submission-created.mjs';
+import handler, { buildColumnValues, sanitizeLead, buildUpdateBody, syncLeadToMonday, LeadSyncError, normalizePhone, countryOf } from '../netlify/functions/submission-created.mjs';
 
 const ENV = {
   MONDAY_API_TOKEN: 'test-token',
@@ -144,4 +144,19 @@ test('Lehnt monday die Spaltenwerte ab, wird der Lead trotzdem ohne Spalten ange
   assert.deepEqual(JSON.parse(calls[1].body.variables.columns), {});
   assert.ok(calls[2].body.variables.body.includes('Spaltenwerte wurden von monday abgelehnt'));
   assert.ok(warned.length === 1 && !warned[0].includes('Lina') && !warned[0].includes('1701234567'), 'Warnung ohne personenbezogene Daten');
+});
+
+test('nur Pfad und Kampagne gelangen in Spalten und Update', () => {
+  for (const prefix of ['', 'https://yallafinanzen.de']) {
+    const lead = sanitizeLead('termin', {
+      email: 'test@example.com',
+      seite: prefix + '/termin?ref=privat&utm_campaign=Test%26Demo&email=privat#privat',
+    });
+    assert.equal(lead.seite, '/termin?utm_campaign=Test%26Demo');
+    assert.doesNotMatch(buildUpdateBody(lead), /privat/);
+    const columns = buildColumnValues(lead, ENV);
+    assert.equal(columns.kampagne, 'Test&Demo');
+    assert.equal(columns.quelle, 'termin · /termin');
+  }
+  assert.equal(sanitizeLead('guide', { email: 'test@example.com', seite: 'ungültig' }).seite, undefined);
 });

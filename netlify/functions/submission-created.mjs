@@ -94,8 +94,10 @@ export function countryOf(phone) {
 
 function pathAndCampaign(pageUrl) {
   try {
-    const url = new URL(pageUrl);
-    return { path: url.pathname, campaign: url.searchParams.get('utm_campaign') || '' };
+    if (!pageUrl || !/^(?:\/(?!\/)|https?:\/\/)/i.test(pageUrl)) throw new TypeError();
+    const url = new URL(pageUrl, 'https://yallafinanzen.de');
+    if (!/^\/(?!\/)/.test(url.pathname)) throw new TypeError();
+    return { path: url.pathname, campaign: (url.searchParams.get('utm_campaign') || '').replace(/[\u0000-\u001f\u007f]/g, '').slice(0, 100) };
   } catch {
     return { path: '', campaign: '' };
   }
@@ -119,6 +121,11 @@ export function sanitizeLead(formName, rawData) {
     if (typeof value !== 'string') continue;
     const clean = value.replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, limit);
     if (clean) lead[field] = clean;
+  }
+  if (lead.seite) {
+    const { path, campaign } = pathAndCampaign(lead.seite);
+    if (path) lead.seite = path + (campaign ? '?' + new URLSearchParams({ utm_campaign: campaign }) : '');
+    else delete lead.seite;
   }
   if (lead.email && !EMAIL_PATTERN.test(lead.email)) delete lead.email;
   if (lead.telefon) {
