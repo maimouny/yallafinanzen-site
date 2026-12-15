@@ -9,6 +9,7 @@
   var ALLGEMEIN = { hd: '/videos/startseite-v7-1080p.mp4', uhd: '/videos/startseite-v7-4k.mp4', poster: '/videos/startseite-v7.jpg' };
   var VIDEOS = {
     /* z. B. kv: { hd: '/videos/kv-1080p.mp4', uhd: '/videos/kv-4k.mp4', poster: '/videos/kv.jpg' } */
+    versicherungen: { hd: '/videos/versicherungen-v5-1080p.mp4', uhd: '/videos/versicherungen-v5-4k.mp4', poster: '/videos/versicherungen-v5.jpg' }
   };
   /* Kunden-Videobewertungen (für alle Themenseiten), z. B.
      { src: '/videos/review-ali.mp4', name: 'Ali Z.' }. Leer = nur Text-Bewertungen. */

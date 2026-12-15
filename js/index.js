@@ -5,7 +5,8 @@ function ylPage(thema, lang) {
     kv: ['/krankenversicherung-heidelberg/', '/ar/health-insurance-heidelberg/', '/en/health-insurance-heidelberg/'],
     vermoegen: ['/vermoegensaufbau-heidelberg/', '/ar/investing-heidelberg/', '/en/investing-heidelberg/'],
     rente: ['/altersvorsorge-heidelberg/', '/ar/retirement-planning-heidelberg/', '/en/retirement-planning-heidelberg/'],
-    bu: ['/berufsunfaehigkeit-heidelberg/', '/ar/income-protection-heidelberg/', '/en/income-protection-heidelberg/']
+    bu: ['/berufsunfaehigkeit-heidelberg/', '/ar/income-protection-heidelberg/', '/en/income-protection-heidelberg/'],
+    versicherungen: ['/versicherungen-heidelberg/', '/ar/insurance-heidelberg/', '/en/insurance-heidelberg/']
   };
   var row = P[thema] || P.vermoegen;
   return row[{ de: 0, ar: 1, en: 2 }[lang] || 0];
@@ -618,7 +619,7 @@ calSrc: (bk === 'cal' && this.state.calOn) ? calBase + '?embed_type=Inline&prima
       homeVidDisplay: (HOME_VIDEO && (typeof HOME_VIDEO !== 'object' || HOME_VIDEO[lang] || HOME_VIDEO.ar || HOME_VIDEO.de || HOME_VIDEO.en)) ? 'block' : 'none',
       howParas: (t.howText || []).map(function (p) { return (Array.isArray(p) ? p : [p]).map(function (x) { return typeof x === 'string' ? { t: x, style: '' } : { t: x.hl, style: 'color: #f2614d; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; font-weight: 600;' }; }); }),
       reviewsV: t.reviews.map(function (r) { return { quote: r.quote, name: r.name, role: r.role, initial: (r.name || '?').trim().charAt(0).toUpperCase() }; }),
-      themes: t.themes.map(function (c, i) { return { num: c.num, icon: c.icon, title: c.title, text: c.text, items: c.items || [], listDisplay: (c.items && c.items.length) ? 'block' : 'none', more: c.more || t.themesMore, href: c.href === '#check' ? (c.thema === 'immobilien' ? ylPage('immobilien', lang) : '/termin?lang=' + lang + (c.thema ? '&thema=' + ({ krankenkasse: 'kv' }[c.thema] || c.thema) : '')) : c.href }; }),
+      themes: t.themes.map(function (c, i) { return { num: c.num, icon: c.icon, title: c.title, text: c.text, items: c.items || [], listDisplay: (c.items && c.items.length) ? 'block' : 'none', more: c.more || t.themesMore, href: c.href === '#check' ? (c.thema === 'immobilien' ? ylPage('immobilien', lang) : c.thema ? '/termin?lang=' + lang + '&thema=' + ({ krankenkasse: 'kv' }[c.thema] || c.thema) : ylPage('versicherungen', lang)) : c.href }; }),
       socials: [['instagram', 'Instagram', 'IG'], ['tiktok', 'TikTok', 'TT'], ['facebook', 'Facebook', 'FB']].filter(function (x) { return SOCIAL_LINKS[x[0]]; }).map(function (x) { return { href: SOCIAL_LINKS[x[0]], name: x[1], short: x[2] }; }),
       facts: [
         HOME_FACTS.provenExpertScore ? { num: HOME_FACTS.provenExpertScore + ' ★', label: t.factPeLabel, sub: t.factPeSub } : null,

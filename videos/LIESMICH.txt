@@ -8,3 +8,6 @@ Eingebunden über js/topic-video.js (ALLGEMEIN = läuft auf allen Themenseiten,
 VIDEOS = eigenes Video pro Thema). Der Player startet stumm, "Klick für Ton" startet von vorn,
 kein Spulen, Fortschrittsbalken in den ersten 5 Sekunden schnell.
 Neues Video: Dateien hier ablegen und in js/topic-video.js eintragen.
+
+versicherungen-v5-1080p.mp4 / -4k.mp4 / .jpg  Versicherungen-Seite (/versicherungen-heidelberg/ usw.),
+eingetragen in js/topic-video.js unter VIDEOS.versicherungen
