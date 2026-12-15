@@ -31,6 +31,16 @@ h1 em,h2 em,p em{font-style:normal;color:var(--c)}p em{font-weight:800}
 .lead{color:var(--m);font-size:17px;margin-bottom:18px}.ar .lead{font-size:18px}
 .vid{aspect-ratio:9/16;max-height:62vh;margin:0 auto 18px;border-radius:22px;background:var(--v);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px}
 .vid.wide{aspect-ratio:16/9;max-height:none}
+/* Video-Knopf: führt zur Themenseite mit dem Video (stumm, Hormozi-Ablauf) */
+.vlink{display:block;text-decoration:none;color:inherit;margin:0 0 22px}
+.vth{position:relative;display:block;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--v)}
+.vth img{width:100%;height:100%;object-fit:cover;display:block}
+.vth .pl{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:var(--c);display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.28);transition:transform .2s}
+.vth .pl svg{width:32px;height:32px;margin-left:4px}
+.vbtn{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;background:var(--c);color:#fff;font-weight:800;font-size:18px;border-radius:99px;padding:13px 20px}
+.vbtn svg{width:20px;height:20px}
+.ar .vbtn svg,.ar .vth .pl svg{transform:none}
+.vlink:hover .pl{transform:scale(1.07)}.vlink:hover .vbtn{background:var(--cd)}
 .vid .pl{width:64px;height:64px;border-radius:50%;background:var(--c);display:grid;place-items:center}
 .vid p{font-weight:700;font-size:16px;opacity:.9}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
