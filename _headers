@@ -16,6 +16,10 @@
 /img/*
   Cache-Control: public, max-age=86400
 
+# Videos: Dateiname ändert sich mit jeder Fassung (z. B. -v7-), darum lange cachen
+/videos/*
+  Cache-Control: public, max-age=2592000
+
 /guides/*
   Cache-Control: public, max-age=86400
 

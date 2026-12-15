@@ -1,1 +1,10 @@
-Videos hier ablegen (mp4), dann in finanz-check.html oben bei VIDEOS den Dateinamen eintragen.
+Videos der Website (Stand 2026-12-15)
+
+startseite-v7-1080p.mp4  Handy und kleine Bildschirme (H.264, ca. 42 MB)
+startseite-v7-4k.mp4     große Bildschirme (H.264 4K, ca. 83 MB, GitHub erlaubt max. 100 MB pro Datei)
+startseite-v7.jpg        Standbild, solange das Video lädt
+
+Eingebunden über js/topic-video.js (ALLGEMEIN = läuft auf allen Themenseiten,
+VIDEOS = eigenes Video pro Thema). Der Player startet stumm, "Klick für Ton" startet von vorn,
+kein Spulen, Fortschrittsbalken in den ersten 5 Sekunden schnell.
+Neues Video: Dateien hier ablegen und in js/topic-video.js eintragen.
