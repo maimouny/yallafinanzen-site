@@ -1,12 +1,18 @@
 /* Video oben auf den Themenseiten (Hormozi-Aufbau, Karim 2026-12-15):
-   - startet sofort ohne Ton, darüber "Klick für Ton"; der Klick startet das Video mit Ton von vorn
+   - kurze Vorschau ohne Ton, darüber "Klick für Ton"; der Klick startet das Video mit Ton von vorn
    - keine Spul-Leiste, kein Vor- und Zurückspulen; Klick = Pause/Weiter
    - Fortschrittsbalken läuft in den ersten 5 Sekunden schnell (30 %), danach gleichmäßig
-   - Handy/kleine Kästen bekommen 1080p, große Bildschirme 4K
+   - 720p bei wenig Bandbreite, sonst 1080p, 4K nur bei hohem Bedarf
    Ein Video pro Thema möglich; ohne eigenes Video läuft das allgemeine (ALLGEMEIN).
    Neues Video: Dateien nach /videos/ legen und unten eintragen. */
 (function () {
-  var ALLGEMEIN = { hd: '/videos/startseite-v7-1080p.mp4', uhd: '/videos/startseite-v7-4k.mp4', poster: '/videos/startseite-v7.jpg' };
+  var ALLGEMEIN = {
+    poster: '/videos/startseite-v7.webp',
+    preview: '/videos/startseite-v7-preview.mp4',
+    sd: '/videos/startseite-v7-720p.mp4',
+    hd: '/videos/startseite-v7-1080p.mp4',
+    uhd: '/videos/startseite-v7-4k.mp4'
+  };
   var VIDEOS = {
     /* z. B. kv: { hd: '/videos/kv-1080p.mp4', uhd: '/videos/kv-4k.mp4', poster: '/videos/kv.jpg' } */
   };
@@ -46,22 +52,30 @@
   var cfg = (key && VIDEOS[key]) || ALLGEMEIN;
   if (!cfg || !cfg.hd) return;
   var t = TXT[lang];
-  box.hidden = false;
 
   var wrap = document.createElement('div'); wrap.className = 'vp is-muted'; wrap.dir = 'ltr';
   var v = document.createElement('video');
-  v.muted = true; v.defaultMuted = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
-  ['muted', 'playsinline', 'autoplay', 'disablepictureinpicture', 'disableremoteplayback'].forEach(function (a) { v.setAttribute(a, ''); });
+  v.muted = true; v.defaultMuted = true; v.playsInline = true; v.preload = 'none';
+  ['muted', 'playsinline', 'disablepictureinpicture', 'disableremoteplayback'].forEach(function (a) { v.setAttribute(a, ''); });
   v.setAttribute('controlslist', 'nodownload nofullscreen noremoteplayback noplaybackrate');
   if (cfg.poster) v.poster = cfg.poster;
-  var slow = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
-  var px = (box.clientWidth || 720) * (window.devicePixelRatio || 1);
-  v.src = (cfg.uhd && !slow && px >= 1700) ? cfg.uhd : cfg.hd;
+  var connection = navigator.connection || {};
+  function slow() {
+    return connection.saveData || /[23]g/.test(connection.effectiveType || '') ||
+      (connection.downlink > 0 && connection.downlink < 4);
+  }
+  function fullSource() {
+    if (slow() && cfg.sd) return cfg.sd;
+    var px = box.clientWidth * (window.devicePixelRatio || 1);
+    if (cfg.uhd && !slow() && px > 1920 && connection.downlink >= 8) return cfg.uhd;
+    return cfg.hd;
+  }
 
   var unmute = document.createElement('button'); unmute.type = 'button'; unmute.className = 'vp-unmute';
   unmute.innerHTML = '<svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
     '<span class="vp-txt"><span class="vp-top"></span><span class="vp-tap"></span></span>';
-  unmute.querySelector('.vp-top').textContent = t.top;
+  var topLine = unmute.querySelector('.vp-top');
+  topLine.textContent = t.play;
   unmute.querySelector('.vp-tap').textContent = t.tap;
   var dir = lang === 'ar' ? 'rtl' : 'ltr'; unmute.dir = dir;
   var big = document.createElement('button'); big.type = 'button'; big.className = 'vp-play'; big.setAttribute('aria-label', t.play);
@@ -78,26 +92,36 @@
     if (s <= A) { var u = s / A; return P * (1 - (1 - u) * (1 - u)); }
     return Math.min(1, P + (1 - P) * (s - A) / Math.max(0.1, d - A));
   }
+  var preview = true;
   var raf = 0;
   function tick() { fill.style.width = (prog(v.currentTime, v.duration) * 100).toFixed(2) + '%'; raf = v.paused ? 0 : requestAnimationFrame(tick); }
-  function startTick() { if (!raf) raf = requestAnimationFrame(tick); }
+  function startTick() { if (!preview && !raf) raf = requestAnimationFrame(tick); }
   v.addEventListener('play', function () { wrap.classList.remove('is-paused'); startTick(); });
-  v.addEventListener('pause', function () { if (!wrap.classList.contains('is-muted')) wrap.classList.add('is-paused'); tick(); });
+  v.addEventListener('pause', function () {
+    if (preview || !v.paused) return;
+    wrap.classList.add('is-paused');
+    cancelAnimationFrame(raf);
+    tick();
+  });
   v.addEventListener('ended', function () { wrap.classList.add('is-paused'); fill.style.width = '100%'; });
 
   /* kein Spulen: jeder Sprung wird zurückgesetzt */
   var last = 0, own = false;
-  v.addEventListener('timeupdate', function () { if (!v.seeking) last = v.currentTime; });
-  v.addEventListener('seeking', function () { if (own) { own = false; return; } if (Math.abs(v.currentTime - last) > 0.5) v.currentTime = last; });
+  v.addEventListener('timeupdate', function () { if (!preview && !v.seeking) last = v.currentTime; });
+  v.addEventListener('seeking', function () { if (preview) return; if (own) { own = false; return; } if (Math.abs(v.currentTime - last) > 0.5) v.currentTime = last; });
   function seekTo(s) { own = true; v.currentTime = s; last = s; }
   v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
   wrap.addEventListener('contextmenu', function (e) { e.preventDefault(); });
 
   function go(promise) { if (promise && promise.catch) promise.catch(function () { wrap.classList.add('is-paused'); }); }
   unmute.addEventListener('click', function () {
+    if (!preview) return;
+    preview = false;
+    v.loop = false;
     wrap.classList.remove('is-muted');
     v.muted = false; v.removeAttribute('muted');
-    seekTo(0); go(v.play());
+    v.src = fullSource();
+    go(v.play());
   });
   function toggle() {
     if (wrap.classList.contains('is-muted')) { unmute.click(); return; }
@@ -106,6 +130,24 @@
   }
   big.addEventListener('click', toggle);
   v.addEventListener('click', toggle);
-  go(v.play());
-  startTick();
+  v.addEventListener('playing', function () {
+    if (preview) topLine.textContent = t.top;
+  });
+  v.addEventListener('error', function () {
+    if (preview) {
+      topLine.textContent = t.play;
+      v.removeAttribute('src');
+      v.load();
+    } else if (cfg.sd && v.getAttribute('src') !== cfg.sd) {
+      v.src = cfg.sd;
+      go(v.play());
+    }
+  });
+  if (cfg.preview && !slow() && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    v.loop = true;
+    v.src = cfg.preview;
+    v.play().catch(function () {
+      if (preview) topLine.textContent = t.play;
+    });
+  }
 })();
