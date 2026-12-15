@@ -1,10 +1,14 @@
-Videos der Website (Stand 2026-12-15)
+Videos der Themenseiten (DE, AR, EN)
 
-startseite-v7-1080p.mp4  Handy und kleine Bildschirme (H.264, ca. 42 MB)
-startseite-v7-4k.mp4     große Bildschirme (H.264 4K, ca. 83 MB, GitHub erlaubt max. 100 MB pro Datei)
-startseite-v7.jpg        Standbild, solange das Video lädt
+startseite-v7.webp         Standbild, im HTML vorgeladen
+startseite-v7-preview.mp4  5 Sekunden stumme Vorschau in Schleife
+startseite-v7-720p.mp4     langsame Verbindung, Datensparmodus oder Ersatz bei Ladefehler
+startseite-v7-1080p.mp4    Standard nach Klick
+startseite-v7-4k.mp4       über 1920 physische Pixel Playerbreite und mindestens 8 Mbit/s gemeldet
 
-Eingebunden über js/topic-video.js (ALLGEMEIN = läuft auf allen Themenseiten,
-VIDEOS = eigenes Video pro Thema). Der Player startet stumm, "Klick für Ton" startet von vorn,
-kein Spulen, Fortschrittsbalken in den ersten 5 Sekunden schnell.
-Neues Video: Dateien hier ablegen und in js/topic-video.js eintragen.
+Bei reduzierter Bewegung, Datensparmodus oder erkannter langsamer Verbindung
+bleibt das Standbild bis zum Klick sichtbar. Ohne Verbindungsdaten gilt 1080p.
+
+Neue Version mit neuem Dateinamen ablegen (30 Tage Cache). In js/topic-video.js
+ALLGEMEIN oder VIDEOS pro Thema anpassen. Auch das vorgeladene Standbild in
+den jeweiligen HTML-Dateien aktualisieren. Ohne preview startet nur das Standbild.

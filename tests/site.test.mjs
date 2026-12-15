@@ -58,3 +58,17 @@ test('Versand filtert die URL, sperrt doppelte Eingaben und wartet auf die Antwo
   assert.equal(await first, true);
   assert.equal(button.disabled, false);
 });
+
+test('Themenseiten reservieren den Videoplatz und laden nur das Standbild vor', () => {
+  const script = read('js/topic-video.js');
+  const poster = script.match(/poster: '([^']+)'/)[1];
+  const topics = [...pages()].filter(file => file.endsWith('-heidelberg/index.html'));
+  assert.ok(topics.length);
+  for (const file of topics) {
+    const html = read(file);
+    assert.ok(html.includes('rel="preload" as="image" href="' + poster + '"'), file);
+    assert.match(html, /<div id="tvid" class="acq-video"><\/div>/, file);
+    assert.doesNotMatch(html, /<(?:link|video|source)\b[^>]*\.mp4/i, file);
+  }
+  assert.match(read('ratgeber.css'), /\.acq-video\{[^}]*aspect-ratio:16\/9/);
+});
