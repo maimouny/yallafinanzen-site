@@ -94,6 +94,15 @@
 
   var errEl = document.getElementById('err'), next = document.getElementById('next'), back = document.getElementById('back');
   function err(m) { errEl.textContent = m || ''; }
+  // Bewertungen am Ende des Funnels (Schritt 4 + 5): 4,9 auf Google, 2 sichtbar, Rest über "Mehr" (js/reviews.js)
+  var rvBox = document.getElementById('fnrev');
+  if (rvBox && window.YL_REV && window.ylMoreRev) {
+    var RT = { ar: ['الناس بتقول إيه', '4.9 على Google · من أكتر من 100 تقييم'], de: ['Was Kunden sagen', '4,9 auf Google · aus über 100 Bewertungen'], en: ['What clients say', '4.9 on Google · from 100+ reviews'] }[lang];
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var RC = function (r) { return '<div class="rc"><div class="st">★★★★★</div><p>' + esc(r[0]) + '</p><b><bdi>' + esc(r[1]) + '</bdi></b><span>' + esc(r[2]) + '</span></div>'; };
+    var A = window.YL_REV[lang] || window.YL_REV.de;
+    rvBox.innerHTML = '<h2>' + esc(RT[0]) + '</h2><p class="rs"><b>★★★★★</b> ' + esc(RT[1]) + '</p>' + [0, 1].map(function (i) { return RC(A[i]); }).join('') + window.ylMoreRev(lang, [0, 1], RC);
+  }
   function go(n) {
     step = n; err('');
     document.querySelectorAll('.fn-step').forEach(function (s) { s.classList.toggle('on', +s.dataset.step === n); });
@@ -102,6 +111,7 @@
     back.style.visibility = (n === 1 && !intro) ? 'hidden' : 'visible';
     next.textContent = n === 4 ? t.submit : t.next;
     document.getElementById('nav').style.display = (n === 5 || n === 0) ? 'none' : 'flex';
+    if (rvBox) rvBox.hidden = !(n >= 4 && rvBox.firstChild);
     window.scrollTo(0, 0);
     var f = document.querySelector('.fn-step.on input'); if (f && n > 2) setTimeout(function () { f.focus(); }, 50);
   }
