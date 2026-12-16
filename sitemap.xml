@@ -55,6 +55,33 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yallafinanzen.de/versicherungen-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/en/insurance-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yallafinanzen.de/ar/insurance-heidelberg/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallafinanzen.de/ar/insurance-heidelberg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallafinanzen.de/versicherungen-heidelberg/"/>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://yallafinanzen.de/vermoegensaufbau-heidelberg/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yallafinanzen.de/vermoegensaufbau-heidelberg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yallafinanzen.de/en/investing-heidelberg/"/>
