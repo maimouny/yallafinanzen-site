@@ -59,7 +59,7 @@ ar:{dir:'rtl',
  vn:'أو ابعتلي فويس',
  proof:'رسايل حقيقية من ناس كلمتني (من غير أسامي)',
  fh:'إزاي YallaFinanzen بتساعد العرب في ألمانيا',
- zero:'خدمتنا ببلاش بـ <em>0€</em>',zs:'الشركة بتدفعلنا، مش إنت.',
+ zq:'هتستفاد إيه من الاستشارة؟',
  fb:['بنشرحلك الأسهم والـ ETFs بالعربي، عشان تختار وإنت فاهم.','بنقارنلك البنوك من كل ألمانيا وبنوريك مصاريف كل واحد.','بنوريك الاختيارات اللي من غير فوايد ولا ربا.','بنتأكد معاك إن الجهة موثوقة وتحت رقابة في ألمانيا.','بنخلّصلك كل الورق وفتح الحساب من أوله لآخره.'],
  fear:'عارف إن ناس كتير خايفة تتنصب عليها. عشان كده: عمري ما هطلب منك فلوس ولا باسورد. الشركة هي اللي بتدفعلي، مش إنت.',
  fwa:'ابعتلنا على واتساب · ببلاش',
@@ -127,7 +127,7 @@ de:{dir:'ltr',
  vn:'Oder schick mir eine Sprachnachricht',
  proof:'Echte Nachrichten von Leuten, die mir geschrieben haben (ohne Namen)',
  fh:'So hilft YallaFinanzen Arabern in Deutschland',
- zero:'Unser Service: <em>0 €</em>',zs:'Der Anbieter zahlt uns, nicht du.',
+ zq:'Was hast du von der Beratung?',
  fb:['Wir erklären dir Aktien und ETFs auf Arabisch, damit du verstehst, was du wählst.','Wir vergleichen Banken aus ganz Deutschland und zeigen dir die Kosten jeder einzelnen.','Wir zeigen dir Optionen ohne Zinsen und Riba.','Wir prüfen mit dir, dass der Anbieter seriös und in Deutschland beaufsichtigt ist.','Wir erledigen den ganzen Papierkram und die Kontoeröffnung von A bis Z.'],
  fear:'Ich weiß, viele haben Angst, abgezockt zu werden. Darum: Ich frage dich nie nach Geld oder Passwörtern. Mich bezahlt die Gesellschaft, nicht du.',
  fwa:'Schreib uns auf WhatsApp · kostenlos',
@@ -195,7 +195,7 @@ en:{dir:'ltr',
  vn:'Or send me a voice note',
  proof:'Real messages from people who wrote to me (names hidden)',
  fh:'How YallaFinanzen helps Arabs in Germany',
- zero:'Our service: <em>€0</em>',zs:'The provider pays us, not you.',
+ zq:'What do you get from the consultation?',
  fb:['We explain shares and ETFs in Arabic, so you understand what you choose.','We compare banks from across Germany and show you each one’s costs.','We show you options without interest or riba.','We check with you that the provider is trustworthy and regulated in Germany.','We handle all the paperwork and the account opening from start to finish.'],
  fear:'I know many people are afraid of being scammed. So: I will never ask you for money or passwords. The provider pays me, not you.',
  fwa:'Message us on WhatsApp · free',
@@ -323,7 +323,7 @@ function render(L){
  o+='<a class="b alt" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
  o+='</section>';
  // Angebot
- o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+t.zero+'</b><span>'+esc(t.zs)+'</span></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
+ o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+esc(t.zq)+'</b></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
