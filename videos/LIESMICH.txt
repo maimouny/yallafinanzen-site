@@ -12,3 +12,14 @@ bleibt das Standbild bis zum Klick sichtbar. Ohne Verbindungsdaten gilt 1080p.
 Neue Version mit neuem Dateinamen ablegen (30 Tage Cache). In js/topic-video.js
 ALLGEMEIN oder VIDEOS pro Thema anpassen. Auch das vorgeladene Standbild in
 den jeweiligen HTML-Dateien aktualisieren. Ohne preview startet nur das Standbild.
+
+Investment-Guide (/investment, Karim 2026-12-16): Gefühls-Schnitt v4, 84 s
+investment-v4.webp / -preview.mp4 / -720p.mp4 / -1080p.mp4 / -4k.mp4
+Eingetragen in js/topic-video.js unter VIDEOS.investment; der Guide ruft
+window.ylVideo(kasten, 'investment', sprache) auf. Knopf darunter führt direkt
+in den Funnel /termin?lang=..&thema=vermoegen.
+
+1,1-fach (Karim 2026-12-16: "viel besser"): startseite-v7-schnell-* und
+investment-v4-schnell-* (setpts/1.1 + atempo 1.1, Tonhöhe bleibt; 107 s bzw. 76,6 s).
+Eingetragen in js/topic-video.js (ALLGEMEIN + VIDEOS.investment) und in den
+vorgeladenen Standbildern. Die alten v7/v4-Dateien bleiben vorerst liegen.

@@ -60,21 +60,19 @@
 .lang-ar .opt,.lang-ar .fn{font-family:'Tajawal','Poppins',system-ui,sans-serif}
 .lang-ar .fn h1{line-height:1.5}
 .bar-in{padding-inline-end:72px}
-.intro h1{font-size:24px;margin-bottom:4px}
-.vid{position:relative;width:100%;aspect-ratio:9/12;max-height:62vh;border-radius:18px;overflow:hidden;background:radial-gradient(120% 80% at 80% 10%,#2b5545 0%,#193329 60%,#0f241c 100%);margin:14px 0 18px}
-.vid video{display:block;width:100%;height:100%;object-fit:cover;background:#193329}
-.vid .play{border:0;cursor:pointer;z-index:2}.vid.playing .play{display:none}
-.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
-.vid .play:after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #f2614d;margin-left:5px}
-.vid .soon{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(0deg,rgba(13,31,25,.92),rgba(13,31,25,0));color:#fff;font-weight:700;font-size:15px;text-align:center}
+/* Bewertungen am Ende des Funnels */
+.fnrev{margin-top:34px}.fnrev h2{font-size:20px;color:#193329;margin:0 0 2px}.fnrev .rs{color:#4b5b54;font-weight:700;font-size:15px;margin:0 0 12px}.fnrev .rs b{color:#f5b301;letter-spacing:1px}
+.fnrev .rc{border:1.5px solid #e1e3e6;border-radius:16px;padding:14px 16px;margin:0 0 10px;background:#fff}.fnrev .st{color:#f5b301;letter-spacing:2px}.fnrev .rc p{margin:6px 0;font-size:15px;line-height:1.6;color:#193329}.fnrev .rc b{display:block;font-size:14.5px;color:#193329}.fnrev .rc span{display:block;font-size:13px;color:#6b7a73}
+[data-rx][hidden]{display:none}.revbtn{display:block;width:100%;margin:6px 0 0;padding:13px 16px;border:1.5px solid #193329;border-radius:999px;background:#fff;color:#193329;font:inherit;font-weight:800;font-size:16px;cursor:pointer}
+.done .fnrev,.fnrev{text-align:start}
 .go{display:block;width:100%;border:0;border-radius:999px;padding:17px 20px;background:linear-gradient(180deg,#ff7a63,#f2614d);box-shadow:0 8px 24px rgba(242,97,77,.35);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer}
 .offer-tag{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:999px;background:#fff1ee;color:#c63f2c;font-weight:700;font-size:13px}
 .promise{display:flex;gap:10px;align-items:flex-start;margin:16px 0 4px;padding:12px 14px;border:1px solid #e8e8e8;border-radius:14px;font-size:14px;line-height:1.5;color:#4b5b54}.promise svg{flex:none;margin-top:1px}.promise b{color:#193329}
-.intro .hint{text-align:center;margin-top:10px}
-.slots{display:block;font-size:13px;font-weight:600;color:#c63f2c;margin:-8px 0 14px}.intro .slots{text-align:center;margin:10px 0 0}
+.slots{display:block;font-size:13px;font-weight:600;color:#c63f2c;margin:-8px 0 14px}
 </style>
 <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
 <script defer src="/lead-send.js"></script>
+<script defer src="/js/reviews.js"></script>
 <script defer src="/js/termin.js"></script>
 <script defer src="/js/menu.js"></script>
 </head>
@@ -89,16 +87,6 @@
 
 <main class="fn">
 <div class="fn-bar" aria-hidden="true"><i id="bar"></i></div>
-
-<section class="fn-step intro" data-step="0">
-<span class="offer-tag" data-t="offer"></span>
-<h1 id="introH"></h1>
-<p class="sub" data-t="introSub"></p>
-<div class="vid" id="vid"></div>
-<button type="button" class="go" id="introGo" data-t="introBtn"></button>
-<p class="slots" data-slots></p>
-<div class="promise"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2614d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><b data-t="promiseH"></b> <span data-t="promise"></span></span></div>
-</section>
 
 <section class="fn-step on" data-step="1">
 <span class="offer-tag" data-t="offer"></span>
@@ -142,6 +130,8 @@
 
 <p class="err" id="err" role="alert"></p>
 <div class="nav" id="nav"><button type="button" class="back" id="back" data-t="back"></button><button type="button" class="next" id="next"></button></div>
+<!-- Bewertungen am Ende des Funnels (Schritt 4 + 5), Karim 2026-12-16 -->
+<section class="fnrev" id="fnrev" hidden></section>
 </main>
 
 <footer class="foot"><div class="wrap">

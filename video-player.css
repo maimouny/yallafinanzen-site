@@ -1,0 +1,18 @@
+/* Video-Player der Guides (Investment, Versicherungen), Karim 2026-12-16: 16:9, breiter als der Text,
+   stumme Vorschau, Klick = Ton, ohne Spul-Leiste. Logik in js/topic-video.js (window.ylVideo).
+   Die Themenseiten haben dieselben Regeln in ratgeber.css. */
+.ivid{aspect-ratio:16/9;margin:4px calc(50% - min(440px, 50vw - 12px)) 14px}
+.vp{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0f1f19;box-shadow:0 22px 48px -22px rgba(25,51,41,.55);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.vp video{display:block;width:100%;height:100%;object-fit:cover;background:#0f1f19}
+.vp-unmute{position:absolute;left:50%;top:63%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 26px 16px;border:0;border-radius:16px;background:rgba(242,97,77,.94);color:#fff;font:inherit;font-weight:700;line-height:1.25;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.35);animation:vpPulse 1.8s ease-in-out infinite;max-width:calc(100% - 32px)}
+.vp-txt{display:flex;flex-direction:column;align-items:center;gap:2px;white-space:nowrap}.vp-top{font-size:clamp(13px,2.4vw,16px);font-weight:600;opacity:.95}
+.vp-tap{font-size:clamp(17px,3.6vw,24px);font-weight:800}
+.vp-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:none;place-items:center;width:84px;height:84px;border:0;border-radius:50%;background:rgba(242,97,77,.94);color:#fff;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.35);padding:0 0 0 6px}
+.vp.is-paused .vp-play{display:grid}
+.vp:not(.is-muted) .vp-unmute{display:none}
+.vp.is-muted .vp-bar{display:none}
+.vp-bar{position:absolute;left:0;right:0;bottom:0;height:7px;background:rgba(255,255,255,.28)}
+.vp-bar i{display:block;height:100%;width:0;background:#f2614d}
+@keyframes vpPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.045)}}
+@media (prefers-reduced-motion:reduce){.vp-unmute{animation:none}}
+@media (max-width:600px){.vp{border-radius:12px}.vp-unmute{top:64%;flex-direction:row;gap:10px;padding:9px 16px 10px;border-radius:12px;text-align:start}.vp-unmute svg{width:26px;height:26px;flex:none}.vp-txt{align-items:flex-start}.vp-top{font-size:12px}.vp-tap{font-size:15px}.vp-play{width:64px;height:64px}.vp-play svg{width:30px;height:30px}.vp-bar{height:5px}}

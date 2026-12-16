@@ -43,10 +43,8 @@
       introSub: 'بشرحلك في فيديو قصير إيه أهم حاجة.', introBtn: 'احجز ميعادك ببلاش', offer: 'خطتك المالية في 30 دقيقة – ببلاش', promiseH: 'وعدنا ليك:', promise: "في أول مكالمة مش هتمضي على أي حاجة. ولو محستش إنها فادتك، قول كلمة واحدة ومش هنكلمك تاني خالص.", introHint: 'ببلاش 100 % · بياخد دقيقة واحدة بس', soon: 'الفيديو جاي قريب'
     }
   };
-  // Themen-Videos: Pfad pro Sprache eintragen, z. B. bu: { ar: '/videos/bu-ar.mp4', de: '', en: '' }. Fehlt eine Sprache, kommt ar, dann en, dann de.
   // Freie Termine diese Woche (gleiche Zahl wie WEEK_SLOTS in index.html)
   var WEEK_SLOTS = 6;
-  var TOPIC_VIDEOS = { bu: {}, kv: {}, rente: {}, vermoegen: {}, kinder: {}, zulagen: {}, immobilien: {} };
   var CC = [['🇩🇪','+49'],['🇦🇹','+43'],['🇨🇭','+41'],['🇪🇬','+20'],['🇲🇦','+212'],['🇩🇿','+213'],['🇹🇳','+216'],['🇸🇾','+963'],['🇯🇴','+962'],['🇱🇧','+961'],['🇮🇶','+964'],['🇵🇸','+970'],['🇸🇦','+966'],['🇦🇪','+971'],['🇹🇷','+90'],['🇬🇧','+44'],['🇫🇷','+33'],['🇳🇱','+31'],['🇺🇸','+1']];
   var q = new URLSearchParams(location.search);
   var lang = (q.get('lang') || 'ar').toLowerCase(); // Standard: Arabisch
@@ -70,21 +68,8 @@
   var sel = document.getElementById('cc');
   CC.forEach(function (c) { var o = document.createElement('option'); o.value = c[1]; o.textContent = c[0] + ' ' + c[1]; sel.appendChild(o); });
 
-  var intro = !!(pre && topics[pre]);
-  if (intro) {
-    document.getElementById('introH').textContent = t.topics.filter(function (x) { return x[0] === pre; })[0][1];
-    var vs = TOPIC_VIDEOS[pre] || {}, src = vs[lang] || vs.ar || vs.en || vs.de || '';
-    var box = document.getElementById('vid');
-    if (src) {
-      // Kein Titelbild: erstes Bild aus dem Video, Play in der Mitte startet mit Ton
-      box.innerHTML = '<video playsinline preload="auto"></video><button type="button" class="play" aria-label="Play"></button>';
-      var v0 = box.firstChild; v0.src = src + '#t=0.1';
-      box.lastChild.addEventListener('click', function () { v0.controls = true; box.classList.add('playing'); v0.play(); });
-      v0.addEventListener('play', function () { box.classList.add('playing'); v0.controls = true; });
-    }
-    else { box.innerHTML = '<span class="play" aria-hidden="true"></span><span class="soon"></span>'; box.lastChild.textContent = t.soon; }
-    document.getElementById('introGo').addEventListener('click', function () { var v = box.querySelector('video'); if (v) v.pause(); go(1); });
-  }
+  // Karim 16.12.2026: Knöpfe auf Guides und Themenseiten führen direkt in den Funnel (Thema vorausgewählt), kein Zwischen-Video.
+  var intro = false;
 
   function letter(i) { return String.fromCharCode(65 + i); }
   function optBtn(label, i, pressed, onClick) {
@@ -109,6 +94,15 @@
 
   var errEl = document.getElementById('err'), next = document.getElementById('next'), back = document.getElementById('back');
   function err(m) { errEl.textContent = m || ''; }
+  // Bewertungen am Ende des Funnels (Schritt 4 + 5): 4,9 auf Google, 2 sichtbar, Rest über "Mehr" (js/reviews.js)
+  var rvBox = document.getElementById('fnrev');
+  if (rvBox && window.YL_REV && window.ylMoreRev) {
+    var RT = { ar: ['الناس بتقول إيه', '4.9 على Google · من أكتر من 100 تقييم'], de: ['Was Kunden sagen', '4,9 auf Google · aus über 100 Bewertungen'], en: ['What clients say', '4.9 on Google · from 100+ reviews'] }[lang];
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var RC = function (r) { return '<div class="rc"><div class="st">★★★★★</div><p>' + esc(r[0]) + '</p><b><bdi>' + esc(r[1]) + '</bdi></b><span>' + esc(r[2]) + '</span></div>'; };
+    var A = window.YL_REV[lang] || window.YL_REV.de;
+    rvBox.innerHTML = '<h2>' + esc(RT[0]) + '</h2><p class="rs"><b>★★★★★</b> ' + esc(RT[1]) + '</p>' + [0, 1].map(function (i) { return RC(A[i]); }).join('') + window.ylMoreRev(lang, [0, 1], RC);
+  }
   function go(n) {
     step = n; err('');
     document.querySelectorAll('.fn-step').forEach(function (s) { s.classList.toggle('on', +s.dataset.step === n); });
@@ -117,6 +111,7 @@
     back.style.visibility = (n === 1 && !intro) ? 'hidden' : 'visible';
     next.textContent = n === 4 ? t.submit : t.next;
     document.getElementById('nav').style.display = (n === 5 || n === 0) ? 'none' : 'flex';
+    if (rvBox) rvBox.hidden = !(n >= 4 && rvBox.firstChild);
     window.scrollTo(0, 0);
     var f = document.querySelector('.fn-step.on input'); if (f && n > 2) setTimeout(function () { f.focus(); }, 50);
   }

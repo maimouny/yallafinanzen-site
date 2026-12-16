@@ -3,12 +3,12 @@ var WA='491631549878';
 /* ===== Texte. Zahlen mit [H] im Kommentar soll Horbach absegnen. ===== */
 var T={
 ar:{dir:'rtl',
- sol:"إحنا بنقدملك حلول لكل ده ببلاش",bh:"الاستشارة معايا ماشية إزاي؟",bcta:"احجز ميعادك ببلاش",burl:"/beratung#anmeldung",bs:[["احجز ميعادك", "جاوب على <b>كام سؤال صغيرين</b> واختار المواضيع اللي عندك فيها أسئلة. كله <b>ببلاش</b> ومن غير أي التزام. وأنا بكلمك <b>بنفسي</b> خلال <b>24 ساعة</b>، على واتساب أو في التليفون زي ما يريحك.", "اللي هتستفيده: تعرف مين اللي هيساعدك قبل أي خطوة."], ["أول مكالمة وتحليل وضعك", "في <b>المكالمة</b> باخد وقتي معاك: شغلك، عيلتك، والعقود اللي عندك. كده بشوف إيه اللي ماشي كويس، وفين <b>الثغرات</b>، وإنت عاوز توصل لإيه.", "اللي هتستفيده: صورة واضحة لوضعك المالي في ألمانيا."], ["عرض خطتك ومقارنة العروض", "بعرض عليك <b>خطتك الشخصية</b> للمعاش والحماية وبناء الثروة. وبحط قدامك عروض من شركات مختلفة في ألمانيا كلها <b>جنب بعض</b>، وأشرحلك <b>إيه اللي يناسبك وليه</b>.", "اللي هتستفيده: تختار وإنت فاهم، مش وإنت محتار."], ["الرد على كل أسئلتك والتنفيذ", "اسأل <b>أي سؤال</b> في المكالمة أو في مكتبي. ولما كل حاجة تبقى واضحة، ساعتها بس بننفذ، <b>على راحتك</b> و<b>من غير ضغط</b>. والطلبات و<b>الورق</b> كله عليا.", "اللي هتستفيده: لا ورق ولا وجع دماغ مع البيروقراطية الألماني."], ["معاك حتى بعد التوقيع", "أنا فاضل <b>الشخص اللي ترجعله</b>. جواز، بيبي، شغل جديد أو نقلة: لو حاجة اتغيرت بنظبط عقودك. وبكلمك <b>كل فترة</b> عشان نتأكد إن كل حاجة لسه مظبوطة.", "اللي هتستفيده: حد تثق فيه في ألمانيا، على طول."]],
+ sol:"احجز معانا ميعاد استشارة مجاني ونشرحلك كل ده.",sbtn:"عاوز أستثمر",bh:"الاستشارة معايا ماشية إزاي؟",bcta:"احجز ميعادك ببلاش",burl:"/termin?lang=ar&thema=vermoegen",bs:[["احجز ميعادك", "جاوب على <b>كام سؤال صغيرين</b> واختار المواضيع اللي عندك فيها أسئلة. كله <b>ببلاش</b> ومن غير أي التزام. وأنا بكلمك <b>بنفسي</b> خلال <b>24 ساعة</b>، على واتساب أو في التليفون زي ما يريحك.", "اللي هتستفيده: تعرف مين اللي هيساعدك قبل أي خطوة."], ["أول مكالمة وتحليل وضعك", "في <b>المكالمة</b> باخد وقتي معاك: شغلك، عيلتك، والعقود اللي عندك. كده بشوف إيه اللي ماشي كويس، وفين <b>الثغرات</b>، وإنت عاوز توصل لإيه.", "اللي هتستفيده: صورة واضحة لوضعك المالي في ألمانيا."], ["عرض خطتك ومقارنة العروض", "بعرض عليك <b>خطتك الشخصية</b> للمعاش والحماية وبناء الثروة. وبحط قدامك عروض من شركات مختلفة في ألمانيا كلها <b>جنب بعض</b>، وأشرحلك <b>إيه اللي يناسبك وليه</b>.", "اللي هتستفيده: تختار وإنت فاهم، مش وإنت محتار."], ["الرد على كل أسئلتك والتنفيذ", "اسأل <b>أي سؤال</b> في المكالمة أو في مكتبي. ولما كل حاجة تبقى واضحة، ساعتها بس بننفذ، <b>على راحتك</b> و<b>من غير ضغط</b>. والطلبات و<b>الورق</b> كله عليا.", "اللي هتستفيده: لا ورق ولا وجع دماغ مع البيروقراطية الألماني."], ["معاك حتى بعد التوقيع", "أنا فاضل <b>الشخص اللي ترجعله</b>. جواز، بيبي، شغل جديد أو نقلة: لو حاجة اتغيرت بنظبط عقودك. وبكلمك <b>كل فترة</b> عشان نتأكد إن كل حاجة لسه مظبوطة.", "اللي هتستفيده: حد تثق فيه في ألمانيا، على طول."]],
  title:'دليل مجاني: الاستثمار الحلال في 10 دقايق',
  tag:'دليل مجاني · ببلاش 100%',
  h1:'الاستثمار <em>الحلال</em> متشرح في 10 دقايق',
  lead:'من غير كلام معقد، وبالصور. في الآخر هتعرف يعني إيه سهم، ويعني إيه ETF، وإزاي تبدأ بطريقة حلال.',
- vbtn:'تفاصيل',vhref:'/ar/investing-heidelberg/',
+ vbtn:'أنا عاوز أستثمر',vhref:'/termin?lang=ar&thema=vermoegen',
  vid:'الفيديو جاي قريب',
  toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','أسئلتك'],
  c1h:'يعني إيه <em>استثمار</em>؟',
@@ -52,14 +52,14 @@ ar:{dir:'rtl',
  c7p:'عشان كده فيه ETFs متفلترة على الشريعة: هيئة شرعية بتراجع الشركات، وبتطلّع منها أي شركة شغالة في:',
  f:['الخمور','لحم الخنزير','القمار','البنوك بالفوايد','السلاح','ديون كتير'],
  c7f:'وأنا بختار معاك ETF متفلتر بالشكل ده، عشان استثمارك يبقى متوافق مع الشريعة.',
- qh:'بس هنا ناس كتير بتسأل:',
- pq:['أستثمر في أنهي سهم؟','أستثمر في أنهي ETF؟','أنهي بنك مصاريفه أقل؟','إزاي أدفع أقل ضرايب ممكنة على الفلوس اللي استثمرتها؟'],
+ ph:'المشكلة قبل ما تبدأ',qh:'بس هنا ناس كتير بتسأل:',pain:'ولو ملقتش إجابة واضحة، بتأجل. وكل سنة بتأجل فيها، التضخم بياكل من فلوسك.',
+ pq:['إزاي أفتح حساب استثماري في ألمانيا؟','أستثمر في أنهي ETF عشان أقاوم التضخم وأعمل أكبر أرباح؟','إزاي أختار أفضل منصة أستثمر عليها؟','إزاي أدفع ضرايب أقل على أرباحي؟'],
  qpre:'سلام كريم، عندي سؤال: ',
  hb:'اسألني على واتساب',wam:'سلام كريم، قريت دليل الاستثمار الحلال وعندي سؤال: ',
  vn:'أو ابعتلي فويس',
  proof:'رسايل حقيقية من ناس كلمتني (من غير أسامي)',
  fh:'إزاي YallaFinanzen بتساعد العرب في ألمانيا',
- zero:'خدمتنا ببلاش بـ <em>0€</em>',zs:'الشركة بتدفعلنا، مش إنت.',
+ zq:'هتستفاد إيه من الاستشارة؟',
  fb:['بنشرحلك الأسهم والـ ETFs بالعربي، عشان تختار وإنت فاهم.','بنقارنلك البنوك من كل ألمانيا وبنوريك مصاريف كل واحد.','بنوريك الاختيارات اللي من غير فوايد ولا ربا.','بنتأكد معاك إن الجهة موثوقة وتحت رقابة في ألمانيا.','بنخلّصلك كل الورق وفتح الحساب من أوله لآخره.'],
  fear:'عارف إن ناس كتير خايفة تتنصب عليها. عشان كده: عمري ما هطلب منك فلوس ولا باسورد. الشركة هي اللي بتدفعلي، مش إنت.',
  fwa:'ابعتلنا على واتساب · ببلاش',
@@ -71,12 +71,12 @@ ar:{dir:'rtl',
  legal:'معلومات عامة، مش استشارة استثمارية ولا شرعية ولا قانونية. مفيش ضمان للأرباح، والخسارة واردة. اللي حصل قبل كده مش ضمان للي جاي. الأمثلة متخيّلة. أنا وسيط وباخد عمولة من الشركات. تكاليف المنتجات هتشوفها قبل ما تمضي.',
  close:'إغلاق'},
 de:{dir:'ltr',
- sol:"Wir bieten dir für all das Lösungen, kostenlos",bh:"So läuft die Beratung bei mir ab",bcta:"Kostenlosen Termin vereinbaren",burl:"/beratung/de#anmeldung",bs:[["Termin vereinbaren", "Du beantwortest ein paar <b>kurze Fragen</b> und wählst die Themen, zu denen du Fragen hast. Das ist <b>kostenlos</b> und <b>unverbindlich</b>. Ich melde mich innerhalb von <b>24 Stunden</b> persönlich bei dir, per WhatsApp oder Telefon, ganz wie du willst.", "Dein Vorteil: Du weißt, mit wem du sprichst, bevor du dich festlegst."], ["Erstgespräch & Analyse deiner Situation", "Im <b>Gespräch</b> nehme ich mir Zeit für dich: Job, Familie, bestehende Verträge. So sehe ich, was schon gut läuft, wo <b>Lücken</b> sind und was du erreichen willst. Darauf baut dein Konzept auf.", "Dein Vorteil: Ein klares Bild deiner Finanzen in Deutschland."], ["Konzeptvorstellung & Produktvergleich", "Ich stelle dir dein <b>persönliches Konzept</b> vor, für Vorsorge, Absicherung und Vermögensaufbau. Dazu lege ich dir Angebote verschiedener Anbieter aus ganz Deutschland <b>nebeneinander</b> und erkläre, <b>was zu dir passt und warum</b>.", "Dein Vorteil: Du entscheidest informiert statt verunsichert."], ["Klärung offener Fragen & Umsetzung", "Du stellst <b>jede Frage</b>, die du hast, im Gespräch oder bei mir im Büro. Erst wenn alles klar ist, setzen wir um, <b>in deinem Tempo</b> und <b>ohne Druck</b>. Anträge und <b>Papierkram</b> erledige ich für dich.", "Dein Vorteil: Kein Papierkram, kein Ärger mit der deutschen Bürokratie."], ["Betreuung auch nach dem Abschluss", "Ich bleibe <b>dein Ansprechpartner</b>. Heirat, Kind, neuer Job oder Umzug: Wenn sich etwas ändert, passen wir deine Verträge an. Und ich melde mich <b>regelmäßig</b>, um zu prüfen, ob noch alles stimmt.", "Dein Vorteil: Ein fester Ansprechpartner, dem du vertraust."]],
+ sol:"Buch mit uns einen kostenlosen Beratungstermin, wir erklären dir all das.",sbtn:"Ich will investieren",bh:"So läuft die Beratung bei mir ab",bcta:"Kostenlosen Termin vereinbaren",burl:"/termin?lang=de&thema=vermoegen",bs:[["Termin vereinbaren", "Du beantwortest ein paar <b>kurze Fragen</b> und wählst die Themen, zu denen du Fragen hast. Das ist <b>kostenlos</b> und <b>unverbindlich</b>. Ich melde mich innerhalb von <b>24 Stunden</b> persönlich bei dir, per WhatsApp oder Telefon, ganz wie du willst.", "Dein Vorteil: Du weißt, mit wem du sprichst, bevor du dich festlegst."], ["Erstgespräch & Analyse deiner Situation", "Im <b>Gespräch</b> nehme ich mir Zeit für dich: Job, Familie, bestehende Verträge. So sehe ich, was schon gut läuft, wo <b>Lücken</b> sind und was du erreichen willst. Darauf baut dein Konzept auf.", "Dein Vorteil: Ein klares Bild deiner Finanzen in Deutschland."], ["Konzeptvorstellung & Produktvergleich", "Ich stelle dir dein <b>persönliches Konzept</b> vor, für Vorsorge, Absicherung und Vermögensaufbau. Dazu lege ich dir Angebote verschiedener Anbieter aus ganz Deutschland <b>nebeneinander</b> und erkläre, <b>was zu dir passt und warum</b>.", "Dein Vorteil: Du entscheidest informiert statt verunsichert."], ["Klärung offener Fragen & Umsetzung", "Du stellst <b>jede Frage</b>, die du hast, im Gespräch oder bei mir im Büro. Erst wenn alles klar ist, setzen wir um, <b>in deinem Tempo</b> und <b>ohne Druck</b>. Anträge und <b>Papierkram</b> erledige ich für dich.", "Dein Vorteil: Kein Papierkram, kein Ärger mit der deutschen Bürokratie."], ["Betreuung auch nach dem Abschluss", "Ich bleibe <b>dein Ansprechpartner</b>. Heirat, Kind, neuer Job oder Umzug: Wenn sich etwas ändert, passen wir deine Verträge an. Und ich melde mich <b>regelmäßig</b>, um zu prüfen, ob noch alles stimmt.", "Dein Vorteil: Ein fester Ansprechpartner, dem du vertraust."]],
  title:'Gratis-Guide: Halal investieren in 10 Minuten',
  tag:'Gratis-Guide · 100 % kostenlos',
  h1:'<em>Halal</em> investieren, erklärt in 10 Minuten',
  lead:'Ohne Fachchinesisch, mit Bildern. Danach weißt du, was eine Aktie ist, was ein ETF ist und wie du halal startest.',
- vbtn:'Details',vhref:'/vermoegensaufbau-heidelberg/',
+ vbtn:'Ich will investieren',vhref:'/termin?lang=de&thema=vermoegen',
  vid:'Video kommt bald',
  toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','Deine Fragen'],
  c1h:'Was ist <em>Investieren</em>?',
@@ -120,14 +120,14 @@ de:{dir:'ltr',
  c7p:'Darum gibt es Scharia-gefilterte ETFs: Ein Scharia-Gremium prüft die Firmen und wirft alle raus, die ihr Geld hiermit verdienen:',
  f:['Alkohol','Schweinefleisch','Glücksspiel','Zins-Banken','Waffen','Zu viele Schulden'],
  c7f:'Ich wähle mit dir einen so gefilterten ETF, damit dein Investment der Scharia entspricht.',
- qh:'Aber jetzt fragen sich viele:',
- pq:['In welche Aktie investiere ich?','In welchen ETF investiere ich?','Welche Bank verlangt die niedrigsten Kosten?','Wie zahle ich so wenig Steuern wie möglich auf mein investiertes Geld?'],
+ ph:'Das Problem, bevor du anfängst',qh:'Aber jetzt fragen sich viele:',pain:'Und ohne klare Antwort schiebst du es auf. Jedes Jahr, das du wartest, frisst die Inflation an deinem Geld.',
+ pq:['Wie eröffne ich ein Depot in Deutschland?','In welchen ETF investiere ich, um die Inflation zu schlagen und möglichst viel Gewinn zu machen?','Wie finde ich die beste Plattform zum Investieren?','Wie zahle ich weniger Steuern auf meine Gewinne?'],
  qpre:'Hallo Karim, ich hab eine Frage: ',
  hb:'Frag mich einfach auf WhatsApp',wam:'Hallo Karim, ich habe den Halal-Investment-Guide gelesen und eine Frage: ',
  vn:'Oder schick mir eine Sprachnachricht',
  proof:'Echte Nachrichten von Leuten, die mir geschrieben haben (ohne Namen)',
  fh:'So hilft YallaFinanzen Arabern in Deutschland',
- zero:'Unser Service: <em>0 €</em>',zs:'Der Anbieter zahlt uns, nicht du.',
+ zq:'Was hast du von der Beratung?',
  fb:['Wir erklären dir Aktien und ETFs auf Arabisch, damit du verstehst, was du wählst.','Wir vergleichen Banken aus ganz Deutschland und zeigen dir die Kosten jeder einzelnen.','Wir zeigen dir Optionen ohne Zinsen und Riba.','Wir prüfen mit dir, dass der Anbieter seriös und in Deutschland beaufsichtigt ist.','Wir erledigen den ganzen Papierkram und die Kontoeröffnung von A bis Z.'],
  fear:'Ich weiß, viele haben Angst, abgezockt zu werden. Darum: Ich frage dich nie nach Geld oder Passwörtern. Mich bezahlt die Gesellschaft, nicht du.',
  fwa:'Schreib uns auf WhatsApp · kostenlos',
@@ -139,12 +139,12 @@ de:{dir:'ltr',
  legal:'Allgemeine Information, keine Anlage-, Rechts- oder religiöse Beratung. Keine Garantie, Verluste möglich. Vergangene Wertentwicklung ist kein verlässlicher Indikator für die Zukunft. Die Beispiele sind erfunden. Ich bin Vermittler und erhalte Provision von den Anbietern. Produktkosten siehst du vor der Unterschrift.',
  close:'Schließen'},
 en:{dir:'ltr',
- sol:"We offer you solutions for all of this, for free",bh:"How working with me works",bcta:"Book a free call",burl:"/beratung/en#anmeldung",bs:[["Book your appointment", "Answer a few <b>short questions</b> and pick the topics you have questions about. It is <b>free</b> and <b>non-binding</b>. I get back to you personally within <b>24 hours</b>, on WhatsApp or by phone, whichever you prefer.", "Your benefit: you know who you are talking to before you commit to anything."], ["First call & analysis of your situation", "In our <b>conversation</b> I take time for you: job, family, existing contracts. That shows me what already works, where the <b>gaps</b> are and what you want to achieve. Your plan builds on this.", "Your benefit: a clear picture of your finances in Germany."], ["Plan presentation & product comparison", "I present your <b>personal plan</b> for retirement, protection and building wealth. I put offers from different providers across Germany <b>side by side</b> and explain <b>what suits you and why</b>.", "Your benefit: you decide informed, not unsure."], ["Open questions & implementation", "Ask <b>every question</b> you have, in our call or at my office. Only once everything is clear do we put it into practice, <b>at your pace</b> and <b>without pressure</b>. I handle applications and <b>paperwork</b> for you.", "Your benefit: no paperwork, no trouble with German bureaucracy."], ["Support after signing, too", "I stay <b>your contact</b>. Marriage, a baby, a new job or a move: when something changes, we adjust your contracts. And I check in <b>regularly</b> to make sure everything still fits.", "Your benefit: one advisor you trust, for the long run."]],
+ sol:"Book a free consultation with us, and we will explain all of this.",sbtn:"I want to invest",bh:"How working with me works",bcta:"Book a free call",burl:"/termin?lang=en&thema=vermoegen",bs:[["Book your appointment", "Answer a few <b>short questions</b> and pick the topics you have questions about. It is <b>free</b> and <b>non-binding</b>. I get back to you personally within <b>24 hours</b>, on WhatsApp or by phone, whichever you prefer.", "Your benefit: you know who you are talking to before you commit to anything."], ["First call & analysis of your situation", "In our <b>conversation</b> I take time for you: job, family, existing contracts. That shows me what already works, where the <b>gaps</b> are and what you want to achieve. Your plan builds on this.", "Your benefit: a clear picture of your finances in Germany."], ["Plan presentation & product comparison", "I present your <b>personal plan</b> for retirement, protection and building wealth. I put offers from different providers across Germany <b>side by side</b> and explain <b>what suits you and why</b>.", "Your benefit: you decide informed, not unsure."], ["Open questions & implementation", "Ask <b>every question</b> you have, in our call or at my office. Only once everything is clear do we put it into practice, <b>at your pace</b> and <b>without pressure</b>. I handle applications and <b>paperwork</b> for you.", "Your benefit: no paperwork, no trouble with German bureaucracy."], ["Support after signing, too", "I stay <b>your contact</b>. Marriage, a baby, a new job or a move: when something changes, we adjust your contracts. And I check in <b>regularly</b> to make sure everything still fits.", "Your benefit: one advisor you trust, for the long run."]],
  title:'Free guide: Halal investing in 10 minutes',
  tag:'Free guide · 100% free',
  h1:'<em>Halal</em> investing, explained in 10 minutes',
  lead:'No jargon, with pictures. Afterwards you know what a share is, what an ETF is and how to start the halal way.',
- vbtn:'Details',vhref:'/en/investing-heidelberg/',
+ vbtn:'I want to invest',vhref:'/termin?lang=en&thema=vermoegen',
  vid:'Video coming soon',
  toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','Your questions'],
  c1h:'What is <em>investing</em>?',
@@ -188,14 +188,14 @@ en:{dir:'ltr',
  c7p:'That is why there are Shariah-screened ETFs: a Shariah board checks the companies and removes any that make their money from:',
  f:['Alcohol','Pork','Gambling','Interest banks','Weapons','Too much debt'],
  c7f:'I pick a screened ETF like this with you, so your investment is Shariah-compliant.',
- qh:'But now many people ask:',
- pq:['Which share do I invest in?','Which ETF do I invest in?','Which bank charges the lowest costs?','How do I pay as little tax as possible on the money I invest?'],
+ ph:'The problem before you start',qh:'But now many people ask:',pain:'And without a clear answer, you put it off. Every year you wait, inflation eats into your money.',
+ pq:['How do I open an investment account in Germany?','Which ETF should I invest in to beat inflation and make the most profit?','How do I choose the best platform to invest on?','How do I pay less tax on my profits?'],
  qpre:'Hi Karim, I have a question: ',
  hb:'Just ask me on WhatsApp',wam:'Hi Karim, I read the halal investing guide and have a question: ',
  vn:'Or send me a voice note',
  proof:'Real messages from people who wrote to me (names hidden)',
  fh:'How YallaFinanzen helps Arabs in Germany',
- zero:'Our service: <em>€0</em>',zs:'The provider pays us, not you.',
+ zq:'What do you get from the consultation?',
  fb:['We explain shares and ETFs in Arabic, so you understand what you choose.','We compare banks from across Germany and show you each one’s costs.','We show you options without interest or riba.','We check with you that the provider is trustworthy and regulated in Germany.','We handle all the paperwork and the account opening from start to finish.'],
  fear:'I know many people are afraid of being scammed. So: I will never ask you for money or passwords. The provider pays me, not you.',
  fwa:'Message us on WhatsApp · free',
@@ -285,18 +285,18 @@ function yearBars(L){
 var X_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M5 5l10 10M15 5L5 15" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>';
 var CK_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M4 10l4 4 8-8" stroke="'+V+'" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var CHEV='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="'+V+'" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
-var PLAY='<svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="#fff"/></svg>';
 
-var cur='',TIPS=[];
+var cur='',TIPS=[],IV=null;
 function render(L){
  var t=T[L],ms=msciChart(L,t),o='';
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
  TIPS=[];
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
- o+='<span class="tag">'+esc(t.tag)+'</span><h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
- o+='<a class="vlink" href="'+t.vhref+'"><span class="vth"><img src="/videos/startseite-v7.jpg" alt="" width="1600" height="900"><span class="pl">'+PLAY+'</span></span><span class="vbtn">'+esc(t.vbtn)+'</span></a>';
- o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</div>';
+ o+='<h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
+ // Video oben (stumme Vorschau, Klick = Ton), Knopf darunter direkt in den Funnel (Karim 2026-12-16)
+ o+='<div class="ivid" id="ivid"></div><a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
+ o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+(window.ylMoreRev?window.ylMoreRev(L,[0,1],function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}):'')+'</div>';
  o+='<nav class="toc">'+t.toc.map(function(x,i){return '<a href="#'+ids[i]+'" data-jump="'+ids[i]+'">'+esc(x)+'</a>'}).join('')+'</nav>';
  // 1
  o+='<section class="ch fd" id="c1"><div class="num">1</div><h2>'+t.c1h+'</h2><p>'+esc(t.c1p)+'</p><div class="goals"><div class="goal">'+icGrow()+esc(t.g1)+'<span>'+esc(t.g1s)+'</span></div><div class="goal">'+icShield()+esc(t.g2)+'<span>'+esc(t.g2s)+'</span></div></div></section>';
@@ -315,19 +315,24 @@ function render(L){
  o+='<section class="ch fd" id="c7"><div class="num">7</div><div class="qa"><div class="q">'+esc(t.c7q)+'</div><div class="a">'+esc(t.c7a)+'</div><p>'+esc(t.c7p)+'</p></div><ul class="filt">'+t.f.map(function(x){return '<li><i>'+X_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p><b>'+esc(t.c7f)+'</b></p>';
  o+='</section>';
  // 8
- o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+esc(t.qh)+'</h2>';
+ // Hormozi (Karim 2026-12-16): erst das Problem groß (Titel Coral + die Fragen + was Warten kostet), dann Lösung, Nutzen, Ablauf, Knopf
+ o+='<section class="ch fd" id="c8"><div class="num">8</div><h2 class="ph">'+esc(t.ph)+'</h2><p class="pl">'+esc(t.qh)+'</p>';
  o+='<ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
- o+='<p class="sol">'+esc(t.sol)+'<svg viewBox="0 0 48 56" aria-hidden="true"><path d="M24 4v38" stroke="'+C+'" stroke-width="6" stroke-linecap="round"/><path d="M8 30l16 20 16-20" fill="none" stroke="'+C+'" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></p>';
+ o+='<p class="pain">'+esc(t.pain)+'</p>';
+ o+='<p class="sol">'+esc(t.sol)+'</p><a class="b sgo" href="'+esc(t.vhref)+'">'+esc(t.sbtn)+'</a>';
+ // Nutzen (vorher ganz unten)
+ o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+esc(t.zq)+'</b></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
  o+='<h2 style="margin-top:18px">'+esc(t.bh)+'</h2><ol class="tl">'+t.bs.map(function(x,i){return '<li><div class="d">0'+(i+1)+'</div><div class="bx"><h3>'+esc(x[0])+'</h3><p>'+x[1]+'</p><span class="g">'+esc(x[2])+'</span></div></li>'}).join('')+'</ol>';
- o+='<a class="b" href="'+t.burl+'" style="margin-bottom:12px">'+esc(t.bcta)+'</a>';
+ o+='<a class="b" href="'+esc(t.burl)+'" style="margin-bottom:12px">'+esc(t.bcta)+'</a>';
  o+='<a class="b alt" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
  o+='</section>';
- // Angebot
- o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+t.zero+'</b><span>'+esc(t.zs)+'</span></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
  document.getElementById('app').innerHTML=o;
+ // derselbe Player wird nach jedem Neuaufbau wieder eingehängt (gleiche Aufgabe = Wiedergabe läuft weiter)
+ var ib=document.getElementById('ivid');
+ if(ib&&IV){ib.appendChild(IV.wrap);IV.setLang(L)}else if(ib&&window.ylVideo){IV=window.ylVideo(ib,'investment',L)}
  document.getElementById('ox').setAttribute('aria-label',t.close);
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
  document.querySelectorAll('.fd').forEach(function(el){io?io.observe(el):el.classList.add('vis')});
