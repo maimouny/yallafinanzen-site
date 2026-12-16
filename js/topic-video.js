@@ -7,21 +7,21 @@
    Neues Video: Dateien nach /videos/ legen und unten eintragen. */
 (function () {
   var ALLGEMEIN = {
-    poster: '/videos/startseite-v7.webp',
-    preview: '/videos/startseite-v7-preview.mp4',
-    sd: '/videos/startseite-v7-720p.mp4',
-    hd: '/videos/startseite-v7-1080p.mp4',
-    uhd: '/videos/startseite-v7-4k.mp4'
+    poster: '/videos/startseite-v7-schnell.webp',
+    preview: '/videos/startseite-v7-schnell-preview.mp4',
+    sd: '/videos/startseite-v7-schnell-720p.mp4',
+    hd: '/videos/startseite-v7-schnell-1080p.mp4',
+    uhd: '/videos/startseite-v7-schnell-4k.mp4'
   };
   var VIDEOS = {
     /* z. B. kv: { hd: '/videos/kv-1080p.mp4', uhd: '/videos/kv-4k.mp4', poster: '/videos/kv.jpg' } */
     /* Investment-Guide oben (Karim 2026-12-16): Gefühls-Schnitt, Knopf darunter direkt in den Funnel */
     investment: {
-      poster: '/videos/investment-v4.webp',
-      preview: '/videos/investment-v4-preview.mp4',
-      sd: '/videos/investment-v4-720p.mp4',
-      hd: '/videos/investment-v4-1080p.mp4',
-      uhd: '/videos/investment-v4-4k.mp4'
+      poster: '/videos/investment-v4-schnell.webp',
+      preview: '/videos/investment-v4-schnell-preview.mp4',
+      sd: '/videos/investment-v4-schnell-720p.mp4',
+      hd: '/videos/investment-v4-schnell-1080p.mp4',
+      uhd: '/videos/investment-v4-schnell-4k.mp4'
     }
   };
   /* Kunden-Videobewertungen (für alle Themenseiten), z. B.
