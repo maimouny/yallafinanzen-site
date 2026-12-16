@@ -8,7 +8,7 @@ ar:{dir:'rtl',
  tag:'دليل مجاني · ببلاش 100%',
  h1:'الاستثمار <em>الحلال</em> متشرح في 10 دقايق',
  lead:'من غير كلام معقد، وبالصور. في الآخر هتعرف يعني إيه سهم، ويعني إيه ETF، وإزاي تبدأ بطريقة حلال.',
- vbtn:'اتفرج على الفيديو',vhref:'/ar/investing-heidelberg/',
+ vbtn:'تفاصيل',vhref:'/ar/investing-heidelberg/',
  vid:'الفيديو جاي قريب',
  toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','أسئلتك'],
  c1h:'يعني إيه <em>استثمار</em>؟',
@@ -76,7 +76,7 @@ de:{dir:'ltr',
  tag:'Gratis-Guide · 100 % kostenlos',
  h1:'<em>Halal</em> investieren, erklärt in 10 Minuten',
  lead:'Ohne Fachchinesisch, mit Bildern. Danach weißt du, was eine Aktie ist, was ein ETF ist und wie du halal startest.',
- vbtn:'Video ansehen',vhref:'/vermoegensaufbau-heidelberg/',
+ vbtn:'Details',vhref:'/vermoegensaufbau-heidelberg/',
  vid:'Video kommt bald',
  toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','Deine Fragen'],
  c1h:'Was ist <em>Investieren</em>?',
@@ -144,7 +144,7 @@ en:{dir:'ltr',
  tag:'Free guide · 100% free',
  h1:'<em>Halal</em> investing, explained in 10 minutes',
  lead:'No jargon, with pictures. Afterwards you know what a share is, what an ETF is and how to start the halal way.',
- vbtn:'Watch the video',vhref:'/en/investing-heidelberg/',
+ vbtn:'Details',vhref:'/en/investing-heidelberg/',
  vid:'Video coming soon',
  toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','Your questions'],
  c1h:'What is <em>investing</em>?',
@@ -295,7 +295,8 @@ function render(L){
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
  o+='<span class="tag">'+esc(t.tag)+'</span><h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
- o+='<a class="vlink" href="'+t.vhref+'"><span class="vth"><img src="/videos/startseite-v7.jpg" alt="" width="1600" height="900"><span class="pl">'+PLAY+'</span></span><span class="vbtn">'+PLAY+esc(t.vbtn)+'</span></a>';
+ o+='<a class="vlink" href="'+t.vhref+'"><span class="vth"><img src="/videos/startseite-v7.jpg" alt="" width="1600" height="900"><span class="pl">'+PLAY+'</span></span><span class="vbtn">'+esc(t.vbtn)+'</span></a>';
+ o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</div>';
  o+='<nav class="toc">'+t.toc.map(function(x,i){return '<a href="#'+ids[i]+'" data-jump="'+ids[i]+'">'+esc(x)+'</a>'}).join('')+'</nav>';
  // 1
  o+='<section class="ch fd" id="c1"><div class="num">1</div><h2>'+t.c1h+'</h2><p>'+esc(t.c1p)+'</p><div class="goals"><div class="goal">'+icGrow()+esc(t.g1)+'<span>'+esc(t.g1s)+'</span></div><div class="goal">'+icShield()+esc(t.g2)+'<span>'+esc(t.g2s)+'</span></div></div></section>';
@@ -320,8 +321,6 @@ function render(L){
  o+='<h2 style="margin-top:18px">'+esc(t.bh)+'</h2><ol class="tl">'+t.bs.map(function(x,i){return '<li><div class="d">0'+(i+1)+'</div><div class="bx"><h3>'+esc(x[0])+'</h3><p>'+x[1]+'</p><span class="g">'+esc(x[2])+'</span></div></li>'}).join('')+'</ol>';
  o+='<a class="b" href="'+t.burl+'" style="margin-bottom:12px">'+esc(t.bcta)+'</a>';
  o+='<a class="b alt" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
- o+='<div class="fd"><h2 style="margin-top:20px">'+esc(t.revh)+'</h2><p class="cap" style="margin-top:-6px">'+esc(t.rsub)+'</p>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</div>';
- o+='<div class="proof"><p>'+esc(t.proof)+'</p><div><img src="/img/proof/wa-1.webp" alt="" loading="lazy"><img src="/img/proof/wa-2.webp" alt="" loading="lazy"><img src="/img/proof/wa-3.webp" alt="" loading="lazy"></div></div>';
  o+='</section>';
  // Angebot
  o+='<section class="free fd"><h2>'+esc(t.fh)+'</h2><div class="zero"><b>'+t.zero+'</b><span>'+esc(t.zs)+'</span></div><ul class="fb">'+t.fb.map(function(x){return '<li><i>'+CK_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p class="fear">'+esc(t.fear)+'</p><a class="b" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.fwa)+'</a></section>';
