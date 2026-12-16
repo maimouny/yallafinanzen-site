@@ -8,7 +8,7 @@ ar:{dir:'rtl',
  tag:'دليل مجاني · ببلاش 100%',
  h1:'الاستثمار <em>الحلال</em> متشرح في 10 دقايق',
  lead:'من غير كلام معقد، وبالصور. في الآخر هتعرف يعني إيه سهم، ويعني إيه ETF، وإزاي تبدأ بطريقة حلال.',
- vbtn:'تفاصيل',vhref:'/ar/investing-heidelberg/',
+ vbtn:'اطلب ميعاد أونلاين ببلاش',vhref:'/termin?lang=ar&thema=vermoegen',
  vid:'الفيديو جاي قريب',
  toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','أسئلتك'],
  c1h:'يعني إيه <em>استثمار</em>؟',
@@ -76,7 +76,7 @@ de:{dir:'ltr',
  tag:'Gratis-Guide · 100 % kostenlos',
  h1:'<em>Halal</em> investieren, erklärt in 10 Minuten',
  lead:'Ohne Fachchinesisch, mit Bildern. Danach weißt du, was eine Aktie ist, was ein ETF ist und wie du halal startest.',
- vbtn:'Details',vhref:'/vermoegensaufbau-heidelberg/',
+ vbtn:'Kostenloses Online-Meeting anfragen',vhref:'/termin?lang=de&thema=vermoegen',
  vid:'Video kommt bald',
  toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','Deine Fragen'],
  c1h:'Was ist <em>Investieren</em>?',
@@ -144,7 +144,7 @@ en:{dir:'ltr',
  tag:'Free guide · 100% free',
  h1:'<em>Halal</em> investing, explained in 10 minutes',
  lead:'No jargon, with pictures. Afterwards you know what a share is, what an ETF is and how to start the halal way.',
- vbtn:'Details',vhref:'/en/investing-heidelberg/',
+ vbtn:'Apply for a free online meeting',vhref:'/termin?lang=en&thema=vermoegen',
  vid:'Video coming soon',
  toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','Your questions'],
  c1h:'What is <em>investing</em>?',
@@ -285,9 +285,8 @@ function yearBars(L){
 var X_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M5 5l10 10M15 5L5 15" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>';
 var CK_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M4 10l4 4 8-8" stroke="'+V+'" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var CHEV='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="'+V+'" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
-var PLAY='<svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="#fff"/></svg>';
 
-var cur='',TIPS=[];
+var cur='',TIPS=[],IV=null;
 function render(L){
  var t=T[L],ms=msciChart(L,t),o='';
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
@@ -295,7 +294,8 @@ function render(L){
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
  o+='<span class="tag">'+esc(t.tag)+'</span><h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
- o+='<a class="vlink" href="'+t.vhref+'"><span class="vth"><img src="/videos/startseite-v7.jpg" alt="" width="1600" height="900"><span class="pl">'+PLAY+'</span></span><span class="vbtn">'+esc(t.vbtn)+'</span></a>';
+ // Video oben (stumme Vorschau, Klick = Ton), Knopf darunter direkt in den Funnel (Karim 2026-12-16)
+ o+='<div class="ivid" id="ivid"></div><a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
  o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+'</div>';
  o+='<nav class="toc">'+t.toc.map(function(x,i){return '<a href="#'+ids[i]+'" data-jump="'+ids[i]+'">'+esc(x)+'</a>'}).join('')+'</nav>';
  // 1
@@ -328,6 +328,9 @@ function render(L){
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
  document.getElementById('app').innerHTML=o;
+ // derselbe Player wird nach jedem Neuaufbau wieder eingehängt (gleiche Aufgabe = Wiedergabe läuft weiter)
+ var ib=document.getElementById('ivid');
+ if(ib&&IV){ib.appendChild(IV.wrap);IV.setLang(L)}else if(ib&&window.ylVideo){IV=window.ylVideo(ib,'investment',L)}
  document.getElementById('ox').setAttribute('aria-label',t.close);
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
  document.querySelectorAll('.fd').forEach(function(el){io?io.observe(el):el.classList.add('vis')});
