@@ -60,7 +60,6 @@
   });
 
   /* ---------- Cost ---------- */
-  gsap.from('#zero span',{yPercent:110,duration:1.1,stagger:.08,ease:smooth,scrollTrigger:{trigger:'.cost .panel',start:'top 78%',once:true}});
   gsap.from('.cost .panel',{y:50,autoAlpha:0,scale:.97,duration:1.1,ease:smooth,scrollTrigger:{trigger:'.cost .panel',start:'top 88%',once:true}});
 
   /* ---------- Trust ---------- */
