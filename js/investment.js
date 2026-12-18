@@ -57,6 +57,7 @@ ar:{dir:'rtl',
  qpre:'سلام كريم، عندي سؤال: ',
  hb:'اسألني على واتساب',wam:'سلام كريم، قريت دليل الاستثمار الحلال وعندي سؤال: ',
  vn:'أو ابعتلي فويس',
+ oh:'عجبك الدليل؟',op:'الدليل ده ليك ببلاش، وتقدر تمشي عليه لوحدك. ولو حابب، أنا كمان بعمل كل ده معاك خطوة بخطوة. سجّل من غير أي ضغط ومن غير أي التزام، وأنا هكلمك بنفسي.',ob:'سجّلني من غير ضغط',
  proof:'رسايل حقيقية من ناس كلمتني (من غير أسامي)',
  fh:'إزاي YallaFinanzen بتساعد العرب في ألمانيا',
  zq:'هتستفاد إيه من الاستشارة؟',
@@ -125,6 +126,7 @@ de:{dir:'ltr',
  qpre:'Hallo Karim, ich hab eine Frage: ',
  hb:'Frag mich einfach auf WhatsApp',wam:'Hallo Karim, ich habe den Halal-Investment-Guide gelesen und eine Frage: ',
  vn:'Oder schick mir eine Sprachnachricht',
+ oh:'Gefällt dir der Guide?',op:'Der Guide gehört dir, kostenlos, und du kannst ihn ganz allein umsetzen. Wenn du magst, mache ich das alles auch mit dir, Schritt für Schritt. Trag dich ohne Druck und unverbindlich ein, ich melde mich persönlich.',ob:'Ohne Druck eintragen',
  proof:'Echte Nachrichten von Leuten, die mir geschrieben haben (ohne Namen)',
  fh:'So hilft YallaFinanzen Arabern in Deutschland',
  zq:'Was hast du von der Beratung?',
@@ -193,6 +195,7 @@ en:{dir:'ltr',
  qpre:'Hi Karim, I have a question: ',
  hb:'Just ask me on WhatsApp',wam:'Hi Karim, I read the halal investing guide and have a question: ',
  vn:'Or send me a voice note',
+ oh:'Like the guide?',op:'The guide is yours, free, and you can follow it on your own. If you like, I also do all of this with you, step by step. Sign up with no pressure and no obligation, and I will get in touch personally.',ob:'Sign up, no pressure',
  proof:'Real messages from people who wrote to me (names hidden)',
  fh:'How YallaFinanzen helps Arabs in Germany',
  zq:'What do you get from the consultation?',
@@ -286,7 +289,7 @@ var X_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M5 5l10 10M1
 var CK_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M4 10l4 4 8-8" stroke="'+V+'" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var CHEV='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="'+V+'" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
 
-var cur='',TIPS=[],IV=null;
+var cur='',TIPS=[];
 function render(L){
  var t=T[L],ms=msciChart(L,t),o='';
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
@@ -294,8 +297,8 @@ function render(L){
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
  o+='<h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
- // Video oben (stumme Vorschau, Klick = Ton), Knopf darunter direkt in den Funnel (Karim 2026-12-16)
- o+='<div class="ivid" id="ivid"></div><a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
+ // Knopf oben direkt in den Funnel; Video auf Karims Wunsch wieder raus (2026-12-18)
+ o+='<a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
  o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+(window.ylMoreRev?window.ylMoreRev(L,[0,1],function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}):'')+'</div>';
  o+='<nav class="toc">'+t.toc.map(function(x,i){return '<a href="#'+ids[i]+'" data-jump="'+ids[i]+'">'+esc(x)+'</a>'}).join('')+'</nav>';
  // 1
@@ -327,12 +330,11 @@ function render(L){
  o+='<a class="b alt" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
  o+='</section>';
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
+ // Ruhiges Angebot ohne Druck am Ende (Karim 2026-12-18): Guide hilft allein, wer will, trägt sich ein
+ o+='<section class="soft fd"><h2>'+esc(t.oh)+'</h2><p>'+esc(t.op)+'</p><a href="'+esc(t.vhref)+'">'+esc(t.ob)+'</a></section>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
  document.getElementById('app').innerHTML=o;
- // derselbe Player wird nach jedem Neuaufbau wieder eingehängt (gleiche Aufgabe = Wiedergabe läuft weiter)
- var ib=document.getElementById('ivid');
- if(ib&&IV){ib.appendChild(IV.wrap);IV.setLang(L)}else if(ib&&window.ylVideo){IV=window.ylVideo(ib,'investment',L)}
  document.getElementById('ox').setAttribute('aria-label',t.close);
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
  document.querySelectorAll('.fd').forEach(function(el){io?io.observe(el):el.classList.add('vis')});
