@@ -10,7 +10,7 @@ ar:{dir:'rtl',
  lead:'من غير كلام معقد، وبالصور. في الآخر هتعرف يعني إيه سهم، ويعني إيه ETF، وإزاي تبدأ بطريقة حلال.',
  vbtn:'أنا عاوز أستثمر',vhref:'/termin?lang=ar&thema=vermoegen',
  vid:'الفيديو جاي قريب',
- toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','أسئلتك'],
+ toc:['يعني إيه استثمار؟','التضخم','أنواع الاستثمار','السهم','الـ ETF','MSCI World','حلال ولا حرام؟','500 € في الشهر','أسئلتك'],
  c1h:'يعني إيه <em>استثمار</em>؟',
  c1p:'الاستثمار يعني فلوسك هي اللي تشتغل عشانك، مش إنت بس. وليه هدفين:',
  g1:'فلوسك تكبر',g1s:'الفلوس تجيب فلوس',g2:'تحميها من التضخم',g2s:'عشان قيمتها ماتقلش',
@@ -52,6 +52,15 @@ ar:{dir:'rtl',
  c7p:'عشان كده فيه ETFs متفلترة على الشريعة: هيئة شرعية بتراجع الشركات، وبتطلّع منها أي شركة شغالة في:',
  f:['الخمور','لحم الخنزير','القمار','البنوك بالفوايد','السلاح','ديون كتير'],
  c7f:'وأنا بختار معاك ETF متفلتر بالشكل ده، عشان استثمارك يبقى متوافق مع الشريعة.',
+ k8h:'500 € في الشهر، تعمل إيه في <em>35 سنة</em>؟',
+ k8a:'في آخر 14 سنة، الـ MSCI World جاب في المتوسط حوالي {p} في السنة.',
+ k8b:'بس إحنا هنحسبها بحذر: <em>8%</em> بس في السنة.',
+ k8in:'يعني 500 € كل شهر لمدة 35 سنة: {s} من جيبك.',
+ k8l:'لو استثمرتها في ETF',k8r:'لو سبتها في البنك',
+ k8lg:['فلوسك في الـ ETF','اللي دفعته','رصيدك في البنك','قيمته بعد التضخم'],
+ k8rg:'في الـ ETF بعد 35 سنة',k8rgs:'من {s} دفعتهم',
+ k8rr:'في البنك بعد 35 سنة',k8rrs:'دي قيمة الـ {s} بأسعار النهارده: النص راح في التضخم.',
+ k8cap:'مثال محسوب، مش ضمان: 8% ثابتة في السنة، والتضخم 2% في السنة (هدف البنك المركزي الأوروبي). قبل الضرايب والمصاريف. السوق بيطلع وينزل، والتضخم بيقلل قيمة الاستثمار كمان. اللي حصل قبل كده مش ضمان للي جاي.',
  ph:'المشكلة قبل ما تبدأ',qh:'بس هنا ناس كتير بتسأل:',pain:'ولو ملقتش إجابة واضحة، بتأجل. وكل سنة بتأجل فيها، التضخم بياكل من فلوسك.',
  pq:['إزاي أفتح حساب استثماري في ألمانيا؟','أستثمر في أنهي ETF عشان أقاوم التضخم وأعمل أكبر أرباح؟','إزاي أختار أفضل منصة أستثمر عليها؟','إزاي أدفع ضرايب أقل على أرباحي؟'],
  qpre:'سلام كريم، عندي سؤال: ',
@@ -79,7 +88,7 @@ de:{dir:'ltr',
  lead:'Ohne Fachchinesisch, mit Bildern. Danach weißt du, was eine Aktie ist, was ein ETF ist und wie du halal startest.',
  vbtn:'Ich will investieren',vhref:'/termin?lang=de&thema=vermoegen',
  vid:'Video kommt bald',
- toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','Deine Fragen'],
+ toc:['Was ist Investieren?','Inflation','Arten','Aktie','ETF','MSCI World','Halal oder haram?','500 € im Monat','Deine Fragen'],
  c1h:'Was ist <em>Investieren</em>?',
  c1p:'Investieren heißt: Dein Geld arbeitet für dich, nicht nur du. Dabei geht es um zwei Ziele:',
  g1:'Geld vermehren',g1s:'Geld bringt Geld',g2:'Vor Inflation schützen',g2s:'damit es nicht an Wert verliert',
@@ -121,6 +130,15 @@ de:{dir:'ltr',
  c7p:'Darum gibt es Scharia-gefilterte ETFs: Ein Scharia-Gremium prüft die Firmen und wirft alle raus, die ihr Geld hiermit verdienen:',
  f:['Alkohol','Schweinefleisch','Glücksspiel','Zins-Banken','Waffen','Zu viele Schulden'],
  c7f:'Ich wähle mit dir einen so gefilterten ETF, damit dein Investment der Scharia entspricht.',
+ k8h:'Was 500 € im Monat in <em>35 Jahren</em> bewirken',
+ k8a:'In den letzten 14 Jahren hat der MSCI World im Schnitt rund {p} pro Jahr gebracht.',
+ k8b:'Wir rechnen trotzdem konservativ: mit nur <em>8 %</em> pro Jahr.',
+ k8in:'500 € jeden Monat, 35 Jahre lang: Das sind {s} aus deiner eigenen Tasche.',
+ k8l:'Investiert im ETF',k8r:'Auf dem Girokonto',
+ k8lg:['Dein ETF-Depot','Eingezahlt','Kontostand','Kaufkraft nach Inflation'],
+ k8rg:'Im ETF nach 35 Jahren',k8rgs:'aus {s} Einzahlung',
+ k8rr:'Girokonto nach 35 Jahren',k8rrs:'So viel sind die {s} in heutiger Kaufkraft wert: Die Hälfte hat die Inflation gefressen.',
+ k8cap:'Rechenbeispiel, keine Garantie: gleichbleibend 8 % pro Jahr, Inflation 2 % pro Jahr (Ziel der EZB). Vor Steuern und Kosten. Kurse schwanken, und die Inflation mindert auch den Wert des Depots. Vergangene Wertentwicklung ist kein verlässlicher Indikator für die Zukunft.',
  ph:'Das Problem, bevor du anfängst',qh:'Aber jetzt fragen sich viele:',pain:'Und ohne klare Antwort schiebst du es auf. Jedes Jahr, das du wartest, frisst die Inflation an deinem Geld.',
  pq:['Wie eröffne ich ein Depot in Deutschland?','In welchen ETF investiere ich, um die Inflation zu schlagen und möglichst viel Gewinn zu machen?','Wie finde ich die beste Plattform zum Investieren?','Wie zahle ich weniger Steuern auf meine Gewinne?'],
  qpre:'Hallo Karim, ich hab eine Frage: ',
@@ -148,7 +166,7 @@ en:{dir:'ltr',
  lead:'No jargon, with pictures. Afterwards you know what a share is, what an ETF is and how to start the halal way.',
  vbtn:'I want to invest',vhref:'/termin?lang=en&thema=vermoegen',
  vid:'Video coming soon',
- toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','Your questions'],
+ toc:['What is investing?','Inflation','Types','Shares','ETFs','MSCI World','Halal or haram?','€500 a month','Your questions'],
  c1h:'What is <em>investing</em>?',
  c1p:'Investing means your money works for you, not just you. It has two goals:',
  g1:'Grow your money',g1s:'money makes money',g2:'Protect it from inflation',g2s:'so it keeps its value',
@@ -190,6 +208,15 @@ en:{dir:'ltr',
  c7p:'That is why there are Shariah-screened ETFs: a Shariah board checks the companies and removes any that make their money from:',
  f:['Alcohol','Pork','Gambling','Interest banks','Weapons','Too much debt'],
  c7f:'I pick a screened ETF like this with you, so your investment is Shariah-compliant.',
+ k8h:'What €500 a month can do in <em>35 years</em>',
+ k8a:'Over the last 14 years, the MSCI World returned about {p} a year on average.',
+ k8b:'We still calculate conservatively: only <em>8%</em> a year.',
+ k8in:'€500 every month for 35 years: that is {s} out of your own pocket.',
+ k8l:'Invested in an ETF',k8r:'On a current account',
+ k8lg:['Your ETF','Paid in','Account balance','Value after inflation'],
+ k8rg:'In the ETF after 35 years',k8rgs:'from {s} paid in',
+ k8rr:'In the bank after 35 years',k8rrs:'What your {s} is worth in today\u2019s money: inflation ate half.',
+ k8cap:'Example calculation, not a guarantee: a steady 8% a year, inflation 2% a year (ECB target). Before taxes and costs. Markets go up and down, and inflation also reduces the value of the investment. Past performance is not a reliable indicator of future results.',
  ph:'The problem before you start',qh:'But now many people ask:',pain:'And without a clear answer, you put it off. Every year you wait, inflation eats into your money.',
  pq:['How do I open an investment account in Germany?','Which ETF should I invest in to beat inflation and make the most profit?','How do I choose the best platform to invest on?','How do I pay less tax on my profits?'],
  qpre:'Hi Karim, I have a question: ',
@@ -285,6 +312,33 @@ function yearBars(L){
  o+='<line x1="8" x2="'+(W-8)+'" y1="'+z+'" y2="'+z+'" stroke="'+M+'"/>';
  return '<svg viewBox="0 0 '+W+' '+H+'" direction="ltr">'+o+'</svg>';
 }
+/* 500 € im Monat, 35 Jahre (Karim 2026-12-18): 8 % effektiv pro Jahr, monatliche Rate am Monatsende; Girokonto 0 %, Inflation 2 % (EZB-Ziel) */
+var K8={m:500,y:35,r:.08,i:.02},GR='#2f7a4f',GY='#8a968f';
+function k8vals(){var q=Math.pow(1+K8.r,1/12)-1,a=[];for(var y=0;y<=K8.y;y++){var n=12*y;a.push({y:y,v:n?K8.m*(Math.pow(1+q,n)-1)/q:0,p:K8.m*n,r:K8.m*n/Math.pow(1+K8.i,y)})}return a}
+function k8chart(L,kind,a){
+ var W=170,H=150,pl=34,pr=8,pt=8,pb=20,max=kind?240000:1200000,ticks=kind?[0,100000,200000]:[0,500000,1000000];
+ var X=function(y){return pl+y/K8.y*(W-pl-pr)},Y=function(v){return pt+(1-v/max)*(H-pt-pb)};
+ var o='';ticks.forEach(function(g){o+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(g).toFixed(1)+'" y2="'+Y(g).toFixed(1)+'" stroke="'+LN+'"/>'+tx(pl-5,Y(g)+4,g>=1e6?(L==='de'?'1 Mio':'1M'):g?(g/1000)+'k':'0',{fs:10.5,a:'end',f:M,fw:500,ltr:1})});
+ function line(k){return a.map(function(d,i){return (i?'L':'M')+X(d.y).toFixed(1)+' '+Y(d[k]).toFixed(1)}).join(' ')}
+ var base=' L'+X(K8.y).toFixed(1)+' '+Y(0).toFixed(1)+' L'+X(0).toFixed(1)+' '+Y(0).toFixed(1)+'Z',e=a[a.length-1];
+ if(!kind){
+  o+='<path d="'+line('v')+base+'" fill="'+TI+'"/><path d="'+line('p')+'" fill="none" stroke="'+GY+'" stroke-width="2" stroke-dasharray="4 3"/><path d="'+line('v')+'" fill="none" stroke="'+GR+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="'+X(K8.y).toFixed(1)+'" cy="'+Y(e.v).toFixed(1)+'" r="4.5" fill="'+GR+'"/>';
+ }else{
+  var back=a.slice().reverse().map(function(d){return 'L'+X(d.y).toFixed(1)+' '+Y(d.r).toFixed(1)}).join(' ');
+  o+='<path d="'+line('p')+' '+back+'Z" fill="'+SO+'"/><path d="'+line('p')+'" fill="none" stroke="'+GY+'" stroke-width="2.5" stroke-linejoin="round"/><path d="'+line('r')+'" fill="none" stroke="'+CD+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="'+X(K8.y).toFixed(1)+'" cy="'+Y(e.r).toFixed(1)+'" r="4.5" fill="'+CD+'"/>';
+ }
+ [0,10,20,35].forEach(function(y){o+=tx(X(y),H-5,y,{fs:10.5,f:M,fw:500,ltr:1})});
+ return '<svg viewBox="0 0 '+W+' '+H+'" direction="ltr" role="img">'+o+'</svg>';
+}
+function k8(L,t,avg){
+ var a=k8vals(),e=a[a.length-1],S=fmt(e.p,L),r1000=function(n){return Math.round(n/1000)*1000};
+ function lg(c,s,dash){return '<li><i style="background:'+(dash?'repeating-linear-gradient(90deg,'+GY+' 0 4px,transparent 4px 7px)':c)+'"></i>'+esc(s)+'</li>'}
+ var o='<p>'+esc(t.k8a.replace('{p}',pct(avg*100,L).replace('+','')))+'</p><p class="k8b">'+t.k8b+'</p><p>'+esc(t.k8in.replace('{s}',S))+'</p>';
+ o+='<div class="duo"><div class="dc"><h3>'+esc(t.k8l)+'</h3>'+k8chart(L,0,a)+'<ul class="lgd">'+lg(GR,t.k8lg[0])+lg(GY,t.k8lg[1],1)+'</ul></div>';
+ o+='<div class="dc"><h3>'+esc(t.k8r)+'</h3>'+k8chart(L,1,a)+'<ul class="lgd">'+lg(GY,t.k8lg[2])+lg(CD,t.k8lg[3])+'</ul></div></div>';
+ o+='<div class="k8r"><div class="g"><i>'+esc(t.k8rg)+'</i><b>'+fmt(r1000(e.v),L)+'</b><span>'+esc(t.k8rgs.replace('{s}',S))+'</span></div><div class="r"><i>'+esc(t.k8rr)+'</i><b>'+fmt(r1000(e.r),L)+'</b><span>'+esc(t.k8rrs.replace('{s}',S))+'</span></div></div>';
+ return o+'<p class="cap">'+esc(t.k8cap)+'</p>';
+}
 var X_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M5 5l10 10M15 5L5 15" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>';
 var CK_ICO='<svg viewBox="0 0 20 20" width="12" height="12"><path d="M4 10l4 4 8-8" stroke="'+V+'" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var CHEV='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="'+V+'" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
@@ -295,7 +349,7 @@ function render(L){
  document.documentElement.lang=L;document.documentElement.dir=t.dir;document.body.className=L;document.title=t.title;
  TIPS=[];
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
- var ids=['c1','c2','c3','c4','c5','c6','c7','c8'];
+ var ids=['c1','c2','c3','c4','c5','c6','c7','c8','c9'];
  o+='<h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
  // Knopf oben direkt in den Funnel; Video auf Karims Wunsch wieder raus (2026-12-18)
  o+='<a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
@@ -317,9 +371,11 @@ function render(L){
  // 7
  o+='<section class="ch fd" id="c7"><div class="num">7</div><div class="qa"><div class="q">'+esc(t.c7q)+'</div><div class="a">'+esc(t.c7a)+'</div><p>'+esc(t.c7p)+'</p></div><ul class="filt">'+t.f.map(function(x){return '<li><i>'+X_ICO+'</i>'+esc(x)+'</li>'}).join('')+'</ul><p><b>'+esc(t.c7f)+'</b></p>';
  o+='</section>';
- // 8
+ // 8: 500 € im Monat, 35 Jahre (Karim 2026-12-18): vor dem Problem
+ o+='<section class="ch fd" id="c8"><div class="num">8</div><h2>'+t.k8h+'</h2>'+k8(L,t,avg)+'</section>';
+ // 9
  // Hormozi (Karim 2026-12-16): erst das Problem groß (Titel Coral + die Fragen + was Warten kostet), dann Lösung, Nutzen, Ablauf, Knopf
- o+='<section class="ch fd" id="c8"><div class="num">8</div><h2 class="ph">'+esc(t.ph)+'</h2><p class="pl">'+esc(t.qh)+'</p>';
+ o+='<section class="ch fd" id="c9"><div class="num">9</div><h2 class="ph">'+esc(t.ph)+'</h2><p class="pl">'+esc(t.qh)+'</p>';
  o+='<ul class="pq">'+t.pq.map(function(q){return '<li><a target="_blank" rel="noopener" href="'+wal(t.qpre+q)+'">'+esc(q)+'</a></li>'}).join('')+'</ul>';
  o+='<p class="pain">'+esc(t.pain)+'</p>';
  o+='<p class="sol">'+esc(t.sol)+'</p><a class="b sgo" href="'+esc(t.vhref)+'">'+esc(t.sbtn)+'</a>';
