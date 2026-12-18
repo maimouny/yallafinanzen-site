@@ -57,7 +57,7 @@ ar:{dir:'rtl',
  qpre:'سلام كريم، عندي سؤال: ',
  hb:'اسألني على واتساب',wam:'سلام كريم، قريت دليل الاستثمار الحلال وعندي سؤال: ',
  vn:'أو ابعتلي فويس',
- oh:'عجبك الدليل؟',op:'الدليل ده ليك ببلاش، وتقدر تمشي عليه لوحدك. ولو حابب، أنا كمان بعمل كل ده معاك خطوة بخطوة. سجّل من غير أي ضغط ومن غير أي التزام، وأنا هكلمك بنفسي.',ob:'سجّلني من غير ضغط',
+ oh:'عاوز استشارة على مقاسك؟',op:'بنقدّملك أول مكالمة في التليفون ببلاش ومن غير أي التزام. فيها بنشوف سوا إنت فين دلوقتي في فلوسك، وعاوز توصل لفين، وإزاي نقدر نساعدك. وكمان إزاي تطبّق اللي في الدليل ده على وضعك إنت.',oc:'دوس على الزرار وقدّم على مكالمة.',ob:'قدّم على مكالمة ببلاش',
  proof:'رسايل حقيقية من ناس كلمتني (من غير أسامي)',
  fh:'إزاي YallaFinanzen بتساعد العرب في ألمانيا',
  zq:'هتستفاد إيه من الاستشارة؟',
@@ -126,7 +126,7 @@ de:{dir:'ltr',
  qpre:'Hallo Karim, ich hab eine Frage: ',
  hb:'Frag mich einfach auf WhatsApp',wam:'Hallo Karim, ich habe den Halal-Investment-Guide gelesen und eine Frage: ',
  vn:'Oder schick mir eine Sprachnachricht',
- oh:'Gefällt dir der Guide?',op:'Der Guide gehört dir, kostenlos, und du kannst ihn ganz allein umsetzen. Wenn du magst, mache ich das alles auch mit dir, Schritt für Schritt. Trag dich ohne Druck und unverbindlich ein, ich melde mich persönlich.',ob:'Ohne Druck eintragen',
+ oh:'Interessiert an einer individuellen Beratung?',op:'Wir bieten unverbindliche, kostenfreie telefonische Erstgespräche an. Dort schauen wir uns gemeinsam an, wo du finanziell aktuell stehst, wo du hinwillst und wie wir dir dabei helfen können. Und wie du die Inhalte aus diesem Guide für dich umsetzt.',oc:'Klick einfach auf den Button und bewirb dich für ein Gespräch.',ob:'Für ein Gespräch bewerben',
  proof:'Echte Nachrichten von Leuten, die mir geschrieben haben (ohne Namen)',
  fh:'So hilft YallaFinanzen Arabern in Deutschland',
  zq:'Was hast du von der Beratung?',
@@ -195,7 +195,7 @@ en:{dir:'ltr',
  qpre:'Hi Karim, I have a question: ',
  hb:'Just ask me on WhatsApp',wam:'Hi Karim, I read the halal investing guide and have a question: ',
  vn:'Or send me a voice note',
- oh:'Like the guide?',op:'The guide is yours, free, and you can follow it on your own. If you like, I also do all of this with you, step by step. Sign up with no pressure and no obligation, and I will get in touch personally.',ob:'Sign up, no pressure',
+ oh:'Interested in personal advice?',op:'We offer a free, no-obligation first call by phone. Together we look at where you stand financially today, where you want to go and how we can help you get there. And how you can put what is in this guide into practice for yourself.',oc:'Just tap the button and apply for a call.',ob:'Apply for a call',
  proof:'Real messages from people who wrote to me (names hidden)',
  fh:'How YallaFinanzen helps Arabs in Germany',
  zq:'What do you get from the consultation?',
@@ -330,8 +330,8 @@ function render(L){
  o+='<a class="b alt" target="_blank" rel="noopener" href="'+wal(t.wam)+'">'+esc(t.hb)+'</a><p class="vn">'+esc(t.vn)+'</p>';
  o+='</section>';
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
- // Ruhiges Angebot ohne Druck am Ende (Karim 2026-12-18): Guide hilft allein, wer will, trägt sich ein
- o+='<section class="soft fd"><h2>'+esc(t.oh)+'</h2><p>'+esc(t.op)+'</p><a href="'+esc(t.vhref)+'">'+esc(t.ob)+'</a></section>';
+ // Abschlusskasten nach Karims Vorlage (2026-12-18): kostenloses, unverbindliches Erstgespräch am Telefon, Knopf in den Funnel
+ o+='<section class="soft fd"><h2>'+esc(t.oh)+'</h2><p>'+esc(t.op)+'</p><p class="sc">'+esc(t.oc)+'</p><a href="'+esc(t.vhref)+'">'+esc(t.ob)+'</a></section>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
  document.getElementById('app').innerHTML=o;
