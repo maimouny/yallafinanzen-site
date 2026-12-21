@@ -351,9 +351,7 @@ function render(L){
  function card(x,cls,ic){TIPS.push(x);return '<button class="card '+cls+'" data-tip="'+(TIPS.length-1)+'">'+catIcon(ic)+esc(x[0])+'<small dir="ltr">'+esc(x[1])+'</small>'+(cls==='riba'?'<span class="flap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#c63f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>':'')+'</button>'}
  var ids=['c1','c2','c3','c4','c5','c6','c7','c8','c9'];
  o+='<h1>'+t.h1+'</h1><p class="lead">'+esc(t.lead)+'</p>';
- // Knopf oben direkt in den Funnel; Video auf Karims Wunsch wieder raus (2026-12-18)
- o+='<a class="b ivgo" href="'+esc(t.vhref)+'">'+esc(t.vbtn)+'</a>';
- o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+(window.ylMoreRev?window.ylMoreRev(L,[0,1],function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}):'')+'</div>';
+ // Knopf oben auf Karims Wunsch erstmal raus (2026-12-21); Bewertungen ganz unten nach dem Angebot
  o+='<nav class="toc">'+t.toc.map(function(x,i){return '<a href="#'+ids[i]+'" data-jump="'+ids[i]+'">'+esc(x)+'</a>'}).join('')+'</nav>';
  // 1
  o+='<section class="ch fd" id="c1"><div class="num">1</div><h2>'+t.c1h+'</h2><p>'+esc(t.c1p)+'</p><div class="goals"><div class="goal">'+icGrow()+esc(t.g1)+'<span>'+esc(t.g1s)+'</span></div><div class="goal">'+icShield()+esc(t.g2)+'<span>'+esc(t.g2s)+'</span></div></div></section>';
@@ -388,6 +386,7 @@ function render(L){
  o+='<div class="me fd"><img src="/img/karim-avatar.webp" alt="Karim Adel"><div><b>Karim Adel</b><span>'+esc(t.meR)+'</span></div></div><p>'+esc(t.meP)+'</p>';
  // Abschlusskasten nach Karims Vorlage (2026-12-18): kostenloses, unverbindliches Erstgespräch am Telefon, Knopf in den Funnel
  o+='<section class="soft fd"><h2>'+esc(t.oh)+'</h2><p>'+esc(t.op)+'</p><p class="sc">'+esc(t.oc)+'</p><a href="'+esc(t.vhref)+'">'+esc(t.ob)+'</a></section>';
+ o+='<div class="revtop"><h2>'+esc(t.revh)+'</h2>'+t.rv.map(function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}).join('')+(window.ylMoreRev?window.ylMoreRev(L,[0,1],function(r){return '<div class="rv"><div class="st">★★★★★</div><p>'+esc(r[0])+'</p><i dir="ltr">'+esc(r[1])+'</i><small>'+esc(r[2])+'</small></div>'}):'')+'</div>';
  o+='<a class="share" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(t.shm+location.href.split('#')[0])+'">'+esc(t.sh)+'</a>';
  o+='<p class="legal">'+esc(t.legal)+' <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a> · <a href="/erstinformation.html">Erstinformation</a></p>';
  document.getElementById('app').innerHTML=o;
